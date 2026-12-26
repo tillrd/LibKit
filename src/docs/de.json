@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Zuletzt aktualisiert: {date}",
+    "brief": "Kurz gesagt",
+    "contents": "Auf dieser Seite",
+    "prevails": "Dies ist eine Übersetzung zu Ihrer Information. Weicht sie von der englischen Fassung ab, gilt die englische Fassung.",
+    "find": "Hilfe durchsuchen",
+    "nothing": "Nichts gefunden. Versuchen Sie es mit einem anderen Wort.",
+    "keep": "Speicherdauer",
+    "tech": "Technischer Name",
+    "documents": "Dokumente"
+  },
+  "about": {
+    "lead": "LibKit öffnet eine JW Library-Sicherung und zeigt alles, was darin ist: Notizen, Markierungen, Lesezeichen, Kategorien und Playlists. Sie können diese durchsuchen, bearbeiten, vereinen und reparieren und dann eine neue Sicherung speichern.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Worauf es hier ankommt", "c": ["- **Ihre Datei bleibt bei Ihnen.** Sie wird auf Ihrem Gerät geöffnet und geändert und nie hochgeladen.", "- **Das Original ist sicher.** LibKit schreibt nie in die Datei, die Sie geöffnet haben. Beim Exportieren entsteht eine neue Datei, die zuerst geprüft wird.", "- **Kostenlos für alle.** Kein Konto, keine Zahlung, keine Werbung."] },
+      { "id": "independent", "h": "Ein unabhängiges Projekt", "c": ["LibKit steht in keiner Verbindung zu Jehovas Zeugen oder JW.ORG und wurde von ihnen nicht genehmigt. Es enthält keine Publikationen und lädt nichts von der Website herunter.", "JW Library und JW.ORG sind Namen, die ihrem Eigentümer gehören. Sie werden hier nur verwendet, um zu sagen, mit welchen Dateien die App arbeitet."] },
+      { "id": "author", "h": "Entwickler", "c": ["LibKit wird von [@tillrd](github) entwickelt. Fragen, Fehlermeldungen und Ideen sind per E-Mail willkommen.", "[{help}](help)"] },
+      { "id": "licences", "h": "Lizenzen", "c": ["LibKit ist unter der [PolyForm-Shield-Lizenz](license) verfügbar.", "Erstellt mit SQLite, sql.js, fflate, Preact und Next.js. Die Liste der Publikationssprachen stammt aus JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Diese Seite erklärt, was mit Ihren Daten geschieht, wenn Sie LibKit verwenden: was auf Ihrem Gerät bleibt, was unser Hosting-Anbieter erhält und was Sie dagegen tun können.",
+    "brief": ["Ihre Sicherung wird nur auf Ihrem Gerät geöffnet und geändert. Sie wird nie an uns oder an andere gesendet.", "Es gibt kein Konto, keine Werbung und keinen Verkauf von Daten.", "Besuche der Website werden ohne Cookies gezählt. Sie können das abschalten."],
+    "parts": [
+      { "id": "who", "h": "Wer verantwortlich ist", "c": ["LibKit wird von [@tillrd](github) entwickelt und betrieben, auf dieser Seite „wir“ genannt. Zum Datenschutz können Sie uns per E-Mail kontaktieren.", "[{help}](help)"] },
+      { "id": "file", "h": "Ihre Sicherung", "c": ["Eine Sicherung kann persönliche Notizen enthalten und Ihre Glaubensüberzeugungen erkennen lassen. Deshalb arbeitet LibKit ohne einen Server, der Dateien empfängt.", "- Die Datei wird von Ihrem Browser auf Ihrem Gerät gelesen, geändert und gespeichert.", "- Wir können weder ihren Inhalt noch ihren Namen oder ihre Größe sehen.", "- Die Originaldatei wird nie verändert. Beim Exportieren entsteht eine neue Datei.", "Wenn Sie die neue Datei teilen oder in einer Cloud ablegen, gelten die Regeln des jeweiligen Dienstes."] },
+      { "id": "device", "h": "Was auf Ihrem Gerät gespeichert wird", "c": ["Damit LibKit gut funktioniert, speichert es einiges in Ihrem Browser: Einstellungen, gespeicherte Filter und Aktionen, einen Entwurf der geöffneten Sicherung und die Dateien der App selbst. Wir haben keinen Zugriff darauf.", "Der Entwurf enthält eine Kopie der Sicherung und ist nicht verschlüsselt. Er wird gelöscht, wenn Sie die Sicherung schließen. Schalten Sie auf einem gemeinsam genutzten Computer **{keepDraft}** in den Einstellungen aus.", "Die vollständige Liste steht auf der Seite [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Zählung der Besuche", "c": ["Wir verwenden Vercel Web Analytics, um zu erfahren, wie viele Menschen die Website besuchen und welche Seiten sie öffnen. Dabei werden keine Cookies verwendet. Bei jedem Seitenaufruf kann Vercel Folgendes erhalten:", "- die Uhrzeit und die Adresse der Seite, ohne alles nach „?“ oder „#“", "- die Website, von der Sie gekommen sind, falls Ihr Browser sie weitergibt", "- Ihren ungefähren Standort: Land, Region und Stadt", "- die Art des Geräts, das Betriebssystem und den Browser", "Um Besucher zu unterscheiden, erzeugt Vercel aus der Anfrage einen Code und verwirft ihn nach 24 Stunden. Laut Vercel sind die Einträge weder mit einer Person noch mit einer IP-Adresse verknüpft.", "Nichts aus Ihrer Sicherung ist enthalten, nicht einmal ihr Name. Was Sie im Editor tun, wird nicht gezählt."] },
+      { "id": "hosting", "h": "Hosting", "c": ["Die Website wird von Vercel Inc., einem Unternehmen in den Vereinigten Staaten, gehostet. Wie jeder Webhoster verarbeitet Vercel technische Daten wie Ihre IP-Adresse, um die Seiten auszuliefern und vor Angriffen zu schützen. Diese Daten können in den Vereinigten Staaten und in anderen Ländern verarbeitet werden.", "Vercel beschreibt dies in seiner [Datenschutzerklärung](vercel) und in den [Datenschutzhinweisen zu Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Wenn Sie uns schreiben", "c": ["Wenn Sie uns eine E-Mail schreiben, erhalten wir Ihre Adresse und den Text Ihrer Nachricht. Wir verwenden beides nur, um Ihnen zu antworten."] },
+      { "id": "reasons", "h": "Warum wir diese Daten verarbeiten dürfen", "c": ["Wo das Gesetz eine Rechtsgrundlage verlangt, etwa die DSGVO in der Europäischen Union, stützen wir uns auf unser berechtigtes Interesse: die Website sicher auszuliefern und zu wissen, ob sie genutzt wird. Wir verwenden die Daten weder für Werbung noch zur Erstellung von Profilen und treffen keine automatisierten Entscheidungen über Sie."] },
+      { "id": "time", "h": "Wie lange Daten gespeichert werden", "c": ["- **Auf Ihrem Gerät:** bis Sie sie löschen. Browser können sie auch selbst entfernen.", "- **Besuchsstatistik:** Die Berichte, die wir sehen, umfassen je nach unserem Tarif bei Vercel zwischen einem Monat und zwei Jahren. Vercel kann die Daten länger aufbewahren.", "- **Technische Daten des Hosters:** so lange, wie es die eigene Richtlinie von Vercel vorsieht."] },
+      { "id": "rights", "h": "Ihre Wahlmöglichkeiten und Rechte", "c": ["- **Nicht mitgezählt werden.** Aktivieren Sie **{noCount}** in den Einstellungen oder auf der Seite [{cookies}](cookies).", "- **Lokale Daten löschen.** Verwenden Sie **{eraseTitle}** in den Einstellungen.", "- **Fragen Sie uns.** Je nachdem, wo Sie leben, haben Sie möglicherweise das Recht, Ihre Daten einzusehen, zu berichtigen oder zu löschen, ihrer Nutzung zu widersprechen und sich bei einer Datenschutzbehörde zu beschweren.", "Wir führen weder Konten noch Namen und können daher in der Regel nicht feststellen, welche Einträge eines Besuchs zu Ihnen gehören."] },
+      { "id": "links", "h": "Links zu anderen Websites", "c": ["Einige Links führen zu JW.ORG, GitHub oder Vercel. Ein Link zu JW.ORG enthält die Adresse der Stelle in der Publikation, aber nicht Ihre Notizen. Nachdem Sie einen Link geöffnet haben, gelten die Regeln der jeweiligen Website."] },
+      { "id": "children", "h": "Kinder", "c": ["LibKit fragt niemanden nach Name, Alter oder Kontaktdaten und erhebt nicht wissentlich personenbezogene Daten von Kindern."] },
+      { "id": "changes", "h": "Änderungen an dieser Seite", "c": ["Wenn sich die Art ändert, wie LibKit mit Daten umgeht, aktualisieren wir diese Seite und das Datum oben."] }
+    ]
+  },
+  "terms": {
+    "lead": "Diese Bedingungen gelten, wenn Sie die Website und die App LibKit nutzen. Mit der Nutzung von LibKit stimmen Sie ihnen zu. Wenn Sie nicht zustimmen, nutzen Sie es bitte nicht.",
+    "brief": ["LibKit ist kostenlos und unabhängig. Es ist kein Produkt von JW.ORG.", "Bewahren Sie immer eine aktuelle Sicherung auf, die mit JW Library selbst erstellt wurde.", "Die App wird so bereitgestellt, wie sie ist, ohne Gewährleistung."],
+    "parts": [
+      { "id": "service", "h": "Was LibKit tut", "c": ["Mit LibKit können Sie Sicherungsdateien von JW Library ansehen, bearbeiten, vereinen und reparieren. Alles geschieht in Ihrem Browser. Wir speichern Ihre Dateien nicht und können sie nicht für Sie wiederherstellen."] },
+      { "id": "independent", "h": "Unabhängigkeit", "c": ["LibKit steht in keiner Verbindung zu Jehovas Zeugen oder JW.ORG und wurde von ihnen nicht genehmigt. JW Library und JW.ORG sind Namen, die ihrem Eigentümer gehören, und werden nur verwendet, um zu beschreiben, mit welchen Dateien die App arbeitet.", "Für Ihre Nutzung von JW Library und JW.ORG gelten deren eigene Bedingungen."] },
+      { "id": "backups", "h": "Ihre Sicherungen", "c": ["Beim Wiederherstellen einer Datei wird alles in JW Library auf diesem Gerät ersetzt. Bevor Sie eine mit LibKit erstellte Datei wiederherstellen:", "1. Erstellen Sie eine neue Sicherung in JW Library.", "2. Bewahren Sie sie an einem sicheren Ort auf, bis Sie das Ergebnis geprüft haben.", "3. Sehen Sie sich Ihre Änderungen in LibKit vor dem Exportieren an.", "LibKit prüft jede neue Datei, aber JW Library kann sich jederzeit ändern. Wir können daher nicht versprechen, dass jede Version sie annimmt."] },
+      { "id": "use", "h": "Faire Nutzung", "c": ["Bitte:", "- öffnen Sie nur eigene Sicherungen oder solche, die Sie öffnen dürfen", "- achten Sie das Urheberrecht an Publikationen und Medien", "- greifen Sie die Website nicht an, überlasten und stören Sie sie nicht", "- geben Sie LibKit nicht als offizielles Produkt von JW.ORG aus"] },
+      { "id": "content", "h": "Ihre Inhalte", "c": ["Ihre Notizen und Dateien bleiben Ihr Eigentum. Wir erhalten keine Rechte daran und bekommen sie nie."] },
+      { "id": "licence", "h": "Lizenz", "c": ["Der Code von LibKit ist unter der [PolyForm-Shield-Lizenz](license) verfügbar. Sie dürfen ihn unter den Bedingungen dieser Lizenz verwenden, kopieren und ändern. Sie erlaubt nicht, eine Kopie oder eine andere konkurrierende App anzubieten, auch nicht kostenlos. Andere Komponenten haben eigene Lizenzen, die auf der Seite [{about}](about) aufgeführt sind."] },
+      { "id": "warranty", "h": "Keine Gewährleistung", "c": ["LibKit wird „wie besehen“ und „wie verfügbar“ bereitgestellt, ohne jegliche Gewährleistung. Wir versprechen nicht, dass es immer funktioniert, fehlerfrei ist oder sich für einen bestimmten Zweck eignet."] },
+      { "id": "liability", "h": "Haftung", "c": ["Soweit gesetzlich zulässig, haften wir nicht für verlorene Daten oder andere Schäden, die durch die Nutzung von LibKit oder dadurch entstehen, dass Sie es nicht nutzen können.", "Nichts in diesen Bedingungen beschränkt Rechte oder eine Haftung, die nach dem Gesetz nicht beschränkt werden dürfen, einschließlich Ihrer Rechte als Verbraucher."] },
+      { "id": "changes", "h": "Änderungen", "c": ["Wir können LibKit ändern, aussetzen oder nicht mehr anbieten. Wir können auch diese Bedingungen aktualisieren. Die neue Fassung gilt ab dem Datum oben auf dieser Seite."] },
+      { "id": "contact", "h": "Kontakt", "c": ["Fragen zu diesen Bedingungen können Sie per E-Mail stellen. Die Seite [{privacy}](privacy) erklärt, wie mit Daten umgegangen wird.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit verwendet keine Cookies. Es speichert jedoch einiges im eigenen Speicher Ihres Browsers, damit die App funktioniert. Diese Seite führt alles auf.",
+    "brief": ["Keine Cookies für Werbung, Tracking oder Statistik.", "Was gespeichert wird, bleibt auf Ihrem Gerät und wird nicht an uns gesendet.", "Sie können alles jederzeit löschen."],
+    "parts": [
+      { "id": "difference", "h": "Cookies und Speicher", "c": ["Ein Cookie ist ein kleiner Eintrag, den der Browser bei jeder Anfrage an eine Website mitsendet. Der Browserspeicher ist anders: Sein Inhalt bleibt auf dem Gerät, und nur die App auf dieser Website kann ihn lesen.", "LibKit verwendet nur diesen Speicher und nur für Dinge, die Sie selbst nutzen. Deshalb sehen Sie hier kein Cookie-Banner."] },
+      { "id": "list", "h": "Was gespeichert wird", "c": [], "rows": [
+        ["Einstellungen", "Merkt sich die Sprache, das Design und ob ein Entwurf behalten und Ihre Besuche gezählt werden sollen.", "Bis Sie sie löschen", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Gespeicherte Filter und Aktionen", "Behält die Filter und Aktionen, die Sie selbst erstellt und benannt haben.", "Bis Sie sie löschen", "localStorage: bs.smart, bs.scripts"],
+        ["Entwurf", "Enthält eine Kopie der geöffneten Sicherung mit Ihren Änderungen, damit beim Schließen des Tabs nichts verloren geht.", "Bis Sie die Sicherung schließen oder den Entwurf löschen", "IndexedDB: backup-studio"],
+        ["Dateien der App", "Damit startet LibKit schnell und funktioniert ohne Internet. Sie enthalten nichts über Sie.", "Bis zur nächsten Version", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Zählung der Besuche", "c": ["Vercel Web Analytics zählt Besuche ohne Cookies. Die Seite [{privacy}](privacy) erklärt, was dabei übermittelt wird. Wenn Sie in diesem Browser nicht mitgezählt werden möchten, aktivieren Sie diesen Schalter:"], "add": "count" },
+      { "id": "erase", "h": "So löschen Sie alles", "c": ["Öffnen Sie **{settings}** und wählen Sie **{eraseTitle}**. Sie können auch in den Einstellungen Ihres Browsers die Daten dieser Website löschen.", "Dabei wird auch die Wahl zurückgesetzt, nicht mitgezählt zu werden. Ihre Sicherungsdateien bleiben unberührt."], "add": "erase" },
+      { "id": "others", "h": "Andere Websites", "c": ["Links führen zu JW.ORG, GitHub und Vercel. Diese Websites können eigene Cookies verwenden."] }
+    ]
+  },
+  "help": {
+    "lead": "Alles, was Sie brauchen, um eine Sicherung zu öffnen, zu ändern und zurück in JW Library zu bringen.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "So funktioniert es", "c": ["1. Erstellen Sie in JW Library eine Sicherung und speichern Sie die Datei.", "2. Tippen Sie hier auf **{openBackup}** und wählen Sie die Datei.", "3. Ändern Sie, was Sie möchten. Jeder Schritt lässt sich rückgängig machen.", "4. Tippen Sie auf **{export}** und speichern Sie die neue Datei.", "5. Stellen Sie die neue Datei in JW Library wieder her."], "add": "demo" },
+      { "id": "files", "h": "Sicherungsdateien", "c": [], "qa": [
+        ["Wo finde ich die Sicherungsdatei?", ["Öffnen Sie in JW Library Persönliches Studium, dann das Menü, dann Sichern und Wiederherstellen, und wählen Sie Sicherung erstellen. Speichern Sie die Datei oder senden Sie sie sich selbst. Ihr Name endet auf .jwlibrary."]],
+        ["Wie bringe ich die neue Datei zurück in JW Library?", ["1. Erstellen Sie zuerst in JW Library eine neue Sicherung, damit Sie immer zurückkönnen.", "2. Öffnen Sie Persönliches Studium, dann das Menü, dann Sichern und Wiederherstellen.", "3. Wählen Sie Wiederherstellen und dann die neue Datei.", "Beim Wiederherstellen wird alles ersetzt, was Sie in JW Library auf diesem Gerät haben."]],
+        ["Nimmt JW Library die neue Datei an?", ["Die Datei behält Format und Version und wird vor dem Speichern geprüft. JW Library kann sich aber jederzeit ändern, behalten Sie daher immer eine aktuelle Sicherung aus JW Library selbst."]],
+        ["Wird meine Originaldatei verändert?", ["Nein. LibKit liest sie nur. Beim Exportieren entsteht eine neue Datei."]]
+      ] },
+      { "id": "devices", "h": "Mehrere Geräte", "c": [], "qa": [
+        ["Wie vereine ich Notizen von zwei Geräten?", ["1. Erstellen Sie auf jedem Gerät eine Sicherung.", "2. Öffnen Sie eine davon hier.", "3. Gehen Sie zu **{merge}**, tippen Sie auf **{addBackups}** und wählen Sie die andere.", "4. Prüfen Sie, was übernommen wird, und vereinen Sie.", "5. Exportieren Sie die neue Datei und stellen Sie sie auf beiden Geräten wieder her."]],
+        ["Warum sind gelöschte Notizen nach dem Vereinen wieder da?", ["Sie waren noch in der anderen Sicherung. LibKit kann nicht wissen, dass Sie sie absichtlich gelöscht haben. Löschen Sie sie erneut oder tippen Sie auf **{undo}**."]],
+        ["Kann ich gelöschte Notizen zurückholen?", ["Ja, wenn Sie eine ältere Sicherung haben, die sie noch enthält. Öffnen Sie Ihre aktuelle Sicherung, gehen Sie zu **{merge}** und fügen Sie die ältere hinzu."]]
+      ] },
+      { "id": "editing", "h": "Bearbeiten", "c": [], "qa": [
+        ["Warum sehe ich den markierten Text nicht?", ["JW Library speichert nur Stelle und Farbe einer Markierung. Der Text steht in der Publikation, deshalb gibt es einen Link zur Website."]],
+        ["Wie nehme ich eine Änderung zurück?", ["Tippen Sie so oft wie nötig auf **{undo}**. Der Bereich **{changes}** zeigt alles, was von der geöffneten Datei abweicht, und dort können Sie einzelne Einträge wiederherstellen."]],
+        ["Wie drucke ich meine Notizen oder speichere sie für Word?", ["Öffnen Sie **{more}** und wählen Sie **{saveAs}**. Zur Auswahl stehen Word, PDF, Markdown, eine Tabelle und weitere Formate."]],
+        ["Wie teile ich eine Sicherung sicher?", ["Der Bereich **{private}** erstellt eine Kopie mit Passwort. Er kann auch eine Kopie ohne Ihre Texte erstellen. Das ist nützlich, wenn Sie jemanden um Hilfe bitten."]]
+      ] },
+      { "id": "problems", "h": "Wenn etwas schiefgeht", "c": [], "qa": [
+        ["Die Datei lässt sich nicht öffnen", ["- Prüfen Sie, ob der Name auf .jwlibrary endet und die Datei vollständig geladen wurde.", "- Erstellen Sie die Sicherung in JW Library noch einmal und versuchen Sie es mit der neuen Datei.", "- Wenn die Meldung besagt, dass die Sicherung aus einer neueren Version stammt, unterstützt LibKit diese Version noch nicht."]],
+        ["Die Sicherung ist beschädigt oder hat Fehler", ["Öffnen Sie **{repair}**. LibKit zeigt, was es gefunden hat, und ändert nichts, bevor Sie wählen."]],
+        ["Der Tab wurde geschlossen, bevor ich exportiert habe", ["Öffnen Sie LibKit erneut im selben Browser. Wurde ein Entwurf behalten, tippen Sie auf dem Startbildschirm auf **{continue}**. Für Sicherungen, die mit Passwort geöffnet wurden, gibt es keinen Entwurf."]],
+        ["Es ist langsam oder der Speicher reicht nicht", ["Sicherungen mit vielen Videos brauchen viel Speicher. Schließen Sie andere Tabs oder verwenden Sie einen Computer."]]
+      ] },
+      { "id": "safety", "h": "Datenschutz und Offline-Nutzung", "c": [], "qa": [
+        ["Sind meine Daten sicher?", ["Die Datei wird nur in Ihrem Browser gelesen und geändert. Es gibt keinen Server, der sie empfängt. Mehr dazu auf der Seite [{privacy}](privacy)."]],
+        ["Wie kann ich das selbst prüfen?", ["1. Öffnen Sie diese Seite und schalten Sie das Internet aus.", "2. Öffnen Sie Ihre Sicherung, ändern Sie etwas und exportieren Sie. Alles funktioniert.", "3. Oder öffnen Sie in den Entwicklerwerkzeugen des Browsers den Tab „Netzwerk“ und sehen Sie, dass Ihre Datei nicht gesendet wird."]],
+        ["Geht es auch ohne Internet?", ["Ja, nach dem ersten Besuch. Fügen Sie LibKit zum Home-Bildschirm hinzu oder installieren Sie es über das Browsermenü."]],
+        ["Wie lösche ich alles von diesem Gerät?", ["Öffnen Sie **{settings}** und wählen Sie **{eraseTitle}**. Ihre Sicherungsdateien bleiben unberührt."]]
+      ] },
+      { "id": "keys", "h": "Tastatur", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Brauchen Sie noch Hilfe?", "c": ["Schreiben Sie uns eine E-Mail. Nennen Sie Gerät und Browser und die Meldung, die Sie sehen. Bitte senden Sie nicht Ihre Sicherung: Sie enthält persönliche Notizen.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

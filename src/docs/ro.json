@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Ultima actualizare: {date}",
+    "brief": "Pe scurt",
+    "contents": "În această pagină",
+    "prevails": "Aceasta este o traducere pentru comoditatea dvs. Dacă diferă de versiunea în limba engleză, se aplică versiunea în limba engleză.",
+    "find": "Căutați în ajutor",
+    "nothing": "Nu s-a găsit nimic. Încercați alt cuvânt.",
+    "keep": "Cât timp",
+    "tech": "Nume tehnic",
+    "documents": "Documente"
+  },
+  "about": {
+    "lead": "LibKit deschide o copie de rezervă JW Library și arată tot ce conține: notițe, evidențieri, semne de carte, etichete și liste de redare. Le puteți căuta, edita, uni și repara, apoi salvați o copie de rezervă nouă.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Ce contează aici", "c": ["- **Fișierul rămâne la dvs.** Este deschis și modificat pe dispozitivul dvs. și nu este încărcat niciodată nicăieri.", "- **Originalul este în siguranță.** LibKit nu scrie niciodată în fișierul pe care l-ați deschis. Exportul creează unul nou și îl verifică mai întâi.", "- **Gratuit pentru toți.** Fără cont, fără plată, fără reclame."] },
+      { "id": "independent", "h": "Un proiect independent", "c": ["LibKit nu este afiliat cu Martorii lui Iehova sau cu JW.ORG și nu este aprobat de ei. Nu conține publicații și nu descarcă nimic de pe acel site.", "JW Library și JW.ORG sunt nume care aparțin proprietarului lor. Sunt folosite aici doar pentru a arăta cu ce fișiere funcționează aplicația."] },
+      { "id": "author", "h": "Autor", "c": ["LibKit este realizat de [@tillrd](github). Întrebările, semnalările de greșeli și ideile sunt binevenite prin e-mail.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licențe", "c": ["LibKit este disponibil sub [licența PolyForm Shield](license).", "Este creat cu SQLite, sql.js, fflate, Preact și Next.js. Lista limbilor publicațiilor provine din JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Această pagină explică ce se întâmplă cu datele dvs. când folosiți LibKit: ce rămâne pe dispozitiv, ce primește furnizorul nostru de găzduire și ce puteți face în această privință.",
+    "brief": ["Copia de rezervă este deschisă și modificată doar pe dispozitivul dvs. Nu ne este trimisă niciodată, nici nouă, nici altcuiva.", "Nu există cont, publicitate sau vânzare de date.", "Vizitele pe site sunt numărate fără cookie-uri. Puteți dezactiva acest lucru."],
+    "parts": [
+      { "id": "who", "h": "Cine este responsabil", "c": ["LibKit este realizat și administrat de [@tillrd](github), numit „noi” în această pagină. Ne puteți contacta prin e-mail în privința confidențialității.", "[{help}](help)"] },
+      { "id": "file", "h": "Copia dvs. de rezervă", "c": ["O copie de rezervă poate conține notițe personale și poate dezvălui convingerile dvs. De aceea LibKit funcționează fără un server care să primească fișiere.", "- Fișierul este citit, modificat și salvat de browserul dvs., pe dispozitivul dvs.", "- Nu îi putem vedea conținutul, numele sau dimensiunea.", "- Fișierul original nu este modificat niciodată. Exportul creează un fișier nou.", "Dacă partajați fișierul nou sau îl păstrați în cloud, se aplică regulile acelui serviciu."] },
+      { "id": "device", "h": "Ce se păstrează pe dispozitivul dvs.", "c": ["Pentru a funcționa bine, LibKit păstrează câteva lucruri în browserul dvs.: setările, filtrele și acțiunile salvate, o ciornă a copiei deschise și fișierele aplicației. Noi nu avem acces la ele.", "Ciorna conține un duplicat al copiei de rezervă și nu este criptată. Este ștearsă când închideți copia. Pe un computer folosit de mai mulți, dezactivați **{keepDraft}** în setări.", "Lista completă se află pe pagina [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Numărarea vizitelor", "c": ["Folosim Vercel Web Analytics ca să aflăm câte persoane vizitează site-ul și ce pagini deschid. Nu folosește cookie-uri. La fiecare vizualizare de pagină, Vercel poate primi:", "- ora și adresa paginii, fără nimic din ce urmează după „?” sau „#”", "- site-ul de pe care ați venit, dacă browserul îl transmite", "- locația aproximativă: țara, regiunea și orașul", "- tipul dispozitivului, sistemul de operare și browserul", "Ca să deosebească vizitatorii, Vercel creează un cod pe baza solicitării și îl elimină după 24 de ore. Potrivit Vercel, înregistrările nu sunt legate de o persoană sau de o adresă IP.", "Nimic din copia de rezervă nu este inclus, nici măcar numele ei. Ce faceți în editor nu este numărat."] },
+      { "id": "hosting", "h": "Găzduire", "c": ["Site-ul este găzduit de Vercel Inc., o companie din Statele Unite. Ca orice serviciu de găzduire web, Vercel prelucrează date tehnice, cum ar fi adresa dvs. IP, pentru a livra paginile și a le proteja de atacuri. Aceste date pot fi prelucrate în Statele Unite și în alte țări.", "Vercel descrie acest lucru în [politica sa de confidențialitate](vercel) și în [notele de confidențialitate despre Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Dacă ne scrieți", "c": ["Dacă ne scrieți un e-mail, primim adresa dumneavoastră și textul mesajului. Le folosim doar pentru a vă răspunde."] },
+      { "id": "reasons", "h": "De ce putem prelucra aceste date", "c": ["Când legea cere un temei juridic, cum cere GDPR în Uniunea Europeană, ne bazăm pe interesul nostru legitim: să oferim site-ul în siguranță și să știm dacă este folosit. Nu folosim datele pentru publicitate sau pentru a crea profiluri și nu luăm decizii automate cu privire la dvs."] },
+      { "id": "time", "h": "Cât timp se păstrează datele", "c": ["- **Pe dispozitivul dvs.:** până le ștergeți. Și browserele le pot elimina singure.", "- **Statisticile vizitelor:** rapoartele pe care le vedem acoperă între o lună și doi ani, în funcție de planul nostru la Vercel. Vercel poate păstra datele mai mult timp.", "- **Datele tehnice ale gazdei:** atât cât prevede politica Vercel."] },
+      { "id": "rights", "h": "Opțiunile și drepturile dvs.", "c": ["- **Să nu fiți numărat.** Activați **{noCount}** în setări sau pe pagina [{cookies}](cookies).", "- **Să ștergeți datele locale.** Folosiți **{eraseTitle}** în setări.", "- **Să ne întrebați.** În funcție de locul în care trăiți, puteți avea dreptul să vă vedeți, să corectați sau să ștergeți datele, să vă opuneți folosirii lor și să depuneți o plângere la o autoritate de protecție a datelor.", "Nu păstrăm conturi sau nume, așa că de obicei nu putem ști care înregistrări ale unei vizite sunt ale dvs."] },
+      { "id": "links", "h": "Linkuri către alte site-uri", "c": ["Unele linkuri duc la JW.ORG, GitHub sau Vercel. Un link către JW.ORG conține adresa locului din publicație, dar nu și notițele dvs. După ce deschideți un link, se aplică regulile acelui site."] },
+      { "id": "children", "h": "Copii", "c": ["LibKit nu cere nimănui numele, vârsta sau datele de contact și nu colectează cu bună știință date personale de la copii."] },
+      { "id": "changes", "h": "Modificări ale acestei pagini", "c": ["Dacă se schimbă felul în care LibKit tratează datele, vom actualiza această pagină și data din partea de sus."] }
+    ]
+  },
+  "terms": {
+    "lead": "Aceste condiții se aplică atunci când folosiți site-ul și aplicația LibKit. Folosind LibKit, sunteți de acord cu ele. Dacă nu sunteți de acord, vă rugăm să nu îl folosiți.",
+    "brief": ["LibKit este gratuit și independent. Nu este un produs JW.ORG.", "Păstrați mereu o copie de rezervă recentă făcută chiar de JW Library.", "Aplicația este oferită ca atare, fără garanție."],
+    "parts": [
+      { "id": "service", "h": "Ce face LibKit", "c": ["LibKit vă permite să vedeți, să editați, să uniți și să reparați fișiere de copie de rezervă JW Library. Totul se întâmplă în browserul dvs. Nu păstrăm fișierele dvs. și nu le putem recupera pentru dvs."] },
+      { "id": "independent", "h": "Independență", "c": ["LibKit nu este afiliat cu Martorii lui Iehova sau cu JW.ORG și nu este aprobat de ei. JW Library și JW.ORG sunt nume care aparțin proprietarului lor și sunt folosite doar pentru a arăta cu ce fișiere funcționează aplicația.", "Folosirea de către dvs. a JW Library și JW.ORG este reglementată de condițiile proprii ale acestora."] },
+      { "id": "backups", "h": "Copiile dvs. de rezervă", "c": ["Restaurarea unui fișier înlocuiește tot ce există în JW Library pe acel dispozitiv. Înainte de a restaura un fișier creat cu LibKit:", "1. Faceți o copie de rezervă nouă în JW Library.", "2. Păstrați-o într-un loc sigur până verificați rezultatul.", "3. Revizuiți modificările în LibKit înainte de export.", "LibKit verifică fiecare fișier nou, dar JW Library se poate schimba oricând, așa că nu putem promite că toate versiunile îl vor accepta."] },
+      { "id": "use", "h": "Folosire corectă", "c": ["Vă rugăm:", "- deschideți doar propriile copii de rezervă sau pe cele pe care aveți permisiunea să le deschideți", "- respectați drepturile de autor asupra publicațiilor și materialelor media", "- nu atacați, nu supraîncărcați și nu perturbați site-ul", "- nu prezentați LibKit ca pe un produs oficial JW.ORG"] },
+      { "id": "content", "h": "Conținutul dvs.", "c": ["Notițele și fișierele rămân ale dvs. Nu dobândim niciun drept asupra lor și nu le primim niciodată."] },
+      { "id": "licence", "h": "Licență", "c": ["Codul LibKit este disponibil sub [licența PolyForm Shield](license). Îl puteți folosi, copia și modifica în condițiile acelei licențe. Ea nu permite oferirea unei copii sau a altei aplicații concurente, nici măcar gratuit. Alte componente au licențe proprii, enumerate pe pagina [{about}](about)."] },
+      { "id": "warranty", "h": "Fără garanție", "c": ["LibKit este oferit „ca atare” și „în funcție de disponibilitate”, fără niciun fel de garanție. Nu promitem că va funcționa mereu, că nu va avea greșeli sau că se potrivește unui anumit scop."] },
+      { "id": "liability", "h": "Răspundere", "c": ["În măsura permisă de lege, nu răspundem pentru date pierdute sau alte daune care rezultă din folosirea LibKit sau din imposibilitatea de a-l folosi.", "Nimic din aceste condiții nu limitează drepturi sau răspunderi pe care legea nu permite să fie limitate, inclusiv drepturile dvs. de consumator."] },
+      { "id": "changes", "h": "Modificări", "c": ["Putem modifica LibKit, îl putem suspenda sau putem înceta să îl oferim. Putem actualiza și aceste condiții. Versiunea nouă se aplică de la data din partea de sus a acestei pagini."] },
+      { "id": "contact", "h": "Contact", "c": ["Întrebările despre aceste condiții pot fi trimise prin e-mail. Pagina [{privacy}](privacy) explică modul în care sunt tratate datele.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit nu folosește cookie-uri. Păstrează însă câteva lucruri în spațiul de stocare al browserului pentru ca aplicația să funcționeze. Această pagină le enumeră pe toate.",
+    "brief": ["Niciun cookie pentru publicitate, urmărire sau statistici.", "Ce se stochează rămâne pe dispozitivul dvs. și nu ne este trimis.", "Puteți șterge totul în orice moment."],
+    "parts": [
+      { "id": "difference", "h": "Cookie-uri și stocare", "c": ["Un cookie este o mică înregistrare pe care browserul o trimite unui site la fiecare solicitare. Stocarea din browser este diferită: conținutul rămâne pe dispozitiv și doar aplicația de pe acest site îl poate citi.", "LibKit folosește doar stocarea și numai pentru lucruri pe care le folosiți dvs. De aceea nu vedeți aici niciun banner pentru cookie-uri."] },
+      { "id": "list", "h": "Ce se stochează", "c": [], "rows": [
+        ["Setări", "Rețin limba, tema și dacă să se păstreze o ciornă și să se numere vizitele dvs.", "Până le ștergeți", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Filtre și acțiuni salvate", "Păstrează filtrele și acțiunile pe care le-ați creat și denumit dvs.", "Până le ștergeți", "localStorage: bs.smart, bs.scripts"],
+        ["Ciornă", "Conține un duplicat al copiei deschise, cu modificările dvs., pentru ca o filă închisă să nu ducă la pierderi.", "Până închideți copia sau ștergeți ciorna", "IndexedDB: backup-studio"],
+        ["Fișierele aplicației", "Permit LibKit să pornească rapid și să funcționeze fără internet. Nu conțin nimic despre dvs.", "Până la versiunea următoare", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Numărarea vizitelor", "c": ["Vercel Web Analytics numără vizitele fără cookie-uri. Pagina [{privacy}](privacy) explică ce primește. Dacă nu doriți să fiți numărat în acest browser, activați acest comutator:"], "add": "count" },
+      { "id": "erase", "h": "Cum ștergeți totul", "c": ["Deschideți **{settings}** și alegeți **{eraseTitle}**. Puteți șterge datele acestui site și din setările browserului.", "Aceasta resetează și opțiunea de a nu fi numărat. Fișierele de copie de rezervă nu sunt atinse."], "add": "erase" },
+      { "id": "others", "h": "Alte site-uri", "c": ["Există linkuri către JW.ORG, GitHub și Vercel. Acele site-uri pot folosi propriile cookie-uri."] }
+    ]
+  },
+  "help": {
+    "lead": "Tot ce vă trebuie ca să deschideți o copie de rezervă, să o modificați și să o aduceți înapoi în JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Cum funcționează", "c": ["1. În JW Library, faceți o copie de rezervă și salvați fișierul.", "2. Apăsați aici **{openBackup}** și alegeți fișierul.", "3. Schimbați ce doriți. Orice pas poate fi anulat.", "4. Apăsați **{export}** și salvați fișierul nou.", "5. Restaurați fișierul nou în JW Library."], "add": "demo" },
+      { "id": "files", "h": "Fișiere de copie de rezervă", "c": [], "qa": [
+        ["Unde găsesc fișierul copiei de rezervă?", ["În JW Library deschideți Studiu personal, apoi meniul, apoi Copiere de rezervă și restaurare și alegeți crearea unei copii. Salvați fișierul sau trimiteți-vi-l. Numele lui se termină în .jwlibrary."]],
+        ["Cum pun fișierul nou înapoi în JW Library?", ["1. Mai întâi faceți o copie de rezervă nouă în JW Library, ca să puteți reveni oricând.", "2. Deschideți Studiu personal, apoi meniul, apoi Copiere de rezervă și restaurare.", "3. Alegeți Restaurare și selectați fișierul nou.", "Restaurarea înlocuiește tot ce aveți în JW Library pe acel dispozitiv."]],
+        ["Va accepta JW Library fișierul nou?", ["Fișierul păstrează același format și aceeași versiune și este verificat înainte de salvare. Dar JW Library se poate schimba oricând, așa că păstrați mereu o copie recentă făcută chiar de JW Library."]],
+        ["Este modificat fișierul meu original?", ["Nu. LibKit doar îl citește. Exportul creează un fișier nou."]]
+      ] },
+      { "id": "devices", "h": "Mai multe dispozitive", "c": [], "qa": [
+        ["Cum adun notițele de pe două dispozitive?", ["1. Faceți o copie de rezervă pe fiecare dispozitiv.", "2. Deschideți una dintre ele aici.", "3. Mergeți la **{merge}**, apăsați **{addBackups}** și alegeți-o pe cealaltă.", "4. Verificați ce va fi adus și uniți.", "5. Exportați fișierul nou și restaurați-l pe ambele dispozitive."]],
+        ["De ce au reapărut notițe șterse după unire?", ["Erau încă în cealaltă copie. LibKit nu poate ști că le-ați șters intenționat. Ștergeți-le din nou sau apăsați **{undo}**."]],
+        ["Pot recupera notițe pe care le-am șters?", ["Da, dacă aveți o copie mai veche care încă le conține. Deschideți copia actuală, mergeți la **{merge}** și adăugați-o pe cea mai veche."]]
+      ] },
+      { "id": "editing", "h": "Editare", "c": [], "qa": [
+        ["De ce nu văd textul evidențiat?", ["JW Library salvează doar locul și culoarea evidențierii. Textul este în publicație, de aceea există un link către site."]],
+        ["Cum anulez o modificare?", ["Apăsați **{undo}** de câte ori este nevoie. Secțiunea **{changes}** arată tot ce diferă de fișierul deschis, iar acolo puteți readuce elemente individuale."]],
+        ["Cum îmi tipăresc notițele sau le salvez în Word?", ["Deschideți **{more}** și alegeți **{saveAs}**. Puteți alege Word, PDF, Markdown, un tabel și alte formate."]],
+        ["Cum partajez în siguranță o copie de rezervă?", ["Secțiunea **{private}** creează un duplicat cu parolă. Poate crea și un duplicat fără cuvintele dvs., util când cereți ajutor cuiva."]]
+      ] },
+      { "id": "problems", "h": "Dacă ceva nu merge", "c": [], "qa": [
+        ["Fișierul nu se deschide", ["- Verificați că numele se termină în .jwlibrary și că fișierul a fost descărcat complet.", "- Faceți din nou copia de rezervă în JW Library și încercați fișierul nou.", "- Dacă mesajul spune că această copie provine dintr-o versiune mai nouă, LibKit nu acceptă încă acea versiune."]],
+        ["Copia este deteriorată sau are greșeli", ["Deschideți **{repair}**. LibKit arată ce a găsit și nu schimbă nimic până nu alegeți."]],
+        ["Fila s-a închis înainte de export", ["Deschideți din nou LibKit în același browser. Dacă s-a păstrat o ciornă, apăsați **{continue}** pe ecranul de pornire. Copiile deschise cu parolă nu au ciornă."]],
+        ["Merge greu sau rămâne fără memorie", ["Copiile cu multe videoclipuri au nevoie de multă memorie. Închideți alte file sau folosiți un computer."]]
+      ] },
+      { "id": "safety", "h": "Confidențialitate și folosire offline", "c": [], "qa": [
+        ["Sunt în siguranță datele mele?", ["Fișierul este citit și modificat doar în browserul dvs. Nu există un server care să îl primească. Mai multe pe pagina [{privacy}](privacy)."]],
+        ["Cum pot verifica singur acest lucru?", ["1. Deschideți această pagină și opriți internetul.", "2. Deschideți copia, schimbați ceva și exportați. Totul funcționează.", "3. Sau deschideți fila Rețea din instrumentele pentru dezvoltatori ale browserului și vedeți că fișierul nu este trimis."]],
+        ["Îl pot folosi fără internet?", ["Da, după prima vizită. Adăugați LibKit pe ecranul principal sau instalați-l din meniul browserului."]],
+        ["Cum șterg totul de pe acest dispozitiv?", ["Deschideți **{settings}** și alegeți **{eraseTitle}**. Fișierele de copie de rezervă nu sunt atinse."]]
+      ] },
+      { "id": "keys", "h": "Tastatură", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Mai aveți nevoie de ajutor?", "c": ["Scrieți-ne un e-mail. Spuneți ce dispozitiv și ce browser folosiți și ce mesaj vedeți. Vă rugăm să nu trimiteți copia de rezervă: conține notițe personale.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

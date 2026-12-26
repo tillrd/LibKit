@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+public/engine/
+*.jwlibrary
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.vercel/
+.env*
+# Third-party skills: some of them have no redistribution license
+.claude/
+cli/core.mjs
+test-export/

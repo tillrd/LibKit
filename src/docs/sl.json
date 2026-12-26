@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Zadnja posodobitev: {date}",
+    "brief": "Na kratko",
+    "contents": "Na tej strani",
+    "prevails": "To je prevod za lažje razumevanje. Če se razlikuje od angleške različice, velja angleška različica.",
+    "find": "Iskanje po pomoči",
+    "nothing": "Ni zadetkov. Poskusite z drugo besedo.",
+    "keep": "Kako dolgo",
+    "tech": "Tehnično ime",
+    "documents": "Dokumenti"
+  },
+  "about": {
+    "lead": "LibKit odpre varnostno kopijo JW Library in prikaže vse, kar je v njej: zapiske, označbe, zaznamke, oznake in sezname predvajanja. Po njih lahko iščete, jih urejate, združujete in popravljate, nato pa shranite novo varnostno kopijo.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Kaj je tu pomembno", "c": ["- **Vaša datoteka ostane pri vas.** Odpre in spreminja se v vaši napravi in se nikoli nikamor ne naloži.", "- **Izvirnik je varen.** LibKit nikoli ne piše v datoteko, ki ste jo odprli. Izvoz ustvari novo datoteko in jo najprej preveri.", "- **Brezplačno za vse.** Brez računa, brez plačila in brez oglasov."] },
+      { "id": "independent", "h": "Neodvisen projekt", "c": ["LibKit ni povezan z Jehovovimi pričami ali JW.ORG in ga niso odobrili. Ne vsebuje publikacij in s tega spletnega mesta ničesar ne prenaša.", "JW Library in JW.ORG sta imeni, ki pripadata svojemu lastniku. Tu sta uporabljeni samo za navedbo, s katerimi datotekami deluje aplikacija."] },
+      { "id": "author", "h": "Avtor", "c": ["LibKit izdeluje [@tillrd](github). Vprašanja, prijave napak in zamisli so dobrodošli po e-pošti.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licence", "c": ["LibKit je na voljo pod [licenco PolyForm Shield](license).", "Izdelan je s SQLite, sql.js, fflate, Preact in Next.js. Seznam jezikov publikacij je iz JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Ta stran pojasnjuje, kaj se zgodi z vašimi podatki, ko uporabljate LibKit: kaj ostane v vaši napravi, kaj prejme naš ponudnik gostovanja in kaj lahko glede tega storite.",
+    "brief": ["Vaša varnostna kopija se odpre in spreminja samo v vaši napravi. Nikoli se ne pošlje nam ali komur koli drugemu.", "Ni računa, ni oglasov in ni prodaje podatkov.", "Obiski spletnega mesta se štejejo brez piškotkov. To lahko izklopite."],
+    "parts": [
+      { "id": "who", "h": "Kdo je odgovoren", "c": ["LibKit izdeluje in upravlja [@tillrd](github), na tej strani imenovan »mi«. Glede zasebnosti nas lahko kontaktirate po e-pošti.", "[{help}](help)"] },
+      { "id": "file", "h": "Vaša varnostna kopija", "c": ["Varnostna kopija lahko vsebuje osebne zapiske in razkriva vaše prepričanje. Zato LibKit deluje brez strežnika, ki bi prejemal datoteke.", "- Datoteko bere, spreminja in shranjuje vaš brskalnik, v vaši napravi.", "- Ne vidimo niti njene vsebine niti imena niti velikosti.", "- Izvirna datoteka se nikoli ne spremeni. Izvoz ustvari novo datoteko.", "Če novo datoteko delite ali jo hranite v oblaku, veljajo pravila te storitve."] },
+      { "id": "device", "h": "Kaj se shrani v vaši napravi", "c": ["Da bi dobro deloval, LibKit v vašem brskalniku hrani nekaj stvari: nastavitve, shranjene filtre in dejanja, osnutek odprte kopije in datoteke same aplikacije. Do njih nimamo dostopa.", "Osnutek vsebuje izvod varnostne kopije in ni šifriran. Izbriše se, ko kopijo zaprete. V skupnem računalniku v nastavitvah izklopite **{keepDraft}**.", "Celoten seznam je na strani [»{cookies}«](cookies)."] },
+      { "id": "visits", "h": "Štetje obiskov", "c": ["Uporabljamo Vercel Web Analytics, da izvemo, koliko ljudi obišče spletno mesto in katere strani odprejo. Storitev ne uporablja piškotkov. Ob vsakem ogledu strani lahko Vercel prejme:", "- čas in naslov strani, brez česar koli za »?« ali »#«", "- spletno mesto, s katerega prihajate, če ga vaš brskalnik posreduje", "- vašo približno lokacijo: državo, regijo in mesto", "- vrsto naprave, operacijski sistem in brskalnik", "Za razlikovanje obiskovalcev Vercel iz zahteve ustvari kodo in jo po 24 urah zavrže. Po navedbah Vercel zapisi niso vezani na osebo ali naslov IP.", "Nič iz vaše varnostne kopije ni vključeno, niti njeno ime. To, kar počnete v urejevalniku, se ne šteje."] },
+      { "id": "hosting", "h": "Gostovanje", "c": ["Spletno mesto gosti Vercel Inc., podjetje v Združenih državah. Kot vsak spletni gostitelj Vercel obdeluje tehnične podatke, na primer vaš naslov IP, da dostavi strani in jih zaščiti pred napadi. Ti podatki se lahko obdelujejo v Združenih državah in drugih državah.", "Vercel to opisuje v svojem [pravilniku o zasebnosti](vercel) in v [pojasnilih o zasebnosti pri Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Če nam pišete", "c": ["Če nam pišete po e-pošti, prejmemo vaš naslov in besedilo sporočila. Uporabimo ju samo zato, da vam odgovorimo."] },
+      { "id": "reasons", "h": "Zakaj smemo obdelovati te podatke", "c": ["Kjer zakon zahteva pravno podlago, na primer GDPR v Evropski uniji, se opiramo na svoj zakoniti interes: varno dostavljati spletno mesto in vedeti, ali se uporablja. Podatkov ne uporabljamo za oglaševanje ali izdelavo profilov in o vas ne sprejemamo avtomatiziranih odločitev."] },
+      { "id": "time", "h": "Kako dolgo se podatki hranijo", "c": ["- **V vaši napravi:** dokler jih ne izbrišete. Brskalniki jih lahko odstranijo tudi sami.", "- **Statistika obiskov:** poročila, ki jih vidimo, zajemajo od enega meseca do dveh let, odvisno od našega paketa pri Vercel. Vercel lahko podatke hrani dlje.", "- **Tehnični podatki gostitelja:** tako dolgo, kot določa lastni pravilnik Vercel."] },
+      { "id": "rights", "h": "Vaše izbire in pravice", "c": ["- **Ne dovolite, da vas štejejo.** Vklopite **{noCount}** v nastavitvah ali na strani [»{cookies}«](cookies).", "- **Izbrišite lokalne podatke.** V nastavitvah uporabite **{eraseTitle}**.", "- **Vprašajte nas.** Glede na to, kje živite, imate morda pravico do vpogleda, popravka ali izbrisa svojih podatkov, do ugovora zoper njihovo uporabo in do pritožbe pri organu za varstvo podatkov.", "Ne vodimo računov ali imen, zato običajno ne moremo ugotoviti, kateri zapisi o obisku so vaši."] },
+      { "id": "links", "h": "Povezave na druga spletna mesta", "c": ["Nekatere povezave vodijo na JW.ORG, GitHub ali Vercel. Povezava na JW.ORG vsebuje naslov mesta v publikaciji, ne pa vaših zapiskov. Ko odprete povezavo, veljajo pravila tistega spletnega mesta."] },
+      { "id": "children", "h": "Otroci", "c": ["LibKit nikogar ne sprašuje po imenu, starosti ali kontaktnih podatkih in zavestno ne zbira osebnih podatkov otrok."] },
+      { "id": "changes", "h": "Spremembe te strani", "c": ["Če se spremeni način, kako LibKit ravna s podatki, bomo posodobili to stran in datum na vrhu."] }
+    ]
+  },
+  "terms": {
+    "lead": "Ti pogoji veljajo, ko uporabljate spletno mesto in aplikacijo LibKit. Z uporabo LibKit se z njimi strinjate. Če se ne strinjate, ga prosimo ne uporabljajte.",
+    "brief": ["LibKit je brezplačen in neodvisen. Ni izdelek JW.ORG.", "Vedno imejte svežo varnostno kopijo, narejeno v sami aplikaciji JW Library.", "Aplikacija je na voljo takšna, kakršna je, brez jamstva."],
+    "parts": [
+      { "id": "service", "h": "Kaj dela LibKit", "c": ["LibKit omogoča ogledovanje, urejanje, združevanje in popravljanje datotek z varnostnimi kopijami JW Library. Vse poteka v vašem brskalniku. Vaših datotek ne hranimo in jih ne moremo obnoviti namesto vas."] },
+      { "id": "independent", "h": "Neodvisnost", "c": ["LibKit ni povezan z Jehovovimi pričami ali JW.ORG in ga niso odobrili. JW Library in JW.ORG sta imeni, ki pripadata svojemu lastniku, in sta uporabljeni samo za opis datotek, s katerimi deluje aplikacija.", "Za vašo uporabo JW Library in JW.ORG veljajo njihovi lastni pogoji."] },
+      { "id": "backups", "h": "Vaše varnostne kopije", "c": ["Obnovitev datoteke zamenja vse v JW Library v tisti napravi. Preden obnovite datoteko, ki jo je naredil LibKit:", "1. Naredite svežo varnostno kopijo v JW Library.", "2. Hranite jo na varnem, dokler ne preverite rezultata.", "3. Pred izvozom preglejte svoje spremembe v LibKit.", "LibKit preveri vsako novo datoteko, vendar se JW Library lahko kadar koli spremeni, zato ne moremo obljubiti, da jo bo sprejela vsaka različica."] },
+      { "id": "use", "h": "Poštena uporaba", "c": ["Prosimo:", "- odpirajte samo svoje varnostne kopije ali tiste, za katere imate dovoljenje", "- spoštujte avtorske pravice publikacij in medijskih datotek", "- ne napadajte, preobremenjujte ali motite spletnega mesta", "- ne predstavljajte LibKit kot uradni izdelek JW.ORG"] },
+      { "id": "content", "h": "Vaša vsebina", "c": ["Vaši zapiski in datoteke ostanejo vaši. Na njih ne pridobimo nobenih pravic in jih nikoli ne prejmemo."] },
+      { "id": "licence", "h": "Licenca", "c": ["Koda LibKit je na voljo pod [licenco PolyForm Shield](license). Pod pogoji te licence jo lahko uporabljate, kopirate in spreminjate. Ne dovoljuje ponujanja kopije ali druge konkurenčne aplikacije, niti brezplačno. Druge sestavine imajo svoje licence, navedene na strani [»{about}«](about)."] },
+      { "id": "warranty", "h": "Brez jamstva", "c": ["LibKit je na voljo »takšen, kakršen je« in »kolikor je na voljo«, brez kakršnega koli jamstva. Ne obljubljamo, da bo vedno deloval, da bo brez napak ali da bo primeren za določen namen."] },
+      { "id": "liability", "h": "Odgovornost", "c": ["Kolikor dopušča zakon, ne odgovarjamo za izgubljene podatke ali drugo škodo, ki nastane zaradi uporabe LibKit ali nezmožnosti njegove uporabe.", "Nič v teh pogojih ne omejuje pravic ali odgovornosti, ki jih po zakonu ni dovoljeno omejiti, vključno z vašimi pravicami potrošnika."] },
+      { "id": "changes", "h": "Spremembe", "c": ["LibKit lahko spremenimo, začasno ustavimo ali ga prenehamo ponujati. Posodobimo lahko tudi te pogoje. Nova različica velja od datuma na vrhu te strani."] },
+      { "id": "contact", "h": "Stik", "c": ["Vprašanja o teh pogojih lahko pošljete po e-pošti. Stran [»{privacy}«](privacy) pojasnjuje, kako se ravna s podatki.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit ne uporablja piškotkov. Vendar v lastni shrambi vašega brskalnika hrani nekaj stvari, da aplikacija deluje. Ta stran navaja vse.",
+    "brief": ["Ni piškotkov za oglaševanje, sledenje ali statistiko.", "Shranjeno ostane v vaši napravi in se nam ne pošilja.", "Vse lahko kadar koli izbrišete."],
+    "parts": [
+      { "id": "difference", "h": "Piškotki in shramba", "c": ["Piškotek je majhen zapis, ki ga brskalnik pošlje spletnemu mestu ob vsaki zahtevi. Shramba brskalnika je drugačna: njena vsebina ostane v napravi in jo lahko bere samo aplikacija na tem spletnem mestu.", "LibKit uporablja samo shrambo, in to le za stvari, ki jih uporabljate sami. Zato tu ne vidite pasice o piškotkih."] },
+      { "id": "list", "h": "Kaj je shranjeno", "c": [], "rows": [
+        ["Nastavitve", "Zapomni si jezik, videz in ali naj hrani osnutek ter šteje vaše obiske.", "Dokler jih ne izbrišete", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Shranjeni filtri in dejanja", "Hrani filtre in dejanja, ki ste jih sami ustvarili in poimenovali.", "Dokler jih ne izbrišete", "localStorage: bs.smart, bs.scripts"],
+        ["Osnutek", "Vsebuje izvod odprte varnostne kopije z vašimi spremembami, da se ob zaprtju zavihka nič ne izgubi.", "Dokler ne zaprete kopije ali izbrišete osnutka", "IndexedDB: backup-studio"],
+        ["Datoteke aplikacije", "Omogočajo, da se LibKit hitro zažene in deluje brez interneta. O vas ne vsebujejo ničesar.", "Do naslednje različice", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Štetje obiskov", "c": ["Vercel Web Analytics šteje obiske brez piškotkov. Stran [»{privacy}«](privacy) pojasnjuje, kaj storitev prejme. Če ne želite, da vas v tem brskalniku štejejo, vklopite to stikalo:"], "add": "count" },
+      { "id": "erase", "h": "Kako izbrisati vse", "c": ["Odprite **{settings}** in izberite **{eraseTitle}**. Podatke tega spletnega mesta lahko počistite tudi v nastavitvah brskalnika.", "S tem se ponastavi tudi izbira, da vaših obiskov ne štejemo. Vaše datoteke z varnostnimi kopijami ostanejo nedotaknjene."], "add": "erase" },
+      { "id": "others", "h": "Druga spletna mesta", "c": ["Povezave vodijo na JW.ORG, GitHub in Vercel. Ta spletna mesta lahko uporabljajo svoje piškotke."] }
+    ]
+  },
+  "help": {
+    "lead": "Vse, kar potrebujete, da odprete varnostno kopijo, jo spremenite in vrnete v JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Kako deluje", "c": ["1. V JW Library naredite varnostno kopijo in shranite datoteko.", "2. Tukaj pritisnite **{openBackup}** in izberite datoteko.", "3. Spremenite, kar želite. Vsak korak lahko razveljavite.", "4. Pritisnite **{export}** in shranite novo datoteko.", "5. Obnovite novo datoteko v JW Library."], "add": "demo" },
+      { "id": "files", "h": "Datoteke z varnostnimi kopijami", "c": [], "qa": [
+        ["Kje najdem datoteko z varnostno kopijo?", ["V JW Library odprite Osebno preučevanje, nato meni, nato Varnostno kopiranje in obnovitev ter izberite Ustvari varnostno kopijo. Shranite datoteko ali si jo pošljite. Njeno ime se konča z .jwlibrary."]],
+        ["Kako vrnem novo datoteko v JW Library?", ["1. Najprej v JW Library naredite svežo varnostno kopijo, da se lahko vedno vrnete.", "2. Odprite Osebno preučevanje, nato meni ter Varnostno kopiranje in obnovitev.", "3. Izberite Obnovi in nato novo datoteko.", "Obnovitev zamenja vse, kar imate v JW Library v tisti napravi."]],
+        ["Ali bo JW Library sprejela novo datoteko?", ["Datoteka ohrani isto obliko in različico ter se pred shranjevanjem preveri. JW Library pa se lahko kadar koli spremeni, zato vedno imejte svežo kopijo, narejeno v JW Library."]],
+        ["Ali se moja izvirna datoteka spremeni?", ["Ne. LibKit jo samo prebere. Izvoz ustvari novo datoteko."]]
+      ] },
+      { "id": "devices", "h": "Več naprav", "c": [], "qa": [
+        ["Kako združim zapiske iz dveh naprav?", ["1. Na vsaki napravi naredite varnostno kopijo.", "2. Eno od njih odprite tukaj.", "3. Pojdite na **{merge}**, pritisnite **{addBackups}** in izberite drugo.", "4. Preverite, kaj bo dodano, in združite.", "5. Izvozite novo datoteko in jo obnovite v obeh napravah."]],
+        ["Zakaj so se po združitvi vrnili izbrisani zapiski?", ["Še vedno so bili v drugi kopiji. LibKit ne more vedeti, da ste jih izbrisali namenoma. Izbrišite jih znova ali pritisnite **{undo}**."]],
+        ["Ali lahko vrnem izbrisane zapiske?", ["Da, če imate starejšo kopijo, v kateri so še. Odprite trenutno kopijo, pojdite na **{merge}** in dodajte starejšo."]]
+      ] },
+      { "id": "editing", "h": "Urejanje", "c": [], "qa": [
+        ["Zakaj ne vidim označenega besedila?", ["JW Library shrani le mesto in barvo označbe. Besedilo je v publikaciji, zato je dodana povezava na spletno mesto."]],
+        ["Kako razveljavim spremembo?", ["Pritisnite **{undo}** tolikokrat, kot potrebujete. Razdelek **{changes}** prikazuje vse, kar se razlikuje od odprte datoteke, in tam lahko vrnete posamezne elemente."]],
+        ["Kako natisnem zapiske ali jih shranim v Word?", ["Odprite **{more}** in izberite **{saveAs}**. Izberete lahko Word, PDF, Markdown, tabelo in druge oblike."]],
+        ["Kako varno delim varnostno kopijo?", ["Razdelek **{private}** naredi kopijo z geslom. Naredi lahko tudi kopijo brez vaših besedil, kar je uporabno, ko koga prosite za pomoč."]]
+      ] },
+      { "id": "problems", "h": "Če gre kaj narobe", "c": [], "qa": [
+        ["Datoteka se ne odpre", ["- Preverite, ali se ime konča z .jwlibrary in ali je bila datoteka prenesena v celoti.", "- V JW Library znova naredite varnostno kopijo in poskusite z novo datoteko.", "- Če sporočilo pravi, da je kopija iz novejše različice, LibKit te različice še ne podpira."]],
+        ["Varnostna kopija je poškodovana ali ima napake", ["Odprite **{repair}**. LibKit pokaže, kaj je našel, in ničesar ne spremeni, dokler ne izberete."]],
+        ["Zavihek se je zaprl pred izvozom", ["Znova odprite LibKit v istem brskalniku. Če je osnutek ohranjen, na začetnem zaslonu pritisnite **{continue}**. Kopije, odprte z geslom, nimajo osnutka."]],
+        ["Deluje počasi ali zmanjkuje pomnilnika", ["Kopije z veliko videi potrebujejo veliko pomnilnika. Zaprite druge zavihke ali uporabite računalnik."]]
+      ] },
+      { "id": "safety", "h": "Zasebnost in uporaba brez interneta", "c": [], "qa": [
+        ["Ali je to varno za moje podatke?", ["Datoteka se bere in spreminja samo v vašem brskalniku. Noben strežnik je ne prejme. Več na strani [»{privacy}«](privacy)."]],
+        ["Kako lahko to preverim?", ["1. Odprite to stran in izklopite internet.", "2. Odprite svojo kopijo, kaj spremenite in izvozite. Vse deluje.", "3. Ali pa v razvijalskih orodjih brskalnika odprite zavihek Omrežje in videli boste, da se datoteka ne pošilja."]],
+        ["Ali jo lahko uporabljam brez interneta?", ["Da, po prvem obisku. Dodajte LibKit na začetni zaslon ali ga namestite iz menija brskalnika."]],
+        ["Kako izbrišem vse iz te naprave?", ["Odprite **{settings}** in izberite **{eraseTitle}**. Vaše datoteke z varnostnimi kopijami ostanejo nedotaknjene."]]
+      ] },
+      { "id": "keys", "h": "Tipkovnica", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Še vedno potrebujete pomoč?", "c": ["Pišite nam po e-pošti. Navedite, katero napravo in brskalnik uporabljate in katero sporočilo vidite. Prosimo, ne pošiljajte svoje varnostne kopije: vsebuje osebne zapiske.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

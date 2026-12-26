@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Kemas kini terakhir: {date}",
+    "brief": "Ringkasnya",
+    "contents": "Pada halaman ini",
+    "prevails": "Ini terjemahan untuk kemudahan anda. Jika ia berbeza daripada versi bahasa Inggeris, versi bahasa Inggeris terpakai.",
+    "find": "Cari dalam bantuan",
+    "nothing": "Tiada apa-apa ditemui. Cuba perkataan lain.",
+    "keep": "Berapa lama",
+    "tech": "Nama teknikal",
+    "documents": "Dokumen"
+  },
+  "about": {
+    "lead": "LibKit membuka sandaran JW Library dan memaparkan semua kandungannya: nota, serlahan, penanda buku, tag dan senarai main. Anda boleh mencari, menyunting, menggabung dan membaikinya, kemudian menyimpan sandaran baharu.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Perkara yang penting di sini", "c": ["- **Fail anda kekal dengan anda.** Fail dibuka dan diubah pada peranti anda dan tidak sekali-kali dimuat naik.", "- **Fail asal selamat.** LibKit tidak sekali-kali menulis pada fail yang anda buka. Eksport mencipta fail baharu dan memeriksanya dahulu.", "- **Percuma untuk semua.** Tiada akaun, tiada bayaran, tiada iklan."] },
+      { "id": "independent", "h": "Projek bebas", "c": ["LibKit tidak bergabung dengan atau diluluskan oleh Saksi-Saksi Yehuwa atau JW.ORG. Ia tidak mengandungi penerbitan dan tidak memuat turun apa-apa daripada laman itu.", "JW Library dan JW.ORG ialah nama milik pemiliknya. Nama itu digunakan di sini hanya untuk menyatakan fail yang disokong oleh aplikasi ini."] },
+      { "id": "author", "h": "Pembuat", "c": ["LibKit dibuat oleh [@tillrd](github). Soalan, laporan kesilapan dan idea dialu-alukan melalui e-mel.", "[{help}](help)"] },
+      { "id": "licences", "h": "Lesen", "c": ["LibKit disediakan di bawah [lesen PolyForm Shield](license).", "Ia dibina dengan SQLite, sql.js, fflate, Preact dan Next.js. Senarai bahasa penerbitan diambil daripada JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Halaman ini menerangkan apa yang berlaku kepada data anda apabila anda menggunakan LibKit: apa yang kekal pada peranti anda, apa yang diterima oleh penyedia pengehosan kami, dan apa yang boleh anda lakukan.",
+    "brief": ["Sandaran anda dibuka dan diubah pada peranti anda sahaja. Ia tidak sekali-kali dihantar kepada kami atau sesiapa pun.", "Tiada akaun, tiada iklan dan tiada penjualan data.", "Lawatan ke laman dikira tanpa kuki. Anda boleh mematikannya."],
+    "parts": [
+      { "id": "who", "h": "Siapa yang bertanggungjawab", "c": ["LibKit dibuat dan dikendalikan oleh [@tillrd](github), yang dipanggil “kami” pada halaman ini. Anda boleh menghubungi kami tentang privasi melalui e-mel.", "[{help}](help)"] },
+      { "id": "file", "h": "Sandaran anda", "c": ["Sandaran mungkin mengandungi nota peribadi dan boleh mendedahkan kepercayaan anda. Sebab itu LibKit berfungsi tanpa pelayan yang menerima fail.", "- Fail dibaca, diubah dan disimpan oleh pelayar anda, pada peranti anda.", "- Kami tidak dapat melihat kandungan, nama atau saiznya.", "- Fail asal tidak pernah diubah. Eksport mencipta fail baharu.", "Jika anda berkongsi fail baharu atau menyimpannya di awan, peraturan perkhidmatan itu terpakai."] },
+      { "id": "device", "h": "Apa yang disimpan pada peranti anda", "c": ["Untuk berfungsi dengan baik, LibKit menyimpan beberapa perkara dalam pelayar anda: tetapan, penapis dan tindakan yang disimpan, draf sandaran yang dibuka, dan fail aplikasi itu sendiri. Kami tidak mempunyai akses kepadanya.", "Draf mengandungi salinan sandaran dan tidak disulitkan. Ia dipadam apabila anda menutup sandaran. Pada komputer yang dikongsi, matikan **{keepDraft}** dalam tetapan.", "Senarai penuh ada di halaman [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Pengiraan lawatan", "c": ["Kami menggunakan Vercel Web Analytics untuk mengetahui berapa ramai orang melawat laman dan halaman yang mereka buka. Ia tidak menggunakan kuki. Bagi setiap paparan halaman, Vercel mungkin menerima:", "- masa dan alamat halaman, tanpa apa-apa selepas “?” atau “#”", "- laman yang anda datangi, jika pelayar anda menyampaikannya", "- anggaran lokasi anda: negara, wilayah dan bandar", "- jenis peranti, sistem pengendalian dan pelayar", "Untuk membezakan pelawat, Vercel mencipta kod daripada permintaan akses dan membuangnya selepas 24 jam. Menurut Vercel, rekod itu tidak dikaitkan dengan seseorang atau alamat IP.", "Tiada apa-apa daripada sandaran anda disertakan, termasuk namanya. Apa yang anda lakukan di dalam penyunting tidak dikira."] },
+      { "id": "hosting", "h": "Pengehosan", "c": ["Laman ini dihoskan oleh Vercel Inc., sebuah syarikat di Amerika Syarikat. Seperti mana-mana hos web, Vercel memproses data teknikal seperti alamat IP anda untuk menghantar halaman dan melindunginya daripada serangan. Data ini boleh diproses di Amerika Syarikat dan negara lain.", "Vercel menerangkannya dalam [dasar privasi](vercel) dan dalam [nota privasi tentang Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Jika anda menulis kepada kami", "c": ["Jika anda menulis e-mel kepada kami, kami menerima alamat anda dan teks mesej anda. Kami menggunakannya hanya untuk membalas anda."] },
+      { "id": "reasons", "h": "Mengapa kami boleh memproses data ini", "c": ["Apabila undang-undang meminta asas undang-undang, seperti GDPR di Kesatuan Eropah, kami bergantung pada kepentingan sah kami: untuk menyampaikan laman dengan selamat dan mengetahui sama ada ia digunakan. Kami tidak menggunakan data untuk pengiklanan atau membina profil, dan kami tidak membuat keputusan automatik tentang anda."] },
+      { "id": "time", "h": "Berapa lama data disimpan", "c": ["- **Pada peranti anda:** sehingga anda memadamnya. Pelayar juga mungkin membuangnya sendiri.", "- **Statistik lawatan:** laporan yang kami lihat meliputi antara satu bulan hingga dua tahun, bergantung pada pelan kami dengan Vercel. Vercel mungkin menyimpan data itu lebih lama.", "- **Data teknikal hos:** selama yang ditetapkan oleh dasar Vercel sendiri."] },
+      { "id": "rights", "h": "Pilihan dan hak anda", "c": ["- **Jangan dikira.** Hidupkan **{noCount}** dalam tetapan atau di halaman [{cookies}](cookies).", "- **Padam data setempat.** Gunakan **{eraseTitle}** dalam tetapan.", "- **Minta kepada kami.** Bergantung pada tempat tinggal anda, anda mungkin berhak melihat, membetulkan atau memadam data anda, membantah penggunaannya dan membuat aduan kepada pihak berkuasa perlindungan data.", "Kami tidak menyimpan akaun atau nama, jadi biasanya kami tidak dapat mengetahui rekod lawatan yang mana milik anda."] },
+      { "id": "links", "h": "Pautan ke laman lain", "c": ["Sesetengah pautan menuju ke JW.ORG, GitHub atau Vercel. Pautan ke JW.ORG mengandungi alamat tempat itu dalam penerbitan, tetapi bukan nota anda. Selepas anda membuka pautan, peraturan laman itu terpakai."] },
+      { "id": "children", "h": "Kanak-kanak", "c": ["LibKit tidak meminta nama, umur atau butiran hubungan daripada sesiapa dan tidak dengan sengaja mengumpul data peribadi daripada kanak-kanak."] },
+      { "id": "changes", "h": "Perubahan pada halaman ini", "c": ["Jika cara LibKit mengendalikan data berubah, kami akan mengemas kini halaman ini dan tarikh di bahagian atas."] }
+    ]
+  },
+  "terms": {
+    "lead": "Terma ini terpakai apabila anda menggunakan laman web dan aplikasi LibKit. Dengan menggunakan LibKit, anda bersetuju dengannya. Jika anda tidak bersetuju, harap jangan gunakannya.",
+    "brief": ["LibKit percuma dan bebas. Ia bukan produk JW.ORG.", "Sentiasa simpan sandaran terkini yang dibuat oleh JW Library sendiri.", "Aplikasi ini disediakan seadanya, tanpa jaminan."],
+    "parts": [
+      { "id": "service", "h": "Apa yang dilakukan LibKit", "c": ["LibKit membolehkan anda melihat, menyunting, menggabung dan membaiki fail sandaran JW Library. Semuanya berlaku dalam pelayar anda. Kami tidak menyimpan fail anda dan tidak dapat memulihkannya untuk anda."] },
+      { "id": "independent", "h": "Kebebasan", "c": ["LibKit tidak bergabung dengan atau diluluskan oleh Saksi-Saksi Yehuwa atau JW.ORG. JW Library dan JW.ORG ialah nama milik pemiliknya dan digunakan hanya untuk menerangkan fail yang disokong oleh aplikasi ini.", "Penggunaan JW Library dan JW.ORG oleh anda tertakluk kepada terma masing-masing."] },
+      { "id": "backups", "h": "Sandaran anda", "c": ["Memulihkan fail akan menggantikan semua yang ada dalam JW Library pada peranti itu. Sebelum anda memulihkan fail yang dibuat oleh LibKit:", "1. Buat sandaran baharu dalam JW Library.", "2. Simpan di tempat yang selamat sehingga anda selesai memeriksa hasilnya.", "3. Semak perubahan anda dalam LibKit sebelum eksport.", "LibKit memeriksa setiap fail baharu, tetapi JW Library boleh berubah pada bila-bila masa, jadi kami tidak dapat menjanjikan bahawa setiap versi akan menerimanya."] },
+      { "id": "use", "h": "Penggunaan yang wajar", "c": ["Sila:", "- buka hanya sandaran anda sendiri atau yang anda dibenarkan untuk membukanya", "- hormati hak cipta penerbitan dan media", "- jangan menyerang, membebankan secara berlebihan atau mengganggu laman", "- jangan memperkenalkan LibKit sebagai produk rasmi JW.ORG"] },
+      { "id": "content", "h": "Kandungan anda", "c": ["Nota dan fail anda kekal milik anda. Kami tidak memperoleh sebarang hak ke atasnya dan tidak sekali-kali menerimanya."] },
+      { "id": "licence", "h": "Lesen", "c": ["Kod LibKit disediakan di bawah [lesen PolyForm Shield](license). Anda boleh menggunakan, menyalin dan mengubahnya mengikut syarat lesen itu. Lesen itu tidak membenarkan anda menawarkan salinan atau aplikasi pesaing lain, walaupun percuma. Komponen lain mempunyai lesen sendiri, yang disenaraikan di halaman [{about}](about)."] },
+      { "id": "warranty", "h": "Tiada jaminan", "c": ["LibKit disediakan “seadanya” dan “sebagaimana yang tersedia”, tanpa sebarang jenis jaminan. Kami tidak menjanjikan bahawa ia akan sentiasa berfungsi, bebas daripada kesilapan atau sesuai untuk tujuan tertentu."] },
+      { "id": "liability", "h": "Liabiliti", "c": ["Setakat yang dibenarkan oleh undang-undang, kami tidak bertanggungan atas data yang hilang atau kerosakan lain akibat menggunakan LibKit atau tidak dapat menggunakannya.", "Tiada apa-apa dalam terma ini mengehadkan hak atau liabiliti yang tidak dibenarkan oleh undang-undang untuk dihadkan, termasuk hak anda sebagai pengguna."] },
+      { "id": "changes", "h": "Perubahan", "c": ["Kami boleh mengubah LibKit, menghentikannya buat sementara atau berhenti menawarkannya. Kami juga boleh mengemas kini terma ini. Versi baharu terpakai mulai tarikh di bahagian atas halaman ini."] },
+      { "id": "contact", "h": "Hubungi", "c": ["Soalan tentang terma ini boleh dihantar melalui e-mel. Halaman [{privacy}](privacy) menerangkan cara data dikendalikan.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit tidak menggunakan kuki. Ia memang menyimpan beberapa perkara dalam storan pelayar anda sendiri supaya aplikasi berfungsi. Halaman ini menyenaraikan kesemuanya.",
+    "brief": ["Tiada kuki untuk pengiklanan, penjejakan atau statistik.", "Apa yang disimpan kekal pada peranti anda dan tidak dihantar kepada kami.", "Anda boleh memadam kesemuanya pada bila-bila masa."],
+    "parts": [
+      { "id": "difference", "h": "Kuki dan storan", "c": ["Kuki ialah rekod kecil yang dihantar oleh pelayar kepada laman bersama setiap permintaan. Storan pelayar berbeza: kandungannya kekal pada peranti, dan hanya aplikasi di laman ini boleh membacanya.", "LibKit hanya menggunakan storan, dan hanya untuk perkara yang anda gunakan sendiri. Sebab itu anda tidak melihat sepanduk kuki di sini."] },
+      { "id": "list", "h": "Apa yang disimpan", "c": [], "rows": [
+        ["Tetapan", "Mengingati bahasa, tema, serta sama ada draf disimpan dan lawatan anda dikira.", "Sehingga anda memadamnya", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Penapis dan tindakan yang disimpan", "Menyimpan penapis dan tindakan yang anda cipta dan namakan sendiri.", "Sehingga anda memadamnya", "localStorage: bs.smart, bs.scripts"],
+        ["Draf", "Menyimpan salinan sandaran yang dibuka berserta perubahan anda, supaya tiada apa-apa hilang jika tab tertutup.", "Sehingga anda menutup sandaran atau memadam draf", "IndexedDB: backup-studio"],
+        ["Fail aplikasi", "Membolehkan LibKit dimulakan dengan cepat dan berfungsi tanpa internet. Ia tidak mengandungi apa-apa tentang anda.", "Sehingga versi seterusnya", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Pengiraan lawatan", "c": ["Vercel Web Analytics mengira lawatan tanpa kuki. Halaman [{privacy}](privacy) menerangkan apa yang diterimanya. Jika anda tidak mahu dikira dalam pelayar ini, hidupkan suis ini:"], "add": "count" },
+      { "id": "erase", "h": "Cara memadam semuanya", "c": ["Buka **{settings}** dan pilih **{eraseTitle}**. Anda juga boleh mengosongkan data laman ini dalam tetapan pelayar anda.", "Ini turut menetapkan semula pilihan untuk tidak dikira. Fail sandaran anda tidak disentuh."], "add": "erase" },
+      { "id": "others", "h": "Laman lain", "c": ["Pautan menuju ke JW.ORG, GitHub dan Vercel. Laman-laman itu mungkin menggunakan kuki mereka sendiri."] }
+    ]
+  },
+  "help": {
+    "lead": "Semua yang anda perlukan untuk membuka sandaran, mengubahnya dan mengembalikannya ke JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Cara ia berfungsi", "c": ["1. Dalam JW Library, buat sandaran dan simpan fail itu.", "2. Tekan **{openBackup}** di sini dan pilih fail itu.", "3. Ubah apa sahaja. Setiap langkah boleh dibuat asal.", "4. Tekan **{export}** dan simpan fail baharu.", "5. Pulihkan fail baharu dalam JW Library."], "add": "demo" },
+      { "id": "files", "h": "Fail sandaran", "c": [], "qa": [
+        ["Di mana saya boleh cari fail sandaran?", ["Dalam JW Library, buka Pelajaran Peribadi, kemudian menu, kemudian Sandaran dan Pemulihan, dan pilih buat sandaran. Simpan fail itu atau hantar kepada diri sendiri. Namanya berakhir dengan .jwlibrary."]],
+        ["Bagaimana masukkan semula fail baharu ke dalam JW Library?", ["1. Mula-mula buat sandaran baharu dalam JW Library, supaya anda sentiasa boleh kembali.", "2. Buka Pelajaran Peribadi, kemudian menu, kemudian Sandaran dan Pemulihan.", "3. Pilih Pulihkan dan pilih fail baharu.", "Pemulihan akan menggantikan semua yang anda ada dalam JW Library pada peranti itu."]],
+        ["Adakah JW Library akan terima fail baharu?", ["Fail itu mengekalkan format dan versi yang sama serta diperiksa sebelum disimpan. Tetapi JW Library boleh berubah pada bila-bila masa, jadi sentiasa simpan sandaran terkini yang dibuat oleh JW Library sendiri."]],
+        ["Adakah fail asal saya diubah?", ["Tidak. LibKit hanya membacanya. Eksport mencipta fail baharu."]]
+      ] },
+      { "id": "devices", "h": "Beberapa peranti", "c": [], "qa": [
+        ["Bagaimana gabungkan nota daripada dua peranti?", ["1. Buat sandaran pada setiap peranti.", "2. Buka salah satu daripadanya di sini.", "3. Pergi ke **{merge}**, tekan **{addBackups}** dan pilih yang satu lagi.", "4. Semak apa yang akan dibawa masuk dan gabungkan.", "5. Eksport fail baharu dan pulihkannya pada kedua-dua peranti."]],
+        ["Mengapa nota yang dipadam muncul semula selepas digabungkan?", ["Nota itu masih ada dalam sandaran yang satu lagi. LibKit tidak dapat tahu bahawa anda sengaja memadamnya. Padamnya sekali lagi atau tekan **{undo}**."]],
+        ["Bolehkah saya dapatkan semula nota yang telah saya padam?", ["Boleh, jika anda mempunyai sandaran lama yang masih mengandunginya. Buka sandaran semasa anda, pergi ke **{merge}** dan tambah sandaran lama itu."]]
+      ] },
+      { "id": "editing", "h": "Menyunting", "c": [], "qa": [
+        ["Mengapa saya tidak nampak teks yang diserlahkan?", ["JW Library hanya menyimpan tempat dan warna serlahan. Teksnya ada dalam penerbitan, jadi ada pautan ke laman itu."]],
+        ["Bagaimana batalkan sesuatu perubahan?", ["Tekan **{undo}** seberapa kali yang anda perlukan. Bahagian **{changes}** memaparkan semua yang berbeza daripada fail yang anda buka, dan di situ anda boleh mengembalikan item satu demi satu."]],
+        ["Bagaimana cetak nota saya atau simpan ke Word?", ["Buka **{more}** dan pilih **{saveAs}**. Anda boleh memilih Word, PDF, Markdown, jadual dan format lain."]],
+        ["Bagaimana kongsi sandaran dengan selamat?", ["Bahagian **{private}** membuat salinan berkata laluan. Ia juga boleh membuat salinan tanpa tulisan anda, yang berguna apabila anda meminta bantuan seseorang."]]
+      ] },
+      { "id": "problems", "h": "Jika ada masalah", "c": [], "qa": [
+        ["Fail tidak dapat dibuka", ["- Pastikan namanya berakhir dengan .jwlibrary dan fail itu telah dimuat turun sepenuhnya.", "- Buat semula sandaran dalam JW Library dan cuba fail baharu.", "- Jika mesej menyatakan sandaran itu daripada versi yang lebih baharu, LibKit belum menyokong versi itu."]],
+        ["Sandaran rosak atau mengandungi kesilapan", ["Buka **{repair}**. LibKit memaparkan apa yang ditemuinya dan tidak mengubah apa-apa sehingga anda memilih."]],
+        ["Tab tertutup sebelum saya mengeksport", ["Buka LibKit semula dalam pelayar yang sama. Jika draf disimpan, tekan **{continue}** pada skrin mula. Sandaran yang dibuka dengan kata laluan tiada draf."]],
+        ["Ia perlahan atau kehabisan memori", ["Sandaran dengan banyak video memerlukan banyak memori. Tutup tab lain atau gunakan komputer."]]
+      ] },
+      { "id": "safety", "h": "Privasi dan penggunaan luar talian", "c": [], "qa": [
+        ["Adakah data saya selamat?", ["Fail dibaca dan diubah hanya di dalam pelayar anda. Tiada pelayan yang menerimanya. Maklumat lanjut di halaman [{privacy}](privacy)."]],
+        ["Bagaimana saya boleh periksa sendiri?", ["1. Buka halaman ini dan matikan internet.", "2. Buka sandaran anda, ubah sesuatu dan eksport. Semuanya berfungsi.", "3. Atau buka tab Rangkaian dalam alat pembangun pelayar dan lihat bahawa fail anda tidak dihantar."]],
+        ["Bolehkah saya menggunakannya tanpa internet?", ["Boleh, selepas lawatan pertama. Tambah LibKit ke skrin utama anda atau pasang daripada menu pelayar."]],
+        ["Bagaimana padam semuanya daripada peranti ini?", ["Buka **{settings}** dan pilih **{eraseTitle}**. Fail sandaran anda tidak disentuh."]]
+      ] },
+      { "id": "keys", "h": "Papan kekunci", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Masih perlukan bantuan?", "c": ["Tulis e-mel kepada kami. Nyatakan peranti dan pelayar yang anda gunakan serta mesej yang anda lihat. Harap jangan hantar sandaran anda: ia mengandungi nota peribadi.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

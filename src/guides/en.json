@@ -1,0 +1,105 @@
+{
+ "ui": { "guides": "Guides", "start": "Open LibKit" },
+ "open-jwlibrary-file": {
+  "title": "How to open a .jwlibrary file",
+  "description": "What a .jwlibrary file is, what it holds and how to open it on a computer or phone to read, search and edit your notes.",
+  "lead": "A .jwlibrary file is a backup made by JW Library. To see what is inside without restoring it, open it in LibKit in your browser. The file stays on your device.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Open the file", "c": [
+    "1. Save the .jwlibrary file on your computer, phone or tablet.",
+    "2. Open LibKit and press **{openBackup}**.",
+    "3. Choose the file. Notes, highlights, bookmarks, tags and playlists appear as lists that you can search."
+   ] },
+   { "id": "inside", "h": "What is inside", "c": [
+    "The file is a ZIP archive with a small database and the media you added yourself.",
+    "- **Included:** notes, tags, highlights, bookmarks, answers in form fields and playlists.",
+    "- **Not included:** the text of publications. For a highlight, the backup keeps only the place and the color."
+   ] },
+   { "id": "trouble", "h": "If it does not open", "c": [
+    "- Check that the name still ends in .jwlibrary. Some mail and chat apps rename files.",
+    "- Download the file again if the transfer was interrupted.",
+    "- If the file is damaged, open **{repair}** to see what can be fixed."
+   ] },
+   { "id": "back", "h": "Put it back into JW Library", "c": [
+    "To use the backup in JW Library itself, restore it there. Restoring replaces everything you have in JW Library on that device, so make a fresh backup first. The steps are on the page [{help}](help)."
+   ] }
+  ]
+ },
+ "merge-jw-library-backups": {
+  "title": "How to merge two JW Library backups",
+  "description": "Join notes, highlights and bookmarks from a phone, tablet or computer into one JW Library backup, step by step.",
+  "lead": "Restoring a backup in JW Library replaces what is on the device. To keep the notes from both devices, merge the two backups into one file first, then restore that file on each device.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Merge the backups", "c": [
+    "1. Make a backup in JW Library on each device.",
+    "2. Open LibKit, press **{openBackup}** and choose the first file.",
+    "3. Go to **{merge}**, press **{addBackups}** and choose the second file.",
+    "4. Look at what will be brought in, then merge.",
+    "5. Press **{export}** to save the new file.",
+    "6. Restore the new file in JW Library on each device."
+   ] },
+   { "id": "differs", "h": "If the same note differs", "c": [
+    "You decide what happens when an item is in both backups and differs:",
+    "- **{policy_newest}:** suits most people.",
+    "- **{policy_mine}:** only adds what is missing.",
+    "- **{policy_theirs}:** replaces what differs.",
+    "- **{policy_both}:** different notes are added as copies."
+   ] },
+   { "id": "after", "h": "Good to know", "c": [
+    "- Notes that you deleted on one device come back if the other backup still has them.",
+    "- Merging does not keep devices in sync. After new changes on both, merge again.",
+    "- Keep the two original backups until you have checked the result."
+   ] }
+  ]
+ },
+ "restore-deleted-notes": {
+  "title": "How to recover deleted notes in JW Library",
+  "description": "Bring back deleted JW Library notes from an older backup without losing the notes you have made since.",
+  "lead": "Deleted notes can be brought back if you have an older backup that still contains them. LibKit adds them to your current backup, so your newer notes stay.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Bring the notes back", "c": [
+    "1. Make a fresh backup in JW Library.",
+    "2. Open it in LibKit with **{openBackup}**.",
+    "3. Go to **{merge}**, press **{addBackups}** and choose the older backup.",
+    "4. Select the notes you want back and bring them in.",
+    "5. Press **{export}** and restore the new file in JW Library."
+   ] },
+   { "id": "find", "h": "Where to look for an older backup", "c": [
+    "Search for files that end in .jwlibrary:",
+    "- in the downloads folder and in the files on your phone",
+    "- in cloud storage",
+    "- in messages and emails that you sent to yourself",
+    "- on an old phone, tablet or computer. If JW Library is still there, make a backup on it."
+   ] },
+   { "id": "none", "h": "If there is no older backup", "c": [
+    "LibKit can’t recover notes that are in no backup. If the notes are still on another device, make a backup there before you restore anything on it."
+   ] }
+  ]
+ },
+ "export-notes": {
+  "title": "How to export JW Library notes to Word or PDF",
+  "description": "Save your JW Library notes as Word, PDF, Markdown, CSV or plain text, or print them, right in the browser.",
+  "lead": "Open a JW Library backup in LibKit to save your notes as a Word document, a PDF, a table or text. You need no account, and the backup is not uploaded.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Save the notes", "c": [
+    "1. Make a backup in JW Library and open it in LibKit with **{openBackup}**.",
+    "2. Open **{more}** and choose **{saveAs}**.",
+    "3. Choose a format and save the file."
+   ] },
+   { "id": "formats", "h": "Which format to choose", "c": [
+    "- **{fmt_docx}:** a document to read and edit.",
+    "- **{fmt_print}:** in the print window, choose to save as PDF.",
+    "- **{fmt_csv}:** for Excel, Numbers and Google Sheets. It can be imported back.",
+    "- **{fmt_md}** or **{fmt_obsidian}:** for note-taking apps.",
+    "- **{fmt_txt}:** opens anywhere."
+   ] },
+   { "id": "highlights", "h": "What about highlights", "c": [
+    "JW Library saves only the place and color of a highlight, not its words. That is why the highlighted text itself is not in the backup."
+   ] }
+  ]
+ }
+}

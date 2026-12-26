@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Atnaujinta: {date}",
+    "brief": "Trumpai",
+    "contents": "Šiame puslapyje",
+    "prevails": "Tai vertimas jūsų patogumui. Jei jis skiriasi nuo versijos anglų kalba, galioja versija anglų kalba.",
+    "find": "Ieškoti pagalboje",
+    "nothing": "Nieko nerasta. Pabandykite kitą žodį.",
+    "keep": "Kiek laiko",
+    "tech": "Techninis pavadinimas",
+    "documents": "Dokumentai"
+  },
+  "about": {
+    "lead": "LibKit atveria JW Library atsarginę kopiją ir parodo viską, kas joje yra: užrašus, paryškinimus, žymeles, gaires ir grojaraščius. Juose galima ieškoti, juos redaguoti, sujungti ir taisyti, o tada įrašyti naują atsarginę kopiją.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Kas čia svarbiausia", "c": ["- **Failas lieka pas jus.** Jis atveriamas ir keičiamas jūsų įrenginyje ir niekada neįkeliamas į serverį.", "- **Originalas saugus.** LibKit niekada nerašo į jūsų atvertą failą. Eksportuojant sukuriamas naujas failas, kuris pirmiausia patikrinamas.", "- **Nemokama visiems.** Jokios paskyros, jokių mokėjimų, jokių reklamų."] },
+      { "id": "independent", "h": "Nepriklausomas projektas", "c": ["LibKit nesusijęs su Jehovos liudytojais ar JW.ORG ir nėra jų patvirtintas. Jame nėra leidinių ir jis nieko neatsisiunčia iš tos svetainės.", "JW Library ir JW.ORG yra jų savininkui priklausantys pavadinimai. Čia jie vartojami tik nurodyti, su kokiais failais veikia programa."] },
+      { "id": "author", "h": "Autorius", "c": ["LibKit kuria [@tillrd](github). Klausimai, pranešimai apie klaidas ir idėjos laukiami el. paštu.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licencijos", "c": ["LibKit platinamas pagal [PolyForm Shield licenciją](license).", "Sukurta naudojant SQLite, sql.js, fflate, Preact ir Next.js. Leidinių kalbų sąrašas paimtas iš JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Šiame puslapyje paaiškinama, kas nutinka jūsų duomenims naudojantis LibKit: kas lieka jūsų įrenginyje, ką gauna mūsų prieglobos teikėjas ir ką dėl to galite padaryti.",
+    "brief": ["Jūsų atsarginė kopija atveriama ir keičiama tik jūsų įrenginyje. Ji niekada nesiunčiama nei mums, nei kam nors kitam.", "Nėra paskyros, nėra reklamos, duomenys neparduodami.", "Apsilankymai svetainėje skaičiuojami be slapukų. Tai galite išjungti."],
+    "parts": [
+      { "id": "who", "h": "Kas atsakingas", "c": ["LibKit kuria ir prižiūri [@tillrd](github), šiame puslapyje vadinamas „mes“. Privatumo klausimais su mumis galite susisiekti el. paštu.", "[{help}](help)"] },
+      { "id": "file", "h": "Jūsų atsarginė kopija", "c": ["Atsarginėje kopijoje gali būti asmeninių užrašų, ir ji gali atskleisti jūsų įsitikinimus. Todėl LibKit veikia be serverio, kuris gautų failus.", "- Failą jūsų įrenginyje skaito, keičia ir įrašo jūsų naršyklė.", "- Mes nematome nei jo turinio, nei pavadinimo, nei dydžio.", "- Pradinis failas niekada nekeičiamas. Eksportuojant sukuriamas naujas failas.", "Jei naują failą kam nors siunčiate ar laikote debesyje, galioja tos paslaugos taisyklės."] },
+      { "id": "device", "h": "Kas saugoma jūsų įrenginyje", "c": ["Kad gerai veiktų, LibKit jūsų naršyklėje laiko kelis dalykus: nustatymus, įrašytus filtrus ir veiksmus, atvertos atsarginės kopijos juodraštį ir pačios programos failus. Mes prie jų prieigos neturime.", "Juodraštyje yra atsarginės kopijos kopija, ir jis nešifruojamas. Jis ištrinamas, kai užveriate atsarginę kopiją. Jei kompiuteriu naudojasi ir kiti, nustatymuose išjunkite **{keepDraft}**.", "Visas sąrašas pateiktas puslapyje [„{cookies}“](cookies)."] },
+      { "id": "visits", "h": "Apsilankymų skaičiavimas", "c": ["Naudojame Vercel Web Analytics, kad sužinotume, kiek žmonių lankosi svetainėje ir kokius puslapius atveria. Slapukai nenaudojami. Kiekvienos puslapio peržiūros metu Vercel gali gauti:", "- laiką ir puslapio adresą be to, kas eina po „?“ arba „#“", "- svetainę, iš kurios atėjote, jei naršyklė ją perduoda", "- apytikslę jūsų vietą: šalį, regioną ir miestą", "- įrenginio tipą, operacinę sistemą ir naršyklę", "Kad atskirtų lankytojus, Vercel iš užklausos sukuria kodą ir po 24 valandų jį pašalina. Pasak Vercel, įrašai nesiejami su asmeniu ar IP adresu.", "Nieko iš jūsų atsarginės kopijos neperduodama, net jos pavadinimo. Tai, ką darote redaktoriuje, neskaičiuojama."] },
+      { "id": "hosting", "h": "Priegloba", "c": ["Svetainės prieglobą teikia Jungtinių Valstijų bendrovė Vercel Inc. Kaip ir kiekvienas prieglobos teikėjas, Vercel tvarko techninius duomenis, pavyzdžiui, jūsų IP adresą, kad pateiktų puslapius ir apsaugotų juos nuo atakų. Šie duomenys gali būti tvarkomi Jungtinėse Valstijose ir kitose šalyse.", "Vercel tai aprašo savo [privatumo politikoje](vercel) ir [Web Analytics privatumo informacijoje](analytics)."] },
+      { "id": "mail", "h": "Jei mums parašysite", "c": ["Jei parašysite mums el. laišką, gausime jūsų adresą ir laiško tekstą. Juos naudojame tik tam, kad jums atsakytume."] },
+      { "id": "reasons", "h": "Kodėl galime tvarkyti šiuos duomenis", "c": ["Kai įstatymas reikalauja teisinio pagrindo, pavyzdžiui, BDAR Europos Sąjungoje, remiamės savo teisėtu interesu: saugiai pateikti svetainę ir žinoti, ar ja naudojamasi. Duomenų nenaudojame reklamai ar profiliams kurti ir nepriimame dėl jūsų automatizuotų sprendimų."] },
+      { "id": "time", "h": "Kiek laiko saugomi duomenys", "c": ["- **Jūsų įrenginyje:** kol juos ištrinsite. Naršyklės gali juos pašalinti ir pačios.", "- **Apsilankymų statistika:** mūsų matomos ataskaitos apima nuo vieno mėnesio iki dvejų metų, atsižvelgiant į mūsų Vercel planą. Vercel duomenis gali saugoti ilgiau.", "- **Prieglobos teikėjo techniniai duomenys:** tiek, kiek nurodyta pačios Vercel politikoje."] },
+      { "id": "rights", "h": "Jūsų pasirinkimai ir teisės", "c": ["- **Nebūkite skaičiuojami.** Nustatymuose arba puslapyje [„{cookies}“](cookies) įjunkite **{noCount}**.", "- **Ištrinkite vietinius duomenis.** Nustatymuose pasirinkite **{eraseTitle}**.", "- **Klauskite mūsų.** Atsižvelgiant į tai, kur gyvenate, galite turėti teisę susipažinti su savo duomenimis, juos ištaisyti ar ištrinti, nesutikti su jų naudojimu ir pateikti skundą duomenų apsaugos institucijai.", "Neturime nei paskyrų, nei vardų, todėl paprastai negalime nustatyti, kurie apsilankymo įrašai yra jūsų."] },
+      { "id": "links", "h": "Nuorodos į kitas svetaines", "c": ["Kai kurios nuorodos veda į JW.ORG, GitHub ar Vercel. Nuorodoje į JW.ORG yra vietos leidinyje adresas, bet ne jūsų užrašai. Atvėrus nuorodą galioja tos svetainės taisyklės."] },
+      { "id": "children", "h": "Vaikai", "c": ["LibKit nieko neprašo nurodyti vardo, amžiaus ar kontaktinių duomenų ir sąmoningai nerenka vaikų asmens duomenų."] },
+      { "id": "changes", "h": "Šio puslapio pakeitimai", "c": ["Jei pasikeis tai, kaip LibKit tvarko duomenis, atnaujinsime šį puslapį ir datą viršuje."] }
+    ]
+  },
+  "terms": {
+    "lead": "Šios sąlygos galioja, kai naudojatės LibKit svetaine ir programa. Naudodamiesi LibKit su jomis sutinkate. Jei nesutinkate, nesinaudokite.",
+    "brief": ["LibKit yra nemokamas ir nepriklausomas. Tai ne JW.ORG produktas.", "Visada turėkite naują pačios JW Library sukurtą atsarginę kopiją.", "Programa teikiama tokia, kokia yra, be garantijos."],
+    "parts": [
+      { "id": "service", "h": "Ką daro LibKit", "c": ["Su LibKit galite peržiūrėti, redaguoti, sujungti ir taisyti JW Library atsarginių kopijų failus. Viskas vyksta jūsų naršyklėje. Mes nesaugome jūsų failų ir negalime jų už jus atkurti."] },
+      { "id": "independent", "h": "Nepriklausomumas", "c": ["LibKit nesusijęs su Jehovos liudytojais ar JW.ORG ir nėra jų patvirtintas. JW Library ir JW.ORG yra jų savininkui priklausantys pavadinimai ir vartojami tik aprašyti, su kokiais failais veikia programa.", "Jūsų naudojimuisi JW Library ir JW.ORG taikomos jų pačių sąlygos."] },
+      { "id": "backups", "h": "Jūsų atsarginės kopijos", "c": ["Atkuriant failą pakeičiama viskas, kas yra JW Library tame įrenginyje. Prieš atkurdami LibKit sukurtą failą:", "1. JW Library sukurkite naują atsarginę kopiją.", "2. Laikykite ją saugioje vietoje, kol patikrinsite rezultatą.", "3. Prieš eksportuodami peržiūrėkite pakeitimus programoje LibKit.", "LibKit patikrina kiekvieną naują failą, tačiau JW Library gali bet kada pasikeisti, todėl negalime pažadėti, kad kiekviena versija jį priims."] },
+      { "id": "use", "h": "Sąžiningas naudojimas", "c": ["Prašome:", "- atverti tik savo atsargines kopijas arba tas, kurias turite leidimą atverti", "- gerbti leidinių ir medijos autorių teises", "- neatakuoti, neperkrauti ir netrikdyti svetainės", "- nepateikti LibKit kaip oficialaus JW.ORG produkto"] },
+      { "id": "content", "h": "Jūsų turinys", "c": ["Jūsų užrašai ir failai lieka jūsų. Mes neįgyjame į juos jokių teisių ir niekada jų negauname."] },
+      { "id": "licence", "h": "Licencija", "c": ["LibKit kodas platinamas pagal [PolyForm Shield licenciją](license). Jį galite naudoti, kopijuoti ir keisti tos licencijos sąlygomis. Ji neleidžia siūlyti kopijos ar kitos konkuruojančios programos, net ir nemokamai. Kiti komponentai turi savo licencijas, išvardytas puslapyje [„{about}“](about)."] },
+      { "id": "warranty", "h": "Jokios garantijos", "c": ["LibKit teikiamas „toks, koks yra“ ir „kiek prieinamas“, be jokios garantijos. Nežadame, kad jis visada veiks, bus be klaidų ar tiks konkrečiam tikslui."] },
+      { "id": "liability", "h": "Atsakomybė", "c": ["Kiek leidžia įstatymai, neatsakome už prarastus duomenis ar kitą žalą, atsiradusią dėl naudojimosi LibKit arba negalėjimo juo naudotis.", "Niekas šiose sąlygose neapriboja teisių ar atsakomybės, kurių pagal įstatymą apriboti negalima, įskaitant jūsų, kaip vartotojo, teises."] },
+      { "id": "changes", "h": "Pakeitimai", "c": ["Galime pakeisti LibKit, laikinai sustabdyti ar nebeteikti. Taip pat galime atnaujinti šias sąlygas. Nauja versija galioja nuo šio puslapio viršuje nurodytos datos."] },
+      { "id": "contact", "h": "Susisiekti", "c": ["Klausimus dėl šių sąlygų galite siųsti el. paštu. Puslapyje [„{privacy}“](privacy) paaiškinta, kaip tvarkomi duomenys.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit nenaudoja slapukų. Tačiau, kad programa veiktų, kelis dalykus jis laiko pačios jūsų naršyklės saugykloje. Šiame puslapyje jie visi išvardyti.",
+    "brief": ["Jokių slapukų reklamai, sekimui ar statistikai.", "Tai, kas saugoma, lieka jūsų įrenginyje ir mums nesiunčiama.", "Viską galite bet kada ištrinti."],
+    "parts": [
+      { "id": "difference", "h": "Slapukai ir saugykla", "c": ["Slapukas yra nedidelis įrašas, kurį naršyklė siunčia svetainei su kiekviena užklausa. Naršyklės saugykla veikia kitaip: jos turinys lieka įrenginyje, ir jį perskaityti gali tik šios svetainės programa.", "LibKit naudoja tik saugyklą ir tik tam, kuo naudojatės patys. Todėl čia nematote slapukų juostos."] },
+      { "id": "list", "h": "Kas saugoma", "c": [], "rows": [
+        ["Nustatymai", "Įsimena kalbą, temą ir tai, ar laikyti juodraštį bei skaičiuoti jūsų apsilankymus.", "Kol juos ištrinsite", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Įrašyti filtrai ir veiksmai", "Saugo jūsų pačių sukurtus ir pavadintus filtrus bei veiksmus.", "Kol juos ištrinsite", "localStorage: bs.smart, bs.scripts"],
+        ["Juodraštis", "Jame yra atvertos atsarginės kopijos su jūsų pakeitimais kopija, kad užvėrus kortelę niekas nedingtų.", "Kol užversite atsarginę kopiją arba ištrinsite juodraštį", "IndexedDB: backup-studio"],
+        ["Programos failai", "Dėl jų LibKit greitai pasileidžia ir veikia be interneto. Juose nėra nieko apie jus.", "Iki kitos versijos", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Apsilankymų skaičiavimas", "c": ["Vercel Web Analytics skaičiuoja apsilankymus be slapukų. Puslapyje [„{privacy}“](privacy) paaiškinta, ką ši paslauga gauna. Jei nenorite būti skaičiuojami šioje naršyklėje, įjunkite šį jungiklį:"], "add": "count" },
+      { "id": "erase", "h": "Kaip viską ištrinti", "c": ["Atverkite **{settings}** ir pasirinkite **{eraseTitle}**. Šios svetainės duomenis taip pat galite išvalyti naršyklės nustatymuose.", "Taip atšaukiamas ir pasirinkimas nebūti skaičiuojamam. Jūsų atsarginių kopijų failai lieka nepaliesti."], "add": "erase" },
+      { "id": "others", "h": "Kitos svetainės", "c": ["Nuorodos veda į JW.ORG, GitHub ir Vercel. Tos svetainės gali naudoti savo slapukus."] }
+    ]
+  },
+  "help": {
+    "lead": "Viskas, ko reikia atsarginei kopijai atverti, pakeisti ir grąžinti į JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Kaip tai veikia", "c": ["1. JW Library sukurkite atsarginę kopiją ir įrašykite failą.", "2. Čia paspauskite **{openBackup}** ir pasirinkite failą.", "3. Keiskite, ką norite. Kiekvieną žingsnį galima atšaukti.", "4. Paspauskite **{export}** ir įrašykite naują failą.", "5. Atkurkite naują failą JW Library."], "add": "demo" },
+      { "id": "files", "h": "Atsarginių kopijų failai", "c": [], "qa": [
+        ["Kur rasti atsarginės kopijos failą?", ["JW Library atverkite „Asmeninės studijos“, tada meniu, „Atsarginė kopija ir atkūrimas“ ir pasirinkite „Sukurti atsarginę kopiją“. Įrašykite failą arba nusiųskite jį sau. Jo pavadinimas baigiasi .jwlibrary."]],
+        ["Kaip grąžinti naują failą į JW Library?", ["1. Pirmiausia JW Library sukurkite naują atsarginę kopiją, kad visada galėtumėte sugrįžti.", "2. Atverkite „Asmeninės studijos“, tada meniu ir „Atsarginė kopija ir atkūrimas“.", "3. Pasirinkite „Atkurti“ ir nurodykite naują failą.", "Atkūrimas pakeičia viską, ką turite JW Library tame įrenginyje."]],
+        ["Ar JW Library priims naują failą?", ["Failo formatas ir versija išlieka, o prieš įrašant jis patikrinamas. Tačiau JW Library gali bet kada pasikeisti, todėl visada turėkite naują pačios JW Library sukurtą kopiją."]],
+        ["Ar pakeičiamas pradinis mano failas?", ["Ne. LibKit jį tik skaito. Eksportuojant sukuriamas naujas failas."]]
+      ] },
+      { "id": "devices", "h": "Keli įrenginiai", "c": [], "qa": [
+        ["Kaip sujungti dviejų įrenginių užrašus?", ["1. Sukurkite atsarginę kopiją kiekviename įrenginyje.", "2. Vieną iš jų atverkite čia.", "3. Eikite į **{merge}**, paspauskite **{addBackups}** ir pasirinkite kitą.", "4. Patikrinkite, kas bus perkelta, ir sujunkite.", "5. Eksportuokite naują failą ir atkurkite jį abiejuose įrenginiuose."]],
+        ["Kodėl po sujungimo sugrįžo ištrinti užrašai?", ["Jie tebebuvo kitoje atsarginėje kopijoje. LibKit negali žinoti, kad juos ištrynėte tyčia. Ištrinkite juos dar kartą arba paspauskite **{undo}**."]],
+        ["Ar galiu susigrąžinti ištrintus užrašus?", ["Taip, jei turite senesnę atsarginę kopiją, kurioje jie dar yra. Atverkite dabartinę kopiją, eikite į **{merge}** ir pridėkite senesniąją."]]
+      ] },
+      { "id": "editing", "h": "Redagavimas", "c": [], "qa": [
+        ["Kodėl nematau paryškinto teksto?", ["JW Library išsaugo tik paryškinimo vietą ir spalvą. Tekstas yra leidinyje, todėl pateikta nuoroda į svetainę."]],
+        ["Kaip atšaukti pakeitimą?", ["Paspauskite **{undo}** tiek kartų, kiek reikia. Skiltyje **{changes}** rodoma viskas, kas skiriasi nuo jūsų atverto failo, ir ten galite grąžinti atskirus elementus."]],
+        ["Kaip išspausdinti užrašus arba įrašyti juos Word formatu?", ["Atverkite **{more}** ir pasirinkite **{saveAs}**. Galima rinktis Word, PDF, Markdown, lentelę ir kitus formatus."]],
+        ["Kaip saugiai pasidalyti atsargine kopija?", ["Skiltyje **{private}** sukuriama kopija su slaptažodžiu. Ten taip pat galima sukurti kopiją be jūsų tekstų – tai praverčia, kai prašote kieno nors pagalbos."]]
+      ] },
+      { "id": "problems", "h": "Jei kas nors nepavyksta", "c": [], "qa": [
+        ["Failas neatsiveria", ["- Patikrinkite, ar pavadinimas baigiasi .jwlibrary ir ar failas atsisiųstas visas.", "- Dar kartą sukurkite atsarginę kopiją JW Library ir išbandykite naują failą.", "- Jei pranešime sakoma, kad kopija sukurta naujesne versija, LibKit tos versijos dar nepalaiko."]],
+        ["Atsarginė kopija sugadinta arba joje yra klaidų", ["Atverkite **{repair}**. LibKit parodo, ką rado, ir nieko nekeičia, kol nepasirenkate."]],
+        ["Kortelė užsivėrė, kol dar nebuvau eksportavęs", ["Vėl atverkite LibKit toje pačioje naršyklėje. Jei juodraštis išliko, pradžios ekrane paspauskite **{continue}**. Su slaptažodžiu atvertoms kopijoms juodraštis nekuriamas."]],
+        ["Veikia lėtai arba pritrūksta atminties", ["Atsarginėms kopijoms su daug vaizdo įrašų reikia daug atminties. Užverkite kitas korteles arba naudokitės kompiuteriu."]]
+      ] },
+      { "id": "safety", "h": "Privatumas ir naudojimas be interneto", "c": [], "qa": [
+        ["Ar tai saugu mano duomenims?", ["Failas skaitomas ir keičiamas tik jūsų naršyklėje. Nėra jokio serverio, kuris jį gautų. Daugiau puslapyje [„{privacy}“](privacy)."]],
+        ["Kaip tai patikrinti pačiam?", ["1. Atverkite šį puslapį ir išjunkite internetą.", "2. Atverkite savo kopiją, ką nors pakeiskite ir eksportuokite. Viskas veikia.", "3. Arba atverkite naršyklės kūrėjo įrankių skirtuką „Tinklas“ ir įsitikinkite, kad failas nesiunčiamas."]],
+        ["Ar galima naudotis be interneto?", ["Taip, po pirmo apsilankymo. Pridėkite LibKit prie pradžios ekrano arba įdiekite iš naršyklės meniu."]],
+        ["Kaip viską ištrinti iš šio įrenginio?", ["Atverkite **{settings}** ir pasirinkite **{eraseTitle}**. Jūsų atsarginių kopijų failai lieka nepaliesti."]]
+      ] },
+      { "id": "keys", "h": "Klaviatūra", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Vis dar reikia pagalbos?", "c": ["Parašykite mums el. laišką. Nurodykite, kokį įrenginį ir naršyklę naudojate ir kokį pranešimą matote. Nesiųskite savo atsarginės kopijos: joje yra asmeninių užrašų.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

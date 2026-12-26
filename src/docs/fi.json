@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Päivitetty viimeksi: {date}",
+    "brief": "Lyhyesti",
+    "contents": "Tällä sivulla",
+    "prevails": "Tämä käännös on tehty avuksesi. Jos se poikkeaa englanninkielisestä versiosta, englanninkielinen versio pätee.",
+    "find": "Hae ohjeesta",
+    "nothing": "Mitään ei löytynyt. Kokeile toista sanaa.",
+    "keep": "Säilytysaika",
+    "tech": "Tekninen nimi",
+    "documents": "Asiakirjat"
+  },
+  "about": {
+    "lead": "LibKit avaa JW Libraryn varmuuskopion ja näyttää kaiken sen sisällön: muistiinpanot, korostukset, kirjanmerkit, tunnisteet ja soittolistat. Voit hakea niistä, muokata, yhdistää ja korjata niitä ja tallentaa sitten uuden varmuuskopion.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Mikä tässä on tärkeää", "c": ["- **Tiedostosi pysyy sinulla.** Se avataan ja sitä muutetaan omalla laitteellasi, eikä sitä koskaan ladata palvelimelle.", "- **Alkuperäinen on turvassa.** LibKit ei koskaan kirjoita avaamaasi tiedostoon. Vienti luo uuden tiedoston ja tarkistaa sen ensin.", "- **Ilmainen kaikille.** Ei tiliä, ei maksuja, ei mainoksia."] },
+      { "id": "independent", "h": "Itsenäinen hanke", "c": ["LibKit ei ole Jehovan todistajien tai JW.ORG-sivuston kanssa yhteydessä eikä niiden hyväksymä. Se ei sisällä julkaisuja eikä lataa kyseiseltä sivustolta mitään.", "JW Library ja JW.ORG ovat omistajansa nimiä. Niitä käytetään tässä vain kertomaan, minkä tiedostojen kanssa sovellus toimii."] },
+      { "id": "author", "h": "Tekijä", "c": ["LibKitin on tehnyt [@tillrd](github). Kysymykset, virheilmoitukset ja ideat ovat tervetulleita sähköpostitse.", "[{help}](help)"] },
+      { "id": "licences", "h": "Lisenssit", "c": ["LibKit on saatavilla [PolyForm Shield -lisenssillä](license).", "Se on tehty SQLiten, sql.js:n, fflaten, Preactin ja Next.js:n avulla. Julkaisukielten luettelo on peräisin JWLManagerista (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Tällä sivulla kerrotaan, mitä tiedoillesi tapahtuu, kun käytät LibKitiä: mikä pysyy laitteellasi, mitä palveluntarjoajamme vastaanottaa ja mitä voit asialle tehdä.",
+    "brief": ["Varmuuskopio avataan ja sitä muutetaan vain laitteellasi. Sitä ei koskaan lähetetä meille eikä kenellekään muulle.", "Tiliä tai mainoksia ei ole, eikä tietoja myydä.", "Sivustokäynnit lasketaan ilman evästeitä. Voit poistaa laskennan käytöstä."],
+    "parts": [
+      { "id": "who", "h": "Kuka vastaa", "c": ["LibKitin tekee ja sitä ylläpitää [@tillrd](github), josta käytetään tällä sivulla sanaa ”me”. Voit ottaa meihin yhteyttä tietosuoja-asioissa sähköpostitse.", "[{help}](help)"] },
+      { "id": "file", "h": "Varmuuskopiosi", "c": ["Varmuuskopio voi sisältää henkilökohtaisia muistiinpanoja ja paljastaa vakaumuksesi. Siksi LibKit toimii ilman palvelinta, joka vastaanottaisi tiedostoja.", "- Selaimesi lukee, muuttaa ja tallentaa tiedoston laitteellasi.", "- Emme näe sen sisältöä, nimeä emmekä kokoa.", "- Alkuperäistä tiedostoa ei koskaan muuteta. Vienti luo uuden tiedoston.", "Jos jaat uuden tiedoston tai säilytät sen pilvipalvelussa, kyseisen palvelun säännöt ovat voimassa."] },
+      { "id": "device", "h": "Mitä laitteellesi tallennetaan", "c": ["Toimiakseen hyvin LibKit säilyttää selaimessasi muutaman asian: asetukset, tallennetut suodattimet ja toiminnot, luonnoksen avoimesta varmuuskopiosta sekä itse sovelluksen tiedostot. Meillä ei ole niihin pääsyä.", "Luonnos sisältää kopion varmuuskopiosta, eikä sitä ole salattu. Se poistetaan, kun suljet varmuuskopion. Jos tietokone on yhteiskäytössä, poista asetuksista käytöstä **{keepDraft}**.", "Koko luettelo on sivulla [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Käyntien laskeminen", "c": ["Käytämme Vercel Web Analytics -palvelua selvittääksemme, kuinka moni käy sivustolla ja mitä sivuja avataan. Se ei käytä evästeitä. Jokaisesta sivun katselusta Vercel voi vastaanottaa:", "- ajankohdan ja sivun osoitteen ilman mitään, mikä on ”?”- tai ”#”-merkin jälkeen", "- sivuston, jolta tulit, jos selaimesi välittää sen", "- likimääräisen sijaintisi: maan, alueen ja kaupungin", "- laitteen tyypin, käyttöjärjestelmän ja selaimen", "Erottaakseen kävijät toisistaan Vercel muodostaa pyynnöstä koodin ja hävittää sen 24 tunnin kuluttua. Vercelin mukaan tietoja ei yhdistetä henkilöön eikä IP-osoitteeseen.", "Varmuuskopiostasi ei ole mukana mitään, ei edes sen nimeä. Sitä, mitä teet muokkaimessa, ei lasketa."] },
+      { "id": "hosting", "h": "Sivuston ylläpito", "c": ["Sivustoa isännöi yhdysvaltalainen yritys Vercel Inc. Kuten muutkin verkkoisännät, Vercel käsittelee teknisiä tietoja, kuten IP-osoitettasi, toimittaakseen sivut ja suojatakseen niitä hyökkäyksiltä. Näitä tietoja voidaan käsitellä Yhdysvalloissa ja muissa maissa.", "Vercel kuvaa tätä [tietosuojakäytännössään](vercel) ja [Web Analyticsin tietosuojatiedoissa](analytics)."] },
+      { "id": "mail", "h": "Jos kirjoitat meille", "c": ["Jos kirjoitat meille sähköpostia, saamme osoitteesi ja viestisi tekstin. Käytämme niitä vain vastataksemme sinulle."] },
+      { "id": "reasons", "h": "Miksi saamme käsitellä näitä tietoja", "c": ["Kun laki edellyttää oikeusperustetta, kuten GDPR Euroopan unionissa, vetoamme oikeutettuun etuumme: toimittaa sivusto turvallisesti ja tietää, käytetäänkö sitä. Emme käytä tietoja mainontaan emmekä profiilien laatimiseen, emmekä tee sinua koskevia automaattisia päätöksiä."] },
+      { "id": "time", "h": "Kuinka kauan tietoja säilytetään", "c": ["- **Laitteellasi:** kunnes poistat ne. Selaimet voivat poistaa niitä myös itse.", "- **Käyntitilastot:** näkemämme raportit kattavat yhdestä kuukaudesta kahteen vuoteen sen mukaan, mikä tilauksemme Vercelillä on. Vercel voi säilyttää tiedot pidempään.", "- **Isännän tekniset tiedot:** niin kauan kuin Vercelin omassa käytännössä sanotaan."] },
+      { "id": "rights", "h": "Valintasi ja oikeutesi", "c": ["- **Jää laskennan ulkopuolelle.** Ota käyttöön **{noCount}** asetuksissa tai sivulla [{cookies}](cookies).", "- **Poista paikalliset tiedot.** Käytä asetuksissa kohtaa **{eraseTitle}**.", "- **Kysy meiltä.** Asuinpaikastasi riippuen sinulla voi olla oikeus nähdä, oikaista tai poistaa tietosi, vastustaa niiden käyttöä ja tehdä valitus tietosuojaviranomaiselle.", "Meillä ei ole tilejä eikä nimiä, joten emme yleensä pysty selvittämään, mitkä käyntiä koskevat tiedot ovat sinun."] },
+      { "id": "links", "h": "Linkit muille sivustoille", "c": ["Jotkin linkit vievät JW.ORGiin, GitHubiin tai Verceliin. JW.ORGiin vievä linkki sisältää julkaisun kohdan osoitteen mutta ei muistiinpanojasi. Kun avaat linkin, kyseisen sivuston säännöt ovat voimassa."] },
+      { "id": "children", "h": "Lapset", "c": ["LibKit ei kysy keneltäkään nimeä, ikää eikä yhteystietoja eikä tietoisesti kerää lasten henkilötietoja."] },
+      { "id": "changes", "h": "Muutokset tähän sivuun", "c": ["Jos LibKitin tapa käsitellä tietoja muuttuu, päivitämme tämän sivun ja sen yläosassa olevan päivämäärän."] }
+    ]
+  },
+  "terms": {
+    "lead": "Nämä ehdot ovat voimassa, kun käytät LibKitin sivustoa ja sovellusta. Käyttämällä LibKitiä hyväksyt ne. Jos et hyväksy niitä, älä käytä palvelua.",
+    "brief": ["LibKit on ilmainen ja itsenäinen. Se ei ole JW.ORGin tuote.", "Säilytä aina tuore, JW Libraryn itse tekemä varmuuskopio.", "Sovellus tarjotaan sellaisenaan, ilman takuuta."],
+    "parts": [
+      { "id": "service", "h": "Mitä LibKit tekee", "c": ["LibKitillä voit katsella, muokata, yhdistää ja korjata JW Libraryn varmuuskopiotiedostoja. Kaikki tapahtuu selaimessasi. Emme tallenna tiedostojasi emmekä voi palauttaa niitä puolestasi."] },
+      { "id": "independent", "h": "Riippumattomuus", "c": ["LibKit ei ole Jehovan todistajien tai JW.ORG-sivuston kanssa yhteydessä eikä niiden hyväksymä. JW Library ja JW.ORG ovat omistajansa nimiä, ja niitä käytetään vain kuvaamaan, minkä tiedostojen kanssa sovellus toimii.", "JW Libraryn ja JW.ORGin käyttöäsi koskevat niiden omat ehdot."] },
+      { "id": "backups", "h": "Varmuuskopiosi", "c": ["Tiedoston palauttaminen korvaa kaiken, mitä laitteen JW Libraryssa on. Ennen kuin palautat LibKitillä tehdyn tiedoston:", "1. Tee JW Libraryssa tuore varmuuskopio.", "2. Säilytä se turvallisessa paikassa, kunnes olet tarkistanut tuloksen.", "3. Käy muutoksesi läpi LibKitissä ennen vientiä.", "LibKit tarkistaa jokaisen uuden tiedoston, mutta JW Library voi muuttua milloin vain, joten emme voi luvata, että jokainen versio hyväksyy sen."] },
+      { "id": "use", "h": "Asiallinen käyttö", "c": ["Toimi näin:", "- avaa vain omia varmuuskopioitasi tai sellaisia, joiden avaamiseen sinulla on lupa", "- kunnioita julkaisujen ja median tekijänoikeuksia", "- älä hyökkää sivustoa vastaan, ylikuormita tai häiritse sitä", "- älä esitä LibKitiä JW.ORGin virallisena tuotteena"] },
+      { "id": "content", "h": "Sisältösi", "c": ["Muistiinpanosi ja tiedostosi pysyvät sinun ominasi. Emme saa niihin mitään oikeuksia emmekä koskaan vastaanota niitä."] },
+      { "id": "licence", "h": "Lisenssi", "c": ["LibKitin koodi on saatavilla [PolyForm Shield -lisenssillä](license). Saat käyttää, kopioida ja muuttaa sitä kyseisen lisenssin ehdoilla. Se ei salli kopion tai muun kilpailevan sovelluksen tarjoamista edes ilmaiseksi. Muilla osilla on omat lisenssinsä, jotka on lueteltu sivulla [{about}](about)."] },
+      { "id": "warranty", "h": "Ei takuuta", "c": ["LibKit tarjotaan ”sellaisenaan” ja ”saatavuuden mukaan” ilman minkäänlaista takuuta. Emme lupaa, että se toimii aina, on virheetön tai sopii tiettyyn tarkoitukseen."] },
+      { "id": "liability", "h": "Vastuu", "c": ["Siinä määrin kuin laki sallii, emme vastaa kadonneista tiedoista emmekä muista vahingoista, jotka johtuvat LibKitin käyttämisestä tai siitä, ettei sitä voi käyttää.", "Mikään näissä ehdoissa ei rajoita oikeuksia tai vastuuta, joita laki ei salli rajoittaa, mukaan lukien oikeutesi kuluttajana."] },
+      { "id": "changes", "h": "Muutokset", "c": ["Voimme muuttaa LibKitiä, keskeyttää sen tai lopettaa sen tarjoamisen. Voimme myös päivittää näitä ehtoja. Uusi versio on voimassa tämän sivun yläosassa olevasta päivämäärästä alkaen."] },
+      { "id": "contact", "h": "Yhteydenotto", "c": ["Näitä ehtoja koskevat kysymykset voi lähettää sähköpostitse. Sivulla [{privacy}](privacy) kerrotaan, miten tietoja käsitellään.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit ei käytä evästeitä. Se säilyttää kuitenkin muutaman asian selaimesi omassa tallennustilassa, jotta sovellus toimii. Tällä sivulla luetellaan ne kaikki.",
+    "brief": ["Ei evästeitä mainontaan, seurantaan eikä tilastoihin.", "Tallennetut tiedot pysyvät laitteellasi, eikä niitä lähetetä meille.", "Voit poistaa ne kaikki milloin tahansa."],
+    "parts": [
+      { "id": "difference", "h": "Evästeet ja tallennustila", "c": ["Eväste on pieni tieto, jonka selain lähettää sivustolle jokaisen pyynnön mukana. Selaimen tallennustila on toisenlainen: sen sisältö pysyy laitteella, ja vain tämän sivuston sovellus voi lukea sen.", "LibKit käyttää vain tallennustilaa ja vain asioihin, joita itse käytät. Siksi täällä ei näy evästeilmoitusta."] },
+      { "id": "list", "h": "Mitä tallennetaan", "c": [], "rows": [
+        ["Asetukset", "Muistaa kielen ja teeman sekä sen, säilytetäänkö luonnos ja lasketaanko käyntisi.", "Kunnes poistat ne", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Tallennetut suodattimet ja toiminnot", "Säilyttää suodattimet ja toiminnot, jotka olet itse luonut ja nimennyt.", "Kunnes poistat ne", "localStorage: bs.smart, bs.scripts"],
+        ["Luonnos", "Sisältää kopion avoimesta varmuuskopiosta muutoksineen, jotta välilehden sulkeutuessa mitään ei katoa.", "Kunnes suljet varmuuskopion tai poistat luonnoksen", "IndexedDB: backup-studio"],
+        ["Sovelluksen tiedostot", "Niiden avulla LibKit käynnistyy nopeasti ja toimii ilman internetyhteyttä. Niissä ei ole mitään tietoja sinusta.", "Seuraavaan versioon asti", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Käyntien laskeminen", "c": ["Vercel Web Analytics laskee käynnit ilman evästeitä. Sivulla [{privacy}](privacy) kerrotaan, mitä se vastaanottaa. Jos et halua, että käyntejäsi lasketaan tässä selaimessa, ota tämä kytkin käyttöön:"], "add": "count" },
+      { "id": "erase", "h": "Näin poistat kaiken", "c": ["Avaa **{settings}** ja valitse **{eraseTitle}**. Voit poistaa tämän sivuston tiedot myös selaimesi asetuksista.", "Samalla nollautuu myös valintasi olla mukana laskematta. Varmuuskopiotiedostoihisi ei kosketa."], "add": "erase" },
+      { "id": "others", "h": "Muut sivustot", "c": ["Linkit vievät JW.ORGiin, GitHubiin ja Verceliin. Kyseiset sivustot voivat käyttää omia evästeitään."] }
+    ]
+  },
+  "help": {
+    "lead": "Kaikki, mitä tarvitset varmuuskopion avaamiseen, muuttamiseen ja palauttamiseen JW Libraryyn.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Näin se toimii", "c": ["1. Tee JW Libraryssa varmuuskopio ja tallenna tiedosto.", "2. Paina täällä **{openBackup}** ja valitse tiedosto.", "3. Muuta mitä haluat. Jokaisen vaiheen voi perua.", "4. Paina **{export}** ja tallenna uusi tiedosto.", "5. Palauta uusi tiedosto JW Libraryyn."], "add": "demo" },
+      { "id": "files", "h": "Varmuuskopiotiedostot", "c": [], "qa": [
+        ["Mistä löydän varmuuskopiotiedoston?", ["Avaa JW Libraryssa Henkilökohtainen tutkiminen, sitten valikko, sitten Varmuuskopiointi ja palautus, ja valitse varmuuskopion luominen. Tallenna tiedosto tai lähetä se itsellesi. Sen nimi päättyy .jwlibrary."]],
+        ["Miten saan uuden tiedoston takaisin JW Libraryyn?", ["1. Tee ensin JW Libraryssa tuore varmuuskopio, niin voit aina palata takaisin.", "2. Avaa Henkilökohtainen tutkiminen, sitten valikko ja Varmuuskopiointi ja palautus.", "3. Valitse Palauta ja sitten uusi tiedosto.", "Palauttaminen korvaa kaiken, mitä sinulla on JW Libraryssa tällä laitteella."]],
+        ["Hyväksyykö JW Library uuden tiedoston?", ["Tiedoston muoto ja versio pysyvät samoina, ja se tarkistetaan ennen tallennusta. JW Library voi kuitenkin muuttua milloin vain, joten säilytä aina tuore, JW Libraryn itse tekemä varmuuskopio."]],
+        ["Muutetaanko alkuperäistä tiedostoani?", ["Ei. LibKit vain lukee sen. Vienti luo uuden tiedoston."]]
+      ] },
+      { "id": "devices", "h": "Useita laitteita", "c": [], "qa": [
+        ["Miten yhdistän kahden laitteen muistiinpanot?", ["1. Tee varmuuskopio kummallakin laitteella.", "2. Avaa toinen niistä täällä.", "3. Mene kohtaan **{merge}**, paina **{addBackups}** ja valitse toinen.", "4. Tarkista, mitä tuodaan mukaan, ja yhdistä.", "5. Vie uusi tiedosto ja palauta se molemmille laitteille."]],
+        ["Miksi poistetut muistiinpanot palasivat yhdistämisen jälkeen?", ["Ne olivat vielä toisessa varmuuskopiossa. LibKit ei voi tietää, että poistit ne tarkoituksella. Poista ne uudelleen tai paina **{undo}**."]],
+        ["Voinko saada poistamani muistiinpanot takaisin?", ["Kyllä, jos sinulla on vanhempi varmuuskopio, jossa ne vielä ovat. Avaa nykyinen varmuuskopio, mene kohtaan **{merge}** ja lisää vanhempi."]]
+      ] },
+      { "id": "editing", "h": "Muokkaaminen", "c": [], "qa": [
+        ["Miksi en näe korostettua tekstiä?", ["JW Library tallentaa vain korostuksen kohdan ja värin. Teksti on julkaisussa, joten tarjolla on linkki sivustolle."]],
+        ["Miten perun muutoksen?", ["Paina **{undo}** niin monta kertaa kuin tarvitset. Osiossa **{changes}** näkyy kaikki, mikä poikkeaa avaamastasi tiedostosta, ja siellä voit palauttaa yksittäisiä kohteita."]],
+        ["Miten tulostan muistiinpanoni tai tallennan ne Wordia varten?", ["Avaa **{more}** ja valitse **{saveAs}**. Valittavana ovat Word, PDF, Markdown, taulukko ja muita muotoja."]],
+        ["Miten jaan varmuuskopion turvallisesti?", ["Osiossa **{private}** saat salasanalla suojatun kopion. Siellä voit tehdä myös kopion ilman omia tekstejäsi, mistä on hyötyä, kun pyydät joltakulta apua."]]
+      ] },
+      { "id": "problems", "h": "Jos jokin menee vikaan", "c": [], "qa": [
+        ["Tiedosto ei avaudu", ["- Tarkista, että nimi päättyy .jwlibrary ja että tiedosto on latautunut kokonaan.", "- Tee varmuuskopio uudelleen JW Libraryssa ja kokeile uutta tiedostoa.", "- Jos viestin mukaan varmuuskopio on uudemmasta versiosta, LibKit ei vielä tue kyseistä versiota."]],
+        ["Varmuuskopio on vaurioitunut tai siinä on virheitä", ["Avaa **{repair}**. LibKit näyttää, mitä se löysi, eikä muuta mitään ennen kuin valitset."]],
+        ["Välilehti sulkeutui ennen kuin ehdin viedä", ["Avaa LibKit uudelleen samassa selaimessa. Jos luonnos säilytettiin, paina aloitusnäkymässä **{continue}**. Salasanalla avatuista varmuuskopioista ei tehdä luonnosta."]],
+        ["Toiminta on hidasta tai muisti loppuu", ["Varmuuskopiot, joissa on paljon videoita, vaativat paljon muistia. Sulje muut välilehdet tai käytä tietokonetta."]]
+      ] },
+      { "id": "safety", "h": "Tietosuoja ja käyttö ilman verkkoa", "c": [], "qa": [
+        ["Onko tämä tiedoilleni turvallista?", ["Tiedostoa luetaan ja muutetaan vain selaimessasi. Mikään palvelin ei vastaanota sitä. Lisää sivulla [{privacy}](privacy)."]],
+        ["Miten voin tarkistaa sen itse?", ["1. Avaa tämä sivu ja katkaise internetyhteys.", "2. Avaa varmuuskopiosi, muuta jotain ja vie se. Kaikki toimii.", "3. Tai avaa selaimen kehittäjätyökalujen Network-välilehti ja totea, ettei tiedostoasi lähetetä."]],
+        ["Voinko käyttää sitä ilman internetyhteyttä?", ["Kyllä, ensimmäisen käynnin jälkeen. Lisää LibKit Koti-valikkoon tai asenna se selaimen valikosta."]],
+        ["Miten poistan kaiken tältä laitteelta?", ["Avaa **{settings}** ja valitse **{eraseTitle}**. Varmuuskopiotiedostoihisi ei kosketa."]]
+      ] },
+      { "id": "keys", "h": "Näppäimistö", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Tarvitsetko vielä apua?", "c": ["Kirjoita meille sähköpostia. Kerro, mitä laitetta ja selainta käytät ja minkä viestin näet. Älä lähetä varmuuskopiotasi: se sisältää henkilökohtaisia muistiinpanoja.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

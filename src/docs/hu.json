@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Utolsó frissítés: {date}",
+    "brief": "Röviden",
+    "contents": "Ezen az oldalon",
+    "prevails": "Ez a fordítás a kényelmedet szolgálja. Ha eltér az angol változattól, az angol változat érvényes.",
+    "find": "Keresés a súgóban",
+    "nothing": "Nincs találat. Próbálj egy másik szót.",
+    "keep": "Meddig",
+    "tech": "Technikai név",
+    "documents": "Dokumentumok"
+  },
+  "about": {
+    "lead": "A LibKit megnyit egy JW Library biztonsági mentést, és mindent megmutat, ami benne van: a jegyzeteket, kiemeléseket, könyvjelzőket, címkéket és lejátszási listákat. Kereshetsz köztük, szerkesztheted, egyesítheted és javíthatod őket, majd új biztonsági mentést készíthetsz.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Ami itt fontos", "c": ["- **A fájlod nálad marad.** A saját eszközödön nyílik meg és módosul, és soha nem töltődik fel.", "- **Az eredeti biztonságban van.** A LibKit soha nem ír abba a fájlba, amelyet megnyitottál. Exportáláskor új fájl készül, amelyet először ellenőrzünk.", "- **Mindenkinek ingyenes.** Nincs fiók, nincs fizetés, nincs reklám."] },
+      { "id": "independent", "h": "Független projekt", "c": ["A LibKit nem áll kapcsolatban Jehova Tanúival vagy a JW.ORG-gal, és nem ők hagyták jóvá. Nem tartalmaz kiadványokat, és semmit sem tölt le arról az oldalról.", "A JW Library és a JW.ORG a tulajdonosukhoz tartozó nevek. Itt csak azt jelzik, hogy az alkalmazás milyen fájlokkal működik."] },
+      { "id": "author", "h": "Készítő", "c": ["A LibKit készítője [@tillrd](github). A kérdéseket, hibajelzéseket és ötleteket e-mailben várjuk.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licencek", "c": ["A LibKit a [PolyForm Shield licenc](license) alatt érhető el.", "SQLite, sql.js, fflate, Preact és Next.js felhasználásával készült. A kiadványok nyelveinek listája a JWLManagerből származik (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Ez az oldal elmagyarázza, mi történik az adataiddal, amikor a LibKitet használod: mi marad az eszközödön, mit kap meg a tárhelyszolgáltatónk, és mit tehetsz ezzel kapcsolatban.",
+    "brief": ["A biztonsági mentésed csak a saját eszközödön nyílik meg és módosul. Soha nem küldjük el sem nekünk, sem másnak.", "Nincs fiók, nincs reklám, és nem adunk el adatokat.", "A webhely látogatásait sütik nélkül számoljuk. Ezt kikapcsolhatod."],
+    "parts": [
+      { "id": "who", "h": "Ki a felelős", "c": ["A LibKitet [@tillrd](github) készíti és üzemelteti, akit ezen az oldalon „mi” néven említünk. Adatvédelmi ügyben e-mailben érhetsz el minket.", "[{help}](help)"] },
+      { "id": "file", "h": "A biztonsági mentésed", "c": ["A biztonsági mentés személyes jegyzeteket tartalmazhat, és felfedheti a meggyőződésedet. Ezért a LibKit olyan szerver nélkül működik, amely fájlokat fogadna.", "- A fájlt a böngésződ olvassa, módosítja és menti, a saját eszközödön.", "- Nem látjuk sem a tartalmát, sem a nevét, sem a méretét.", "- Az eredeti fájl soha nem módosul. Exportáláskor új fájl készül.", "Ha megosztod az új fájlt, vagy felhőben tárolod, az adott szolgáltatás szabályai érvényesek."] },
+      { "id": "device", "h": "Mit tárolunk az eszközödön", "c": ["A jó működéshez a LibKit néhány dolgot a böngésződben tart: a beállításokat, a mentett szűrőket és műveleteket, a megnyitott biztonsági mentés piszkozatát és magának az alkalmazásnak a fájljait. Ezekhez nincs hozzáférésünk.", "A piszkozat a biztonsági mentés másolatát tartalmazza, és nincs titkosítva. A biztonsági mentés bezárásakor törlődik. Közösen használt számítógépen kapcsold ki a beállításokban ezt: **{keepDraft}**.", "A teljes lista ezen az oldalon található: [{cookies}](cookies)."] },
+      { "id": "visits", "h": "A látogatások számlálása", "c": ["A Vercel Web Analytics szolgáltatást használjuk, hogy megtudjuk, hányan látogatják a webhelyet, és mely oldalakat nyitják meg. Sütiket nem használ. Minden oldalmegtekintéskor a Vercel a következőket kaphatja meg:", "- az időpontot és az oldal címét, a „?” vagy „#” utáni rész nélkül", "- azt a webhelyet, ahonnan érkeztél, ha a böngésződ továbbadja", "- a hozzávetőleges tartózkodási helyedet: ország, régió és város", "- az eszköz típusát, az operációs rendszert és a böngészőt", "A látogatók megkülönböztetéséhez a Vercel a kérésből egy kódot képez, és 24 óra után eldobja. A Vercel szerint a bejegyzések nem kapcsolódnak személyhez vagy IP-címhez.", "A biztonsági mentésedből semmi nem kerül bele, még a neve sem. Azt, amit a szerkesztőben csinálsz, nem számoljuk."] },
+      { "id": "hosting", "h": "Tárhely", "c": ["A webhelyet a Vercel Inc., egy egyesült államokbeli vállalat üzemelteti. Mint minden tárhelyszolgáltató, a Vercel is kezel technikai adatokat, például az IP-címedet, hogy kiszolgálja az oldalakat, és megvédje őket a támadásoktól. Ezeket az adatokat az Egyesült Államokban és más országokban is kezelhetik.", "A Vercel ezt az [adatvédelmi szabályzatában](vercel) és a [Web Analytics adatvédelmi tájékoztatójában](analytics) írja le."] },
+      { "id": "mail", "h": "Ha írsz nekünk", "c": ["Ha e-mailt írsz nekünk, megkapjuk a címedet és az üzeneted szövegét. Ezeket csak arra használjuk, hogy válaszoljunk neked."] },
+      { "id": "reasons", "h": "Miért kezelhetjük ezeket az adatokat", "c": ["Ahol a törvény jogalapot követel meg, például a GDPR az Európai Unióban, a jogos érdekünkre támaszkodunk: hogy biztonságosan szolgáljuk ki a webhelyet, és tudjuk, használják-e. Az adatokat nem használjuk reklámra vagy profilalkotásra, és nem hozunk rólad automatizált döntéseket."] },
+      { "id": "time", "h": "Meddig őrizzük az adatokat", "c": ["- **Az eszközödön:** amíg nem törlöd őket. A böngészők maguktól is törölhetik.", "- **Látogatási statisztika:** az általunk látott jelentések egy hónaptól két évig terjedő időszakot fednek le, a Vercelnél lévő előfizetésünktől függően. A Vercel hosszabb ideig is megőrizheti az adatokat.", "- **A tárhelyszolgáltató technikai adatai:** ameddig a Vercel saját szabályzata előírja."] },
+      { "id": "rights", "h": "Választási lehetőségeid és jogaid", "c": ["- **Ne számoljunk bele.** Kapcsold be ezt a beállításokban vagy a [{cookies}](cookies) oldalon: **{noCount}**.", "- **Töröld a helyi adatokat.** Használd a beállításokban ezt: **{eraseTitle}**.", "- **Kérdezz minket.** Lakóhelyedtől függően jogod lehet megtekinteni, helyesbíteni vagy törölni az adataidat, tiltakozni a használatuk ellen, és panaszt tenni egy adatvédelmi hatóságnál.", "Nem tartunk nyilván fiókokat vagy neveket, ezért általában nem tudjuk megállapítani, hogy egy látogatás mely bejegyzései tartoznak hozzád."] },
+      { "id": "links", "h": "Hivatkozások más webhelyekre", "c": ["Néhány hivatkozás a JW.ORG, a GitHub vagy a Vercel oldalára vezet. A JW.ORG-ra mutató hivatkozás a kiadványbeli hely címét tartalmazza, a jegyzeteidet nem. Miután megnyitottál egy hivatkozást, az adott webhely szabályai érvényesek."] },
+      { "id": "children", "h": "Gyermekek", "c": ["A LibKit senkitől sem kér nevet, életkort vagy elérhetőséget, és tudatosan nem gyűjt személyes adatokat gyermekektől."] },
+      { "id": "changes", "h": "Az oldal módosításai", "c": ["Ha változik, ahogyan a LibKit az adatokat kezeli, frissítjük ezt az oldalt és a tetején lévő dátumot."] }
+    ]
+  },
+  "terms": {
+    "lead": "Ezek a feltételek a LibKit webhely és alkalmazás használatakor érvényesek. A LibKit használatával elfogadod őket. Ha nem fogadod el, kérjük, ne használd.",
+    "brief": ["A LibKit ingyenes és független. Nem a JW.ORG terméke.", "Mindig őrizz meg egy friss, magával a JW Libraryvel készített biztonsági mentést.", "Az alkalmazást jelenlegi állapotában, jótállás nélkül nyújtjuk."],
+    "parts": [
+      { "id": "service", "h": "Mit csinál a LibKit", "c": ["A LibKit segítségével megtekintheted, szerkesztheted, egyesítheted és javíthatod a JW Library biztonsági mentéseit. Minden a böngésződben történik. A fájljaidat nem tároljuk, és nem tudjuk neked helyreállítani őket."] },
+      { "id": "independent", "h": "Függetlenség", "c": ["A LibKit nem áll kapcsolatban Jehova Tanúival vagy a JW.ORG-gal, és nem ők hagyták jóvá. A JW Library és a JW.ORG a tulajdonosukhoz tartozó nevek, és csak annak leírására szolgálnak, hogy az alkalmazás milyen fájlokkal működik.", "A JW Library és a JW.ORG használatára azok saját feltételei vonatkoznak."] },
+      { "id": "backups", "h": "A biztonsági mentéseid", "c": ["Egy fájl visszaállítása mindent lecserél a JW Libraryben azon az eszközön. Mielőtt visszaállítanál egy LibKittel készített fájlt:", "1. Készíts friss biztonsági mentést a JW Libraryben.", "2. Őrizd biztonságos helyen, amíg nem ellenőrizted az eredményt.", "3. Exportálás előtt nézd át a módosításaidat a LibKitben.", "A LibKit minden új fájlt ellenőriz, de a JW Library bármikor változhat, ezért nem ígérhetjük, hogy minden verzió elfogadja."] },
+      { "id": "use", "h": "Tisztességes használat", "c": ["Kérjük:", "- csak a saját biztonsági mentéseidet vagy azokat nyisd meg, amelyek megnyitására engedélyed van", "- tartsd tiszteletben a kiadványok és a médiatartalmak szerzői jogait", "- ne támadd, ne terheld túl és ne zavard meg a webhelyet", "- ne tüntesd fel a LibKitet a JW.ORG hivatalos termékeként"] },
+      { "id": "content", "h": "A tartalmaid", "c": ["A jegyzeteid és fájljaid a tieid maradnak. Nem szerzünk rájuk semmilyen jogot, és soha nem kapjuk meg őket."] },
+      { "id": "licence", "h": "Licenc", "c": ["A LibKit kódja a [PolyForm Shield licenc](license) alatt érhető el. A licenc feltételei szerint használhatod, másolhatod és módosíthatod. Nem engedi meg, hogy másolatot vagy más versengő alkalmazást kínálj, még ingyen sem. A többi összetevőnek saját licence van, ezek felsorolása ezen az oldalon található: [{about}](about)."] },
+      { "id": "warranty", "h": "Nincs jótállás", "c": ["A LibKitet „adott állapotában” és „az elérhetőség függvényében” nyújtjuk, semmiféle jótállás nélkül. Nem ígérjük, hogy mindig működni fog, hibamentes lesz, vagy egy adott célra alkalmas."] },
+      { "id": "liability", "h": "Felelősség", "c": ["A törvény által megengedett mértékig nem felelünk az elveszett adatokért vagy más kárért, amely a LibKit használatából vagy abból ered, hogy nem tudod használni.", "A jelen feltételek semmilyen módon nem korlátozzák azokat a jogokat vagy felelősséget, amelyeket a törvény szerint nem lehet korlátozni, beleértve a fogyasztóként téged megillető jogokat."] },
+      { "id": "changes", "h": "Módosítások", "c": ["Megváltoztathatjuk a LibKitet, szüneteltethetjük vagy megszüntethetjük. A jelen feltételeket is frissíthetjük. Az új változat az oldal tetején szereplő dátumtól érvényes."] },
+      { "id": "contact", "h": "Kapcsolat", "c": ["A feltételekkel kapcsolatos kérdéseidet e-mailben küldheted el. Az adatok kezelését ez az oldal magyarázza el: [{privacy}](privacy).", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "A LibKit nem használ sütiket. Néhány dolgot viszont a böngésződ saját tárhelyén tart, hogy az alkalmazás működjön. Ez az oldal mindet felsorolja.",
+    "brief": ["Nincsenek sütik reklámhoz, követéshez vagy statisztikához.", "A tárolt adatok az eszközödön maradnak, és nem küldjük el őket magunknak.", "Bármikor mindet törölheted."],
+    "parts": [
+      { "id": "difference", "h": "Sütik és tárhely", "c": ["A süti egy kis bejegyzés, amelyet a böngésző minden kéréssel elküld a webhelynek. A böngésző tárhelye más: a tartalma az eszközön marad, és csak az ezen a webhelyen lévő alkalmazás olvashatja.", "A LibKit csak a tárhelyet használja, és csak olyan dolgokhoz, amelyeket te magad használsz. Ezért nem látsz itt sütikről szóló sávot."] },
+      { "id": "list", "h": "Mit tárolunk", "c": [], "rows": [
+        ["Beállítások", "Megjegyzi a nyelvet, a témát, és hogy maradjon-e piszkozat, illetve számoljuk-e a látogatásaidat.", "Amíg nem törlöd", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Mentett szűrők és műveletek", "Megőrzi azokat a szűrőket és műveleteket, amelyeket te magad hoztál létre és neveztél el.", "Amíg nem törlöd őket", "localStorage: bs.smart, bs.scripts"],
+        ["Piszkozat", "A megnyitott biztonsági mentés másolatát tartalmazza a módosításaiddal, hogy egy bezárt lap miatt semmi se vesszen el.", "Amíg be nem zárod a biztonsági mentést, vagy nem törlöd a piszkozatot", "IndexedDB: backup-studio"],
+        ["Az alkalmazás fájljai", "Ezek révén a LibKit gyorsan indul, és internet nélkül is működik. Semmit nem tartalmaznak rólad.", "A következő verzióig", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "A látogatások számlálása", "c": ["A Vercel Web Analytics sütik nélkül számolja a látogatásokat. Azt, hogy milyen adatokat kap, ez az oldal magyarázza el: [{privacy}](privacy). Ha nem szeretnéd, hogy ebben a böngészőben beleszámoljunk, kapcsold be ezt a kapcsolót:"], "add": "count" },
+      { "id": "erase", "h": "Hogyan törölhetsz mindent", "c": ["Nyisd meg ezt: **{settings}**, és válaszd ezt: **{eraseTitle}**. A webhely adatait a böngésződ beállításaiban is törölheted.", "Ezzel az a választásod is visszaáll, hogy ne számoljunk bele. A biztonsági mentés fájljaidhoz nem nyúlunk."], "add": "erase" },
+      { "id": "others", "h": "Más webhelyek", "c": ["A hivatkozások a JW.ORG, a GitHub és a Vercel oldalára vezetnek. Ezek a webhelyek saját sütiket használhatnak."] }
+    ]
+  },
+  "help": {
+    "lead": "Minden, amire szükséged van egy biztonsági mentés megnyitásához, módosításához és a JW Librarybe való visszatöltéséhez.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Hogyan működik", "c": ["1. Készíts biztonsági mentést a JW Libraryben, és mentsd el a fájlt.", "2. Koppints itt erre: **{openBackup}**, és válaszd ki a fájlt.", "3. Módosíts, amit szeretnél. Minden lépés visszavonható.", "4. Koppints erre: **{export}**, és mentsd el az új fájlt.", "5. Állítsd vissza az új fájlt a JW Libraryben."], "add": "demo" },
+      { "id": "files", "h": "Biztonsági mentés fájlok", "c": [], "qa": [
+        ["Hol találom a biztonsági mentés fájlját?", ["A JW Libraryben nyisd meg a Személyes tanulmányozást, majd a menüt, a Biztonsági mentés és visszaállítás pontot, és válaszd a biztonsági mentés készítését. Mentsd el a fájlt, vagy küldd el magadnak. A neve .jwlibrary végződésű."]],
+        ["Hogyan tölthetem vissza az új fájlt a JW Librarybe?", ["1. Először készíts friss biztonsági mentést a JW Libraryben, hogy mindig visszaléphess.", "2. Nyisd meg a Személyes tanulmányozást, majd a menüt, a Biztonsági mentés és visszaállítás pontot.", "3. Válaszd a Visszaállítást, majd az új fájlt.", "A visszaállítás mindent lecserél, ami a JW Libraryben van azon az eszközön."]],
+        ["Elfogadja a JW Library az új fájlt?", ["A fájl formátuma és verziója ugyanaz marad, és mentés előtt ellenőrizzük. A JW Library azonban bármikor változhat, ezért mindig legyen egy friss, magával a JW Libraryvel készített mentésed."]],
+        ["Módosul az eredeti fájlom?", ["Nem. A LibKit csak olvassa. Exportáláskor új fájl készül."]]
+      ] },
+      { "id": "devices", "h": "Több eszköz", "c": [], "qa": [
+        ["Hogyan egyesíthetem két eszköz jegyzeteit?", ["1. Készíts biztonsági mentést mindkét eszközön.", "2. Nyisd meg az egyiket itt.", "3. Menj ide: **{merge}**, koppints erre: **{addBackups}**, és válaszd ki a másikat.", "4. Ellenőrizd, mi kerül át, és egyesítsd.", "5. Exportáld az új fájlt, és állítsd vissza mindkét eszközön."]],
+        ["Miért jöttek vissza a törölt jegyzetek az egyesítés után?", ["Még benne voltak a másik biztonsági mentésben. A LibKit nem tudhatja, hogy szándékosan törölted őket. Töröld őket újra, vagy koppints erre: **{undo}**."]],
+        ["Visszahozhatom a törölt jegyzeteket?", ["Igen, ha van egy régebbi biztonsági mentésed, amelyben még megvannak. Nyisd meg a mostani mentésedet, menj ide: **{merge}**, és add hozzá a régebbit."]]
+      ] },
+      { "id": "editing", "h": "Szerkesztés", "c": [], "qa": [
+        ["Miért nem látom a kiemelt szöveget?", ["A JW Library a kiemelésnek csak a helyét és színét menti. A szöveg a kiadványban van, ezért van hivatkozás az oldalra."]],
+        ["Hogyan vonhatok vissza egy módosítást?", ["Koppints annyiszor, ahányszor szükséges, erre: **{undo}**. A **{changes}** rész mindent megmutat, ami eltér a megnyitott fájltól, és ott egyes elemeket is visszaállíthatsz."]],
+        ["Hogyan nyomtathatom ki a jegyzeteimet, vagy menthetem Word-fájlba?", ["Nyisd meg ezt: **{more}**, és válaszd ezt: **{saveAs}**. Választhatsz Word, PDF, Markdown, táblázat és más formátumok közül."]],
+        ["Hogyan oszthatok meg biztonságosan egy biztonsági mentést?", ["A **{private}** rész jelszavas másolatot készít. Készíthet olyan másolatot is, amelyben nincsenek benne a szövegeid; ez akkor hasznos, ha valakitől segítséget kérsz."]]
+      ] },
+      { "id": "problems", "h": "Ha valami nem sikerül", "c": [], "qa": [
+        ["A fájl nem nyílik meg", ["- Ellenőrizd, hogy a neve .jwlibrary végződésű-e, és hogy a fájl teljesen letöltődött-e.", "- Készítsd el újra a biztonsági mentést a JW Libraryben, és próbáld az új fájllal.", "- Ha az üzenet szerint a mentés újabb verzióból származik, a LibKit azt a verziót még nem támogatja."]],
+        ["A biztonsági mentés sérült vagy hibás", ["Nyisd meg ezt: **{repair}**. A LibKit megmutatja, mit talált, és semmit nem módosít, amíg nem választasz."]],
+        ["A lap bezárult, mielőtt exportáltam volna", ["Nyisd meg újra a LibKitet ugyanabban a böngészőben. Ha megmaradt a piszkozat, koppints a kezdőképernyőn erre: **{continue}**. A jelszóval megnyitott mentésekhez nem készül piszkozat."]],
+        ["Lassú, vagy elfogy a memória", ["A sok videót tartalmazó biztonsági mentésekhez sok memória kell. Zárd be a többi lapot, vagy használj számítógépet."]]
+      ] },
+      { "id": "safety", "h": "Adatvédelem és internet nélküli használat", "c": [], "qa": [
+        ["Biztonságban vannak az adataim?", ["A fájl olvasása és módosítása csak a böngésződben történik. Nincs szerver, amely megkapná. Bővebben ezen az oldalon: [{privacy}](privacy)."]],
+        ["Hogyan ellenőrizhetem ezt magam?", ["1. Nyisd meg ezt az oldalt, és kapcsold ki az internetet.", "2. Nyisd meg a mentésedet, módosíts valamit, és exportáld. Minden működik.", "3. Vagy nyisd meg a böngésző fejlesztői eszközeiben a Network lapot, és nézd meg, hogy a fájlod nem kerül elküldésre."]],
+        ["Használhatom internet nélkül?", ["Igen, az első látogatás után. Add a LibKitet a kezdőképernyőhöz, vagy telepítsd a böngésző menüjéből."]],
+        ["Hogyan törölhetek mindent erről az eszközről?", ["Nyisd meg ezt: **{settings}**, és válaszd ezt: **{eraseTitle}**. A biztonsági mentés fájljaidhoz nem nyúlunk."]]
+      ] },
+      { "id": "keys", "h": "Billentyűzet", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Még mindig segítségre van szükséged?", "c": ["Írj nekünk e-mailt. Add meg, milyen eszközt és böngészőt használsz, és milyen üzenetet látsz. Kérjük, ne küldd el a biztonsági mentésedet: személyes jegyzeteket tartalmaz.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Dernière mise à jour : {date}",
+    "brief": "En bref",
+    "contents": "Sur cette page",
+    "prevails": "Cette traduction est fournie pour votre commodité. En cas de différence avec la version anglaise, la version anglaise fait foi.",
+    "find": "Rechercher dans l’aide",
+    "nothing": "Aucun résultat. Essayez un autre mot.",
+    "keep": "Durée",
+    "tech": "Nom technique",
+    "documents": "Documents"
+  },
+  "about": {
+    "lead": "LibKit ouvre une sauvegarde de JW Library et montre tout ce qu’elle contient : notes, surlignages, signets, catégories et listes de lecture. Vous pouvez y faire des recherches, les modifier, les fusionner et les réparer, puis enregistrer une nouvelle sauvegarde.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Ce qui compte ici", "c": ["- **Votre fichier reste avec vous.** Il est ouvert et modifié sur votre appareil et n’est jamais envoyé en ligne.", "- **L’original est à l’abri.** LibKit n’écrit jamais dans le fichier que vous avez ouvert. L’export en crée un nouveau et le vérifie d’abord.", "- **Gratuit pour tous.** Pas de compte, pas de paiement, pas de publicité."] },
+      { "id": "independent", "h": "Un projet indépendant", "c": ["LibKit n’est ni affilié aux Témoins de Jéhovah ou à JW.ORG, ni approuvé par eux. Il ne contient aucune publication et ne télécharge rien depuis ce site.", "JW Library et JW.ORG sont des noms qui appartiennent à leur propriétaire. Ils ne sont utilisés ici que pour indiquer avec quels fichiers l’application fonctionne."] },
+      { "id": "author", "h": "Auteur", "c": ["LibKit est réalisé par [@tillrd](github). Les questions, les signalements d’erreurs et les idées sont les bienvenus par e-mail.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licences", "c": ["LibKit est disponible sous la [licence PolyForm Shield](license).", "Il est conçu avec SQLite, sql.js, fflate, Preact et Next.js. La liste des langues des publications vient de JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Cette page explique ce qu’il advient de vos données lorsque vous utilisez LibKit : ce qui reste sur votre appareil, ce que reçoit notre hébergeur et ce que vous pouvez faire à ce sujet.",
+    "brief": ["Votre sauvegarde est ouverte et modifiée uniquement sur votre appareil. Elle n’est jamais envoyée, ni à nous ni à personne d’autre.", "Il n’y a ni compte, ni publicité, ni vente de données.", "Les visites du site sont comptées sans cookies. Vous pouvez désactiver ce comptage."],
+    "parts": [
+      { "id": "who", "h": "Qui est responsable", "c": ["LibKit est réalisé et exploité par [@tillrd](github), désigné par « nous » sur cette page. Vous pouvez nous contacter par e-mail au sujet de la confidentialité.", "[{help}](help)"] },
+      { "id": "file", "h": "Votre sauvegarde", "c": ["Une sauvegarde peut contenir des notes personnelles et révéler vos croyances. C’est pourquoi LibKit fonctionne sans serveur recevant des fichiers.", "- Le fichier est lu, modifié et enregistré par votre navigateur, sur votre appareil.", "- Nous ne pouvons voir ni son contenu, ni son nom, ni sa taille.", "- Le fichier d’origine n’est jamais modifié. L’export crée un nouveau fichier.", "Si vous partagez le nouveau fichier ou le conservez dans un cloud, les règles de ce service s’appliquent."] },
+      { "id": "device", "h": "Ce qui est enregistré sur votre appareil", "c": ["Pour bien fonctionner, LibKit conserve quelques éléments dans votre navigateur : les réglages, les filtres et actions enregistrés, un brouillon de la sauvegarde ouverte et les fichiers de l’application elle-même. Nous n’y avons pas accès.", "Le brouillon contient une copie de la sauvegarde et n’est pas chiffré. Il est supprimé lorsque vous fermez la sauvegarde. Sur un ordinateur partagé, désactivez **{keepDraft}** dans les réglages.", "La liste complète se trouve à la page [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Comptage des visites", "c": ["Nous utilisons Vercel Web Analytics pour savoir combien de personnes visitent le site et quelles pages elles ouvrent. Cet outil n’utilise pas de cookies. Pour chaque page vue, Vercel peut recevoir :", "- l’heure et l’adresse de la page, sans ce qui suit « ? » ou « # »", "- le site d’où vous venez, si votre navigateur le transmet", "- votre position approximative : pays, région et ville", "- le type d’appareil, le système d’exploitation et le navigateur", "Pour distinguer les visiteurs, Vercel crée un code à partir de la requête et le supprime au bout de 24 heures. Selon Vercel, les enregistrements ne sont liés ni à une personne ni à une adresse IP.", "Rien de votre sauvegarde n’est inclus, pas même son nom. Ce que vous faites dans l’éditeur n’est pas compté."] },
+      { "id": "hosting", "h": "Hébergement", "c": ["Le site est hébergé par Vercel Inc., une société établie aux États-Unis. Comme tout hébergeur web, Vercel traite des données techniques, telles que votre adresse IP, afin de livrer les pages et de les protéger contre les attaques. Ces données peuvent être traitées aux États-Unis et dans d’autres pays.", "Vercel décrit cela dans sa [politique de confidentialité](vercel) et dans les [informations de confidentialité sur Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Si vous nous écrivez", "c": ["Si vous nous écrivez par e-mail, nous recevons votre adresse et le texte de votre message. Nous les utilisons uniquement pour vous répondre."] },
+      { "id": "reasons", "h": "Pourquoi nous pouvons traiter ces données", "c": ["Lorsque la loi exige une base juridique, comme le RGPD dans l’Union européenne, nous nous appuyons sur notre intérêt légitime : fournir le site de manière sûre et savoir s’il est utilisé. Nous n’utilisons pas les données pour de la publicité ni pour établir des profils, et nous ne prenons aucune décision automatisée vous concernant."] },
+      { "id": "time", "h": "Durée de conservation des données", "c": ["- **Sur votre appareil :** jusqu’à ce que vous les effaciez. Les navigateurs peuvent aussi les supprimer d’eux-mêmes.", "- **Statistiques de visites :** les rapports que nous consultons couvrent entre un mois et deux ans, selon notre formule chez Vercel. Vercel peut conserver les données plus longtemps.", "- **Données techniques de l’hébergeur :** aussi longtemps que le prévoit la politique de Vercel."] },
+      { "id": "rights", "h": "Vos choix et vos droits", "c": ["- **Ne pas être compté.** Activez **{noCount}** dans les réglages ou à la page [{cookies}](cookies).", "- **Effacer les données locales.** Utilisez **{eraseTitle}** dans les réglages.", "- **Nous interroger.** Selon votre lieu de résidence, vous pouvez avoir le droit de consulter, de rectifier ou de supprimer vos données, de vous opposer à leur utilisation et de saisir une autorité de protection des données.", "Nous ne conservons ni comptes ni noms : nous ne pouvons donc généralement pas savoir quels enregistrements d’une visite sont les vôtres."] },
+      { "id": "links", "h": "Liens vers d’autres sites", "c": ["Certains liens mènent à JW.ORG, GitHub ou Vercel. Un lien vers JW.ORG contient l’adresse de l’endroit dans la publication, mais pas vos notes. Après l’ouverture d’un lien, les règles de ce site s’appliquent."] },
+      { "id": "children", "h": "Enfants", "c": ["LibKit ne demande à personne son nom, son âge ou ses coordonnées et ne collecte pas sciemment de données personnelles d’enfants."] },
+      { "id": "changes", "h": "Modifications de cette page", "c": ["Si la manière dont LibKit traite les données change, nous mettrons à jour cette page et la date indiquée en haut."] }
+    ]
+  },
+  "terms": {
+    "lead": "Ces conditions s’appliquent lorsque vous utilisez le site web et l’application LibKit. En utilisant LibKit, vous les acceptez. Si vous n’êtes pas d’accord, veuillez ne pas l’utiliser.",
+    "brief": ["LibKit est gratuit et indépendant. Ce n’est pas un produit de JW.ORG.", "Gardez toujours une sauvegarde récente faite par JW Library même.", "L’application est fournie telle quelle, sans garantie."],
+    "parts": [
+      { "id": "service", "h": "Ce que fait LibKit", "c": ["LibKit permet de consulter, modifier, fusionner et réparer les fichiers de sauvegarde de JW Library. Tout se passe dans votre navigateur. Nous ne conservons pas vos fichiers et ne pouvons pas les récupérer pour vous."] },
+      { "id": "independent", "h": "Indépendance", "c": ["LibKit n’est ni affilié aux Témoins de Jéhovah ou à JW.ORG, ni approuvé par eux. JW Library et JW.ORG sont des noms qui appartiennent à leur propriétaire et ne sont utilisés que pour indiquer avec quels fichiers l’application fonctionne.", "Votre utilisation de JW Library et de JW.ORG est régie par leurs propres conditions."] },
+      { "id": "backups", "h": "Vos sauvegardes", "c": ["La restauration d’un fichier remplace tout ce qui se trouve dans JW Library sur cet appareil. Avant de restaurer un fichier créé avec LibKit :", "1. Faites une sauvegarde récente dans JW Library.", "2. Conservez-la en lieu sûr jusqu’à ce que vous ayez vérifié le résultat.", "3. Passez vos modifications en revue dans LibKit avant l’export.", "LibKit vérifie chaque nouveau fichier, mais JW Library peut changer à tout moment : nous ne pouvons donc pas promettre que chaque version l’acceptera."] },
+      { "id": "use", "h": "Bon usage", "c": ["Merci de :", "- n’ouvrir que vos propres sauvegardes ou celles que vous avez l’autorisation d’ouvrir", "- respecter les droits d’auteur des publications et des médias", "- ne pas attaquer, surcharger ni perturber le site", "- ne pas présenter LibKit comme un produit officiel de JW.ORG"] },
+      { "id": "content", "h": "Votre contenu", "c": ["Vos notes et vos fichiers restent les vôtres. Nous n’acquérons aucun droit sur eux et ne les recevons jamais."] },
+      { "id": "licence", "h": "Licence", "c": ["Le code de LibKit est disponible sous la [licence PolyForm Shield](license). Vous pouvez l’utiliser, le copier et le modifier selon les conditions de cette licence. Elle ne permet pas de proposer une copie ou une autre application concurrente, même gratuitement. D’autres composants ont leurs propres licences, indiquées à la page [{about}](about)."] },
+      { "id": "warranty", "h": "Absence de garantie", "c": ["LibKit est fourni « tel quel » et « selon disponibilité », sans aucune garantie d’aucune sorte. Nous ne promettons pas qu’il fonctionnera toujours, qu’il sera exempt d’erreurs ni qu’il conviendra à un usage particulier."] },
+      { "id": "liability", "h": "Responsabilité", "c": ["Dans la mesure permise par la loi, nous ne sommes pas responsables des pertes de données ni des autres dommages résultant de l’utilisation de LibKit ou de l’impossibilité de l’utiliser.", "Rien dans ces conditions ne limite des droits ou des responsabilités que la loi interdit de limiter, y compris vos droits en tant que consommateur."] },
+      { "id": "changes", "h": "Modifications", "c": ["Nous pouvons modifier LibKit, le suspendre ou cesser de le proposer. Nous pouvons aussi mettre à jour ces conditions. La nouvelle version s’applique à partir de la date indiquée en haut de cette page."] },
+      { "id": "contact", "h": "Contact", "c": ["Les questions sur ces conditions peuvent être envoyées par e-mail. La page [{privacy}](privacy) explique comment les données sont traitées.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit n’utilise pas de cookies. Il conserve toutefois quelques éléments dans le stockage propre à votre navigateur pour que l’application fonctionne. Cette page les énumère tous.",
+    "brief": ["Aucun cookie publicitaire, de suivi ou de statistiques.", "Ce qui est enregistré reste sur votre appareil et ne nous est pas envoyé.", "Vous pouvez tout effacer à tout moment."],
+    "parts": [
+      { "id": "difference", "h": "Cookies et stockage", "c": ["Un cookie est un petit enregistrement que le navigateur envoie à un site à chaque requête. Le stockage du navigateur est différent : son contenu reste sur l’appareil, et seule l’application de ce site peut le lire.", "LibKit utilise uniquement le stockage, et seulement pour des choses dont vous vous servez vous-même. C’est pourquoi vous ne voyez pas ici de bandeau de cookies."] },
+      { "id": "list", "h": "Ce qui est enregistré", "c": [], "rows": [
+        ["Réglages", "Mémorisent la langue, le thème et s’il faut garder un brouillon et compter vos visites.", "Jusqu’à ce que vous les effaciez", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Filtres et actions enregistrés", "Conservent les filtres et les actions que vous avez créés et nommés vous-même.", "Jusqu’à ce que vous les supprimiez", "localStorage: bs.smart, bs.scripts"],
+        ["Brouillon", "Contient une copie de la sauvegarde ouverte avec vos modifications, pour que rien ne soit perdu si l’onglet se ferme.", "Jusqu’à ce que vous fermiez la sauvegarde ou supprimiez le brouillon", "IndexedDB: backup-studio"],
+        ["Fichiers de l’application", "Permettent à LibKit de démarrer vite et de fonctionner sans internet. Ils ne contiennent rien à votre sujet.", "Jusqu’à la version suivante", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Comptage des visites", "c": ["Vercel Web Analytics compte les visites sans cookies. La page [{privacy}](privacy) explique ce qu’il reçoit. Si vous ne voulez pas être compté dans ce navigateur, activez cet interrupteur :"], "add": "count" },
+      { "id": "erase", "h": "Comment tout effacer", "c": ["Ouvrez **{settings}** et choisissez **{eraseTitle}**. Vous pouvez aussi effacer les données de ce site dans les réglages de votre navigateur.", "Cela réinitialise également le choix de ne pas être compté. Vos fichiers de sauvegarde ne sont pas touchés."], "add": "erase" },
+      { "id": "others", "h": "Autres sites", "c": ["Des liens mènent à JW.ORG, GitHub et Vercel. Ces sites peuvent utiliser leurs propres cookies."] }
+    ]
+  },
+  "help": {
+    "lead": "Tout ce qu’il faut pour ouvrir une sauvegarde, la modifier et la remettre dans JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Comment ça marche", "c": ["1. Dans JW Library, faites une sauvegarde et enregistrez le fichier.", "2. Touchez ici **{openBackup}** et choisissez le fichier.", "3. Modifiez ce que vous voulez. Chaque action peut être annulée.", "4. Touchez **{export}** et enregistrez le nouveau fichier.", "5. Restaurez le nouveau fichier dans JW Library."], "add": "demo" },
+      { "id": "files", "h": "Fichiers de sauvegarde", "c": [], "qa": [
+        ["Où trouver le fichier de sauvegarde ?", ["Dans JW Library, ouvrez Étude individuelle, puis le menu, puis Sauvegarde et restauration, et choisissez Créer une sauvegarde. Enregistrez le fichier ou envoyez-le-vous. Son nom se termine par .jwlibrary."]],
+        ["Comment remettre le nouveau fichier dans JW Library ?", ["1. Faites d’abord une sauvegarde récente dans JW Library, pour pouvoir toujours revenir en arrière.", "2. Ouvrez Étude individuelle, puis le menu, puis Sauvegarde et restauration.", "3. Choisissez Restaurer et sélectionnez le nouveau fichier.", "La restauration remplace tout ce que vous avez dans JW Library sur cet appareil."]],
+        ["JW Library acceptera-t-il le nouveau fichier ?", ["Le fichier garde le même format et la même version, et il est vérifié avant l’enregistrement. Mais JW Library peut changer à tout moment : gardez toujours une sauvegarde récente faite par JW Library même."]],
+        ["Mon fichier d’origine est-il modifié ?", ["Non. LibKit se contente de le lire. L’export crée un nouveau fichier."]]
+      ] },
+      { "id": "devices", "h": "Plusieurs appareils", "c": [], "qa": [
+        ["Comment réunir les notes de deux appareils ?", ["1. Faites une sauvegarde sur chaque appareil.", "2. Ouvrez l’une d’elles ici.", "3. Allez dans **{merge}**, touchez **{addBackups}** et choisissez l’autre.", "4. Vérifiez ce qui sera ajouté, puis fusionnez.", "5. Exportez le nouveau fichier et restaurez-le sur les deux appareils."]],
+        ["Pourquoi des notes supprimées sont-elles revenues après la fusion ?", ["Elles étaient encore dans l’autre sauvegarde. LibKit ne peut pas savoir que vous les aviez supprimées exprès. Supprimez-les de nouveau ou touchez **{undo}**."]],
+        ["Puis-je récupérer des notes que j’ai supprimées ?", ["Oui, si vous avez une sauvegarde plus ancienne qui les contient encore. Ouvrez votre sauvegarde actuelle, allez dans **{merge}** et ajoutez l’ancienne."]]
+      ] },
+      { "id": "editing", "h": "Modification", "c": [], "qa": [
+        ["Pourquoi le texte surligné n’apparaît-il pas ?", ["JW Library enregistre seulement l’emplacement et la couleur d’un surlignage. Le texte est dans la publication, d’où le lien vers le site."]],
+        ["Comment annuler une modification ?", ["Touchez **{undo}** autant de fois que nécessaire. La section **{changes}** montre tout ce qui diffère du fichier que vous avez ouvert, et vous pouvez y rétablir des éléments un par un."]],
+        ["Comment imprimer mes notes ou les enregistrer dans Word ?", ["Ouvrez **{more}** et choisissez **{saveAs}**. Vous pouvez choisir Word, PDF, Markdown, un tableau et d’autres formats."]],
+        ["Comment partager une sauvegarde en toute sécurité ?", ["La section **{private}** crée une copie avec mot de passe. Elle peut aussi créer une copie sans vos textes, utile lorsque vous demandez de l’aide à quelqu’un."]]
+      ] },
+      { "id": "problems", "h": "En cas de problème", "c": [], "qa": [
+        ["Le fichier ne s’ouvre pas", ["- Vérifiez que le nom se termine par .jwlibrary et que le fichier a été téléchargé en entier.", "- Refaites la sauvegarde dans JW Library et essayez le nouveau fichier.", "- Si le message indique que la sauvegarde vient d’une version plus récente, LibKit ne prend pas encore en charge cette version."]],
+        ["La sauvegarde est endommagée ou contient des erreurs", ["Ouvrez **{repair}**. LibKit montre ce qu’il a trouvé et ne change rien tant que vous n’avez pas choisi."]],
+        ["L’onglet s’est fermé avant l’export", ["Rouvrez LibKit dans le même navigateur. Si un brouillon a été gardé, touchez **{continue}** sur l’écran d’accueil. Les sauvegardes ouvertes avec un mot de passe n’ont pas de brouillon."]],
+        ["C’est lent ou la mémoire manque", ["Les sauvegardes avec beaucoup de vidéos demandent beaucoup de mémoire. Fermez les autres onglets ou utilisez un ordinateur."]]
+      ] },
+      { "id": "safety", "h": "Confidentialité et utilisation hors ligne", "c": [], "qa": [
+        ["Est-ce sûr pour mes données ?", ["Le fichier est lu et modifié uniquement dans votre navigateur. Aucun serveur ne le reçoit. Pour en savoir plus, voyez la page [{privacy}](privacy)."]],
+        ["Comment le vérifier par moi-même ?", ["1. Ouvrez cette page et coupez internet.", "2. Ouvrez votre sauvegarde, modifiez quelque chose et exportez. Tout fonctionne.", "3. Ou ouvrez l’onglet Réseau des outils de développement du navigateur : votre fichier n’est pas envoyé."]],
+        ["Puis-je l’utiliser sans internet ?", ["Oui, après la première visite. Ajoutez LibKit à l’écran d’accueil ou installez-le depuis le menu du navigateur."]],
+        ["Comment tout effacer de cet appareil ?", ["Ouvrez **{settings}** et choisissez **{eraseTitle}**. Vos fichiers de sauvegarde ne sont pas touchés."]]
+      ] },
+      { "id": "keys", "h": "Clavier", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Encore besoin d’aide ?", "c": ["Écrivez-nous un e-mail. Indiquez l’appareil et le navigateur que vous utilisez ainsi que le message affiché. N’envoyez pas votre sauvegarde : elle contient des notes personnelles.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

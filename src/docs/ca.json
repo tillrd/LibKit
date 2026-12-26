@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Darrera actualització: {date}",
+    "brief": "En resum",
+    "contents": "En aquesta pàgina",
+    "prevails": "Aquesta és una traducció per a la vostra comoditat. Si difereix de la versió anglesa, preval la versió anglesa.",
+    "find": "Cercar a l’ajuda",
+    "nothing": "No s’ha trobat res. Proveu amb una altra paraula.",
+    "keep": "Durant quant de temps",
+    "tech": "Nom tècnic",
+    "documents": "Documents"
+  },
+  "about": {
+    "lead": "LibKit obre una còpia de seguretat de JW Library i mostra tot el que conté: notes, subratllats, marcadors, etiquetes i llistes de reproducció. Podeu cercar-hi, editar, combinar i reparar aquests elements, i després desar una còpia nova.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "El que importa aquí", "c": ["- **El vostre fitxer es queda amb vosaltres.** S’obre i es modifica al vostre dispositiu i no es puja mai enlloc.", "- **L’original està segur.** LibKit no escriu mai al fitxer que heu obert. En exportar se’n crea un de nou, que es comprova abans.", "- **Gratuït per a tothom.** Sense compte, sense pagaments i sense anuncis."] },
+      { "id": "independent", "h": "Un projecte independent", "c": ["LibKit no està vinculat als Testimonis de Jehovà ni a JW.ORG, ni té la seva aprovació. No conté publicacions ni baixa res d’aquell lloc web.", "JW Library i JW.ORG són noms que pertanyen al seu propietari. Aquí només s’utilitzen per indicar amb quins fitxers funciona l’aplicació."] },
+      { "id": "author", "h": "Autor", "c": ["LibKit és obra de [@tillrd](github). Les preguntes, els avisos d’errors i les idees són benvinguts per correu electrònic.", "[{help}](help)"] },
+      { "id": "licences", "h": "Llicències", "c": ["LibKit està disponible sota la [llicència PolyForm Shield](license).", "Està fet amb SQLite, sql.js, fflate, Preact i Next.js. La llista d’idiomes de les publicacions prové de JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Aquesta pàgina explica què passa amb les vostres dades quan feu servir LibKit: què es queda al dispositiu, què rep el nostre proveïdor d’allotjament i què hi podeu fer.",
+    "brief": ["La vostra còpia de seguretat s’obre i es modifica només al vostre dispositiu. No se’ns envia mai, ni a nosaltres ni a ningú més.", "No hi ha comptes, ni publicitat, ni venda de dades.", "Les visites al lloc web es compten sense galetes. Podeu desactivar-ho."],
+    "parts": [
+      { "id": "who", "h": "Qui n’és el responsable", "c": ["LibKit el crea i el gestiona [@tillrd](github), a qui en aquesta pàgina anomenem «nosaltres». Podeu contactar amb nosaltres per correu electrònic sobre privadesa.", "[{help}](help)"] },
+      { "id": "file", "h": "La vostra còpia de seguretat", "c": ["Una còpia de seguretat pot contenir notes personals i revelar les vostres creences. Per això LibKit funciona sense cap servidor que rebi fitxers.", "- El vostre navegador llegeix, modifica i desa el fitxer al vostre dispositiu.", "- No en podem veure el contingut, el nom ni la mida.", "- El fitxer original no es modifica mai. En exportar es crea un fitxer nou.", "Si compartiu el fitxer nou o el deseu al núvol, s’apliquen les normes d’aquell servei."] },
+      { "id": "device", "h": "Què es desa al vostre dispositiu", "c": ["Per funcionar bé, LibKit desa algunes coses al vostre navegador: la configuració, els filtres i les accions desades, un esborrany de la còpia oberta i els fitxers de la mateixa aplicació. Nosaltres no hi tenim accés.", "L’esborrany conté un duplicat de la còpia de seguretat i no està xifrat. S’elimina quan tanqueu la còpia. En un ordinador compartit, desactiveu **{keepDraft}** a la configuració.", "La llista completa és a la pàgina [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Recompte de visites", "c": ["Fem servir Vercel Web Analytics per saber quantes persones visiten el lloc web i quines pàgines obren. No utilitza galetes. Per cada pàgina vista, Vercel pot rebre:", "- l’hora i l’adreça de la pàgina, sense res del que va després de «?» o «#»", "- el lloc web d’on veniu, si el navegador ho comunica", "- la vostra ubicació aproximada: país, regió i ciutat", "- el tipus de dispositiu, el sistema operatiu i el navegador", "Per distingir els visitants, Vercel genera un codi a partir de la sol·licitud i el descarta al cap de 24 hores. Segons Vercel, els registres no es vinculen a cap persona ni adreça IP.", "No s’hi inclou res de la vostra còpia de seguretat, ni tan sols el nom. El que feu dins l’editor no es compta."] },
+      { "id": "hosting", "h": "Allotjament", "c": ["El lloc web l’allotja Vercel Inc., una empresa dels Estats Units. Com qualsevol servei d’allotjament web, Vercel tracta dades tècniques, com ara la vostra adreça IP, per servir les pàgines i protegir-les d’atacs. Aquestes dades es poden tractar als Estats Units i en altres països.", "Vercel ho descriu a la seva [política de privadesa](vercel) i a les [notes de privadesa sobre Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Si ens escriviu", "c": ["Si ens escriviu per correu electrònic, rebem la vostra adreça i el text del missatge. Només els fem servir per respondre-us."] },
+      { "id": "reasons", "h": "Per què podem tractar aquestes dades", "c": ["Quan la llei exigeix una base jurídica, com ara el RGPD a la Unió Europea, ens basem en el nostre interès legítim: oferir el lloc web de manera segura i saber si es fa servir. No utilitzem les dades per a publicitat ni per crear perfils, i no prenem decisions automatitzades sobre vosaltres."] },
+      { "id": "time", "h": "Quant de temps es conserven les dades", "c": ["- **Al vostre dispositiu:** fins que les esborreu. Els navegadors també les poden eliminar pel seu compte.", "- **Estadístiques de visites:** els informes que veiem abasten entre un mes i dos anys, segons el nostre pla amb Vercel. Vercel pot conservar les dades més temps.", "- **Dades tècniques de l’allotjament:** el temps que indiqui la mateixa política de Vercel."] },
+      { "id": "rights", "h": "Les vostres opcions i drets", "c": ["- **Que no us comptin.** Activeu **{noCount}** a la configuració o a la pàgina [{cookies}](cookies).", "- **Esborrar les dades locals.** Feu servir **{eraseTitle}** a la configuració.", "- **Preguntar-nos.** Segons on visqueu, podeu tenir dret a veure, rectificar o suprimir les vostres dades, a oposar-vos al seu ús i a presentar una reclamació davant una autoritat de protecció de dades.", "No conservem comptes ni noms, de manera que normalment no podem saber quins registres d’una visita són vostres."] },
+      { "id": "links", "h": "Enllaços a altres llocs web", "c": ["Alguns enllaços porten a JW.ORG, GitHub o Vercel. Un enllaç a JW.ORG conté l’adreça del punt de la publicació, però no les vostres notes. Quan obriu un enllaç, s’apliquen les normes d’aquell lloc web."] },
+      { "id": "children", "h": "Infants", "c": ["LibKit no demana a ningú el nom, l’edat ni les dades de contacte, i no recull conscientment dades personals d’infants."] },
+      { "id": "changes", "h": "Canvis en aquesta pàgina", "c": ["Si canvia la manera com LibKit tracta les dades, actualitzarem aquesta pàgina i la data de la part superior."] }
+    ]
+  },
+  "terms": {
+    "lead": "Aquestes condicions s’apliquen quan feu servir el lloc web i l’aplicació LibKit. En fer servir LibKit, les accepteu. Si no hi esteu d’acord, no el feu servir.",
+    "brief": ["LibKit és gratuït i independent. No és un producte de JW.ORG.", "Conserveu sempre una còpia de seguretat recent feta pel mateix JW Library.", "L’aplicació s’ofereix tal com és, sense garantia."],
+    "parts": [
+      { "id": "service", "h": "Què fa LibKit", "c": ["LibKit permet veure, editar, combinar i reparar fitxers de còpia de seguretat de JW Library. Tot passa al vostre navegador. No desem els vostres fitxers i no els podem recuperar per vosaltres."] },
+      { "id": "independent", "h": "Independència", "c": ["LibKit no està vinculat als Testimonis de Jehovà ni a JW.ORG, ni té la seva aprovació. JW Library i JW.ORG són noms que pertanyen al seu propietari i només s’utilitzen per indicar amb quins fitxers funciona l’aplicació.", "L’ús que feu de JW Library i de JW.ORG es regeix per les seves pròpies condicions."] },
+      { "id": "backups", "h": "Les vostres còpies de seguretat", "c": ["Restaurar un fitxer substitueix tot el que hi ha a JW Library en aquell dispositiu. Abans de restaurar un fitxer creat amb LibKit:", "1. Feu una còpia de seguretat recent a JW Library.", "2. Deseu-la en un lloc segur fins que hàgiu comprovat el resultat.", "3. Reviseu els canvis a LibKit abans d’exportar.", "LibKit comprova cada fitxer nou, però JW Library pot canviar en qualsevol moment, de manera que no podem prometre que totes les versions l’acceptin."] },
+      { "id": "use", "h": "Ús correcte", "c": ["Us demanem que:", "- obriu només les vostres pròpies còpies de seguretat o les que teniu permís per obrir", "- respecteu els drets d’autor de les publicacions i del contingut multimèdia", "- no ataqueu, sobrecarregueu ni pertorbeu el lloc web", "- no presenteu LibKit com un producte oficial de JW.ORG"] },
+      { "id": "content", "h": "El vostre contingut", "c": ["Les vostres notes i fitxers continuen sent vostres. No hi adquirim cap dret i no els rebem mai."] },
+      { "id": "licence", "h": "Llicència", "c": ["El codi de LibKit està disponible sota la [llicència PolyForm Shield](license). El podeu fer servir, copiar i modificar en les condicions d’aquesta llicència. No permet oferir-ne una còpia ni cap altra aplicació competidora, ni tan sols gratuïtament. Altres components tenen les seves pròpies llicències, que s’indiquen a la pàgina [{about}](about)."] },
+      { "id": "warranty", "h": "Sense garantia", "c": ["LibKit s’ofereix «tal com és» i «segons disponibilitat», sense cap mena de garantia. No prometem que funcioni sempre, que no tingui errors ni que serveixi per a una finalitat concreta."] },
+      { "id": "liability", "h": "Responsabilitat", "c": ["En la mesura que la llei ho permeti, no responem de la pèrdua de dades ni d’altres danys derivats de l’ús de LibKit o de la impossibilitat de fer-lo servir.", "Res d’aquestes condicions no limita drets o responsabilitats que la llei no permeti limitar, inclosos els vostres drets com a consumidor."] },
+      { "id": "changes", "h": "Canvis", "c": ["Podem modificar LibKit, suspendre’l o deixar d’oferir-lo. També podem actualitzar aquestes condicions. La versió nova s’aplica a partir de la data de la part superior d’aquesta pàgina."] },
+      { "id": "contact", "h": "Contacte", "c": ["Les preguntes sobre aquestes condicions es poden enviar per correu electrònic. La pàgina [{privacy}](privacy) explica com es tracten les dades.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit no utilitza galetes. Sí que desa algunes coses a l’emmagatzematge propi del navegador perquè l’aplicació funcioni. Aquesta pàgina les enumera totes.",
+    "brief": ["Cap galeta de publicitat, seguiment ni estadístiques.", "El que es desa es queda al vostre dispositiu i no se’ns envia.", "Ho podeu esborrar tot en qualsevol moment."],
+    "parts": [
+      { "id": "difference", "h": "Galetes i emmagatzematge", "c": ["Una galeta és un petit registre que el navegador envia a un lloc web amb cada sol·licitud. L’emmagatzematge del navegador és diferent: el contingut es queda al dispositiu i només l’aplicació d’aquest lloc web el pot llegir.", "LibKit només utilitza l’emmagatzematge, i només per a coses que feu servir vosaltres mateixos. Per això aquí no veieu cap avís de galetes."] },
+      { "id": "list", "h": "Què es desa", "c": [], "rows": [
+        ["Configuració", "Recorda l’idioma, el tema i si s’ha de desar un esborrany i comptar les vostres visites.", "Fins que l’esborreu", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Filtres i accions desades", "Conserven els filtres i les accions que heu creat i anomenat vosaltres.", "Fins que els suprimiu", "localStorage: bs.smart, bs.scripts"],
+        ["Esborrany", "Conté un duplicat de la còpia oberta amb els vostres canvis, perquè no es perdi res si es tanca la pestanya.", "Fins que tanqueu la còpia o suprimiu l’esborrany", "IndexedDB: backup-studio"],
+        ["Fitxers de l’aplicació", "Permeten que LibKit s’obri de pressa i funcioni sense internet. No contenen res sobre vosaltres.", "Fins a la versió següent", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Recompte de visites", "c": ["Vercel Web Analytics compta les visites sense galetes. La pàgina [{privacy}](privacy) explica què rep. Si no voleu que us comptin en aquest navegador, activeu aquest interruptor:"], "add": "count" },
+      { "id": "erase", "h": "Com esborrar-ho tot", "c": ["Obriu **{settings}** i trieu **{eraseTitle}**. També podeu esborrar les dades d’aquest lloc web a la configuració del navegador.", "Això també restableix l’opció de no ser comptat. Els vostres fitxers de còpia de seguretat no es toquen."], "add": "erase" },
+      { "id": "others", "h": "Altres llocs web", "c": ["Hi ha enllaços que porten a JW.ORG, GitHub i Vercel. Aquests llocs web poden fer servir les seves pròpies galetes."] }
+    ]
+  },
+  "help": {
+    "lead": "Tot el que cal per obrir una còpia de seguretat, modificar-la i tornar-la a JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Com funciona", "c": ["1. A JW Library, feu una còpia de seguretat i deseu el fitxer.", "2. Premeu **{openBackup}** aquí i trieu el fitxer.", "3. Canvieu el que vulgueu. Cada pas es pot desfer.", "4. Premeu **{export}** i deseu el fitxer nou.", "5. Restaureu el fitxer nou a JW Library."], "add": "demo" },
+      { "id": "files", "h": "Fitxers de còpia de seguretat", "c": [], "qa": [
+        ["On trobo el fitxer de la còpia de seguretat?", ["A JW Library, obriu Estudi personal, després el menú, després Còpia de seguretat i restauració, i trieu Crear una còpia de seguretat. Deseu el fitxer o envieu-vos-el. El nom acaba en .jwlibrary."]],
+        ["Com torno el fitxer nou a JW Library?", ["1. Primer feu una còpia de seguretat recent a JW Library, per poder tornar enrere sempre.", "2. Obriu Estudi personal, després el menú, després Còpia de seguretat i restauració.", "3. Trieu Restaurar i seleccioneu el fitxer nou.", "La restauració substitueix tot el que teniu a JW Library en aquell dispositiu."]],
+        ["JW Library acceptarà el fitxer nou?", ["El fitxer manté el mateix format i versió, i es comprova abans de desar-lo. Però JW Library pot canviar en qualsevol moment, així que tingueu sempre una còpia recent feta pel mateix JW Library."]],
+        ["Es modifica el meu fitxer original?", ["No. LibKit només el llegeix. En exportar es crea un fitxer nou."]]
+      ] },
+      { "id": "devices", "h": "Diversos dispositius", "c": [], "qa": [
+        ["Com ajunto les notes de dos dispositius?", ["1. Feu una còpia de seguretat a cada dispositiu.", "2. Obriu-ne una aquí.", "3. Aneu a **{merge}**, premeu **{addBackups}** i trieu l’altra.", "4. Reviseu el que s’incorporarà i combineu.", "5. Exporteu el fitxer nou i restaureu-lo als dos dispositius."]],
+        ["Per què han tornat notes suprimides després de combinar?", ["Encara eren a l’altra còpia. LibKit no pot saber que les vau suprimir expressament. Suprimiu-les de nou o premeu **{undo}**."]],
+        ["Puc recuperar notes que vaig suprimir?", ["Sí, si teniu una còpia més antiga que encara les contingui. Obriu la còpia actual, aneu a **{merge}** i afegiu la més antiga."]]
+      ] },
+      { "id": "editing", "h": "Edició", "c": [], "qa": [
+        ["Per què no veig el text subratllat?", ["JW Library desa només el lloc i el color d’un subratllat. El text és a la publicació, per això hi ha un enllaç al web."]],
+        ["Com desfaig un canvi?", ["Premeu **{undo}** tantes vegades com calgui. La secció **{changes}** mostra tot el que difereix del fitxer que heu obert, i allà podeu recuperar elements d’un en un."]],
+        ["Com imprimeixo les meves notes o les deso en Word?", ["Obriu **{more}** i trieu **{saveAs}**. Podeu triar Word, PDF, Markdown, una taula i altres formats."]],
+        ["Com comparteixo una còpia de seguretat de manera segura?", ["La secció **{private}** crea un duplicat amb contrasenya. També pot crear un duplicat sense les vostres paraules, cosa útil quan demaneu ajuda a algú."]]
+      ] },
+      { "id": "problems", "h": "Si alguna cosa va malament", "c": [], "qa": [
+        ["El fitxer no s’obre", ["- Comproveu que el nom acaba en .jwlibrary i que el fitxer s’ha baixat del tot.", "- Torneu a fer la còpia de seguretat a JW Library i proveu el fitxer nou.", "- Si el missatge diu que la còpia és d’una versió més nova, LibKit encara no admet aquesta versió."]],
+        ["La còpia està malmesa o té errors", ["Obriu **{repair}**. LibKit mostra el que ha trobat i no canvia res fins que trieu."]],
+        ["La pestanya s’ha tancat abans d’exportar", ["Torneu a obrir LibKit al mateix navegador. Si s’ha desat un esborrany, premeu **{continue}** a la pantalla d’inici. Les còpies obertes amb contrasenya no tenen esborrany."]],
+        ["Va lent o es queda sense memòria", ["Les còpies amb molts vídeos necessiten molta memòria. Tanqueu altres pestanyes o feu servir un ordinador."]]
+      ] },
+      { "id": "safety", "h": "Privadesa i ús sense connexió", "c": [], "qa": [
+        ["És segur per a les meves dades?", ["El fitxer es llegeix i es modifica només dins del vostre navegador. No hi ha cap servidor que el rebi. Més informació a la pàgina [{privacy}](privacy)."]],
+        ["Com ho puc comprovar jo mateix?", ["1. Obriu aquesta pàgina i desconnecteu internet.", "2. Obriu la còpia, canvieu alguna cosa i exporteu-la. Tot funciona.", "3. O obriu la pestanya Xarxa a les eines de desenvolupador del navegador i mireu que el fitxer no s’envia."]],
+        ["El puc fer servir sense internet?", ["Sí, després de la primera visita. Afegiu LibKit a la pantalla d’inici o instal·leu-lo des del menú del navegador."]],
+        ["Com ho esborro tot d’aquest dispositiu?", ["Obriu **{settings}** i trieu **{eraseTitle}**. Els vostres fitxers de còpia de seguretat no es toquen."]]
+      ] },
+      { "id": "keys", "h": "Teclat", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Encara necessiteu ajuda?", "c": ["Escriviu-nos un correu electrònic. Indiqueu quin dispositiu i navegador feu servir i quin missatge veieu. No envieu la còpia de seguretat: conté notes personals.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

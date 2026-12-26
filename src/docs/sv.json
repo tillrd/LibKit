@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Senast uppdaterad: {date}",
+    "brief": "Kort sagt",
+    "contents": "På den här sidan",
+    "prevails": "Det här är en översättning för din bekvämlighet. Om den skiljer sig från den engelska versionen gäller den engelska versionen.",
+    "find": "Sök i hjälpen",
+    "nothing": "Inget hittades. Prova ett annat ord.",
+    "keep": "Hur länge",
+    "tech": "Tekniskt namn",
+    "documents": "Dokument"
+  },
+  "about": {
+    "lead": "LibKit öppnar en säkerhetskopia från JW Library och visar allt som finns i den: anteckningar, markeringar, bokmärken, etiketter och spellistor. Du kan söka i dem, redigera, slå ihop och reparera dem och sedan spara en ny säkerhetskopia.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Det viktiga här", "c": ["- **Din fil stannar hos dig.** Den öppnas och ändras på din enhet och laddas aldrig upp.", "- **Originalet är tryggt.** LibKit skriver aldrig till filen du öppnade. Export skapar en ny fil och kontrollerar den först.", "- **Gratis för alla.** Inget konto, ingen betalning, ingen reklam."] },
+      { "id": "independent", "h": "Ett fristående projekt", "c": ["LibKit har ingen koppling till och är inte godkänt av Jehovas vittnen eller JW.ORG. Det innehåller inga publikationer och hämtar ingenting från den webbplatsen.", "JW Library och JW.ORG är namn som tillhör sin ägare. De används här bara för att tala om vilka filer appen fungerar med."] },
+      { "id": "author", "h": "Upphovsperson", "c": ["LibKit är skapat av [@tillrd](github). Frågor, felrapporter och idéer är välkomna via mejl.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licenser", "c": ["LibKit är tillgängligt under [PolyForm Shield-licensen](license).", "Det är byggt med SQLite, sql.js, fflate, Preact och Next.js. Listan över publikationsspråk kommer från JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Den här sidan förklarar vad som händer med dina data när du använder LibKit: vad som stannar på din enhet, vad vårt webbhotell tar emot och vad du kan göra åt det.",
+    "brief": ["Din säkerhetskopia öppnas och ändras bara på din enhet. Den skickas aldrig till oss eller någon annan.", "Det finns inget konto, ingen reklam och ingen försäljning av data.", "Besök på webbplatsen räknas utan kakor. Du kan stänga av det."],
+    "parts": [
+      { "id": "who", "h": "Vem som ansvarar", "c": ["LibKit skapas och drivs av [@tillrd](github), som kallas ”vi” på den här sidan. Du kan kontakta oss om integritet via mejl.", "[{help}](help)"] },
+      { "id": "file", "h": "Din säkerhetskopia", "c": ["En säkerhetskopia kan innehålla personliga anteckningar och kan avslöja din tro. Därför fungerar LibKit utan en server som tar emot filer.", "- Filen läses, ändras och sparas av din webbläsare på din enhet.", "- Vi kan inte se innehållet, namnet eller storleken.", "- Originalfilen ändras aldrig. Export skapar en ny fil.", "Om du delar den nya filen eller sparar den i ett moln gäller den tjänstens regler."] },
+      { "id": "device", "h": "Vad som lagras på din enhet", "c": ["För att fungera bra sparar LibKit några saker i din webbläsare: inställningar, sparade filter och åtgärder, ett utkast av den öppna säkerhetskopian och själva appens filer. Vi har ingen tillgång till dem.", "Utkastet innehåller en kopia av säkerhetskopian och är inte krypterat. Det raderas när du stänger säkerhetskopian. På en delad dator bör du stänga av **{keepDraft}** i inställningarna.", "Hela listan finns på sidan [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Räkning av besök", "c": ["Vi använder Vercel Web Analytics för att veta hur många som besöker webbplatsen och vilka sidor de öppnar. Det använder inga kakor. Vid varje sidvisning kan Vercel ta emot:", "- tidpunkten och sidans adress, utan det som står efter ”?” eller ”#”", "- webbplatsen du kom från, om din webbläsare skickar den vidare", "- din ungefärliga plats: land, region och ort", "- typ av enhet, operativsystem och webbläsare", "För att skilja besökare åt skapar Vercel en kod utifrån förfrågan och kastar den efter 24 timmar. Enligt Vercel är uppgifterna inte knutna till en person eller en IP-adress.", "Ingenting från din säkerhetskopia följer med, inte ens namnet. Det du gör i redigeraren räknas inte."] },
+      { "id": "hosting", "h": "Webbhotell", "c": ["Webbplatsen drivs hos Vercel Inc., ett företag i USA. Liksom alla webbhotell behandlar Vercel tekniska data, till exempel din IP-adress, för att leverera sidorna och skydda dem mot angrepp. Dessa data kan behandlas i USA och andra länder.", "Vercel beskriver detta i sin [integritetspolicy](vercel) och i [integritetsinformationen om Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Om du skriver till oss", "c": ["Om du skriver till oss via mejl får vi din adress och texten i meddelandet. Vi använder dem bara för att svara dig."] },
+      { "id": "reasons", "h": "Varför vi får behandla dessa data", "c": ["Där lagen kräver en rättslig grund, till exempel GDPR i Europeiska unionen, stöder vi oss på vårt berättigade intresse: att leverera webbplatsen säkert och veta om den används. Vi använder inte uppgifterna för reklam eller för att bygga profiler, och vi fattar inga automatiserade beslut om dig."] },
+      { "id": "time", "h": "Hur länge data sparas", "c": ["- **På din enhet:** tills du raderar dem. Webbläsare kan också ta bort dem själva.", "- **Besöksstatistik:** rapporterna vi ser omfattar mellan en månad och två år, beroende på vårt abonnemang hos Vercel. Vercel kan spara uppgifterna längre.", "- **Webbhotellets tekniska data:** så länge som Vercels egen policy anger."] },
+      { "id": "rights", "h": "Dina val och rättigheter", "c": ["- **Bli inte räknad.** Slå på **{noCount}** i inställningarna eller på sidan [{cookies}](cookies).", "- **Radera lokala data.** Använd **{eraseTitle}** i inställningarna.", "- **Fråga oss.** Beroende på var du bor kan du ha rätt att se, rätta eller radera dina uppgifter, att invända mot att de används och att klaga hos en dataskyddsmyndighet.", "Vi har inga konton eller namn, så vanligtvis kan vi inte avgöra vilka uppgifter om ett besök som är dina."] },
+      { "id": "links", "h": "Länkar till andra webbplatser", "c": ["Vissa länkar leder till JW.ORG, GitHub eller Vercel. En länk till JW.ORG innehåller adressen till stället i publikationen, men inte dina anteckningar. När du har öppnat en länk gäller den webbplatsens regler."] },
+      { "id": "children", "h": "Barn", "c": ["LibKit ber ingen om namn, ålder eller kontaktuppgifter och samlar inte medvetet in personuppgifter om barn."] },
+      { "id": "changes", "h": "Ändringar av den här sidan", "c": ["Om LibKits sätt att hantera data ändras uppdaterar vi den här sidan och datumet högst upp."] }
+    ]
+  },
+  "terms": {
+    "lead": "De här villkoren gäller när du använder LibKits webbplats och app. Genom att använda LibKit godkänner du dem. Om du inte godkänner dem, använd det inte.",
+    "brief": ["LibKit är gratis och fristående. Det är inte en produkt från JW.ORG.", "Ha alltid en ny säkerhetskopia gjord av JW Library självt.", "Appen tillhandahålls i befintligt skick, utan garanti."],
+    "parts": [
+      { "id": "service", "h": "Vad LibKit gör", "c": ["Med LibKit kan du visa, redigera, slå ihop och reparera säkerhetskopior från JW Library. Allt sker i din webbläsare. Vi lagrar inte dina filer och kan inte återskapa dem åt dig."] },
+      { "id": "independent", "h": "Fristående ställning", "c": ["LibKit har ingen koppling till och är inte godkänt av Jehovas vittnen eller JW.ORG. JW Library och JW.ORG är namn som tillhör sin ägare och används bara för att beskriva vilka filer appen fungerar med.", "Din användning av JW Library och JW.ORG omfattas av deras egna villkor."] },
+      { "id": "backups", "h": "Dina säkerhetskopior", "c": ["När du återställer en fil ersätts allt i JW Library på den enheten. Innan du återställer en fil som gjorts med LibKit:", "1. Gör en ny säkerhetskopia i JW Library.", "2. Förvara den på ett säkert ställe tills du har kontrollerat resultatet.", "3. Gå igenom dina ändringar i LibKit före export.", "LibKit kontrollerar varje ny fil, men JW Library kan ändras när som helst, så vi kan inte lova att alla versioner godtar den."] },
+      { "id": "use", "h": "Rimlig användning", "c": ["Vi ber dig att:", "- bara öppna dina egna säkerhetskopior eller sådana du har tillåtelse att öppna", "- respektera upphovsrätten till publikationer och media", "- inte angripa, överbelasta eller störa webbplatsen", "- inte framställa LibKit som en officiell produkt från JW.ORG"] },
+      { "id": "content", "h": "Ditt innehåll", "c": ["Dina anteckningar och filer förblir dina. Vi får inga rättigheter till dem och tar aldrig emot dem."] },
+      { "id": "licence", "h": "Licens", "c": ["Koden för LibKit är tillgänglig under [PolyForm Shield-licensen](license). Du får använda, kopiera och ändra den enligt villkoren i licensen. Den tillåter inte att du erbjuder en kopia eller en annan konkurrerande app, inte ens gratis. Andra komponenter har egna licenser, som anges på sidan [{about}](about)."] },
+      { "id": "warranty", "h": "Ingen garanti", "c": ["LibKit tillhandahålls ”i befintligt skick” och ”i mån av tillgång”, utan någon som helst garanti. Vi lovar inte att det alltid fungerar, är fritt från fel eller passar för ett visst ändamål."] },
+      { "id": "liability", "h": "Ansvar", "c": ["Så långt lagen tillåter ansvarar vi inte för förlorade data eller annan skada som uppstår av att LibKit används eller inte kan användas.", "Ingenting i dessa villkor begränsar rättigheter eller ansvar som enligt lag inte får begränsas, inklusive dina rättigheter som konsument."] },
+      { "id": "changes", "h": "Ändringar", "c": ["Vi kan ändra LibKit, pausa det eller sluta erbjuda det. Vi kan också uppdatera dessa villkor. Den nya versionen gäller från datumet högst upp på den här sidan."] },
+      { "id": "contact", "h": "Kontakt", "c": ["Frågor om dessa villkor kan skickas via mejl. Sidan [{privacy}](privacy) förklarar hur data hanteras.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit använder inga kakor. Det sparar däremot några saker i webbläsarens egen lagring så att appen fungerar. Den här sidan listar allihop.",
+    "brief": ["Inga kakor för reklam, spårning eller statistik.", "Det som lagras stannar på din enhet och skickas inte till oss.", "Du kan radera allt när som helst."],
+    "parts": [
+      { "id": "difference", "h": "Kakor och lagring", "c": ["En kaka är en liten uppgift som webbläsaren skickar till en webbplats vid varje förfrågan. Webbläsarens lagring är annorlunda: innehållet stannar på enheten och bara appen på den här webbplatsen kan läsa det.", "LibKit använder bara lagring, och bara för saker du själv använder. Därför ser du ingen ruta om kakor här."] },
+      { "id": "list", "h": "Vad som lagras", "c": [], "rows": [
+        ["Inställningar", "Kommer ihåg språk, tema och om ett utkast ska sparas och dina besök räknas.", "Tills du raderar dem", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Sparade filter och åtgärder", "Behåller filter och åtgärder som du själv har skapat och namngett.", "Tills du raderar dem", "localStorage: bs.smart, bs.scripts"],
+        ["Utkast", "Innehåller en kopia av den öppna säkerhetskopian med dina ändringar, så att inget går förlorat om fliken stängs.", "Tills du stänger säkerhetskopian eller raderar utkastet", "IndexedDB: backup-studio"],
+        ["Appens filer", "Gör att LibKit startar snabbt och fungerar utan internet. De innehåller ingenting om dig.", "Till nästa version", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Räkning av besök", "c": ["Vercel Web Analytics räknar besök utan kakor. Sidan [{privacy}](privacy) förklarar vad det tar emot. Om du inte vill bli räknad i den här webbläsaren, slå på det här reglaget:"], "add": "count" },
+      { "id": "erase", "h": "Så raderar du allt", "c": ["Öppna **{settings}** och välj **{eraseTitle}**. Du kan också rensa den här webbplatsens data i webbläsarens inställningar.", "Då återställs även valet att inte bli räknad. Dina säkerhetskopior påverkas inte."], "add": "erase" },
+      { "id": "others", "h": "Andra webbplatser", "c": ["Länkar leder till JW.ORG, GitHub och Vercel. De webbplatserna kan använda egna kakor."] }
+    ]
+  },
+  "help": {
+    "lead": "Allt du behöver för att öppna en säkerhetskopia, ändra den och föra tillbaka den till JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Så funkar det", "c": ["1. Gör en säkerhetskopia i JW Library och spara filen.", "2. Tryck på **{openBackup}** här och välj filen.", "3. Ändra vad du vill. Varje steg går att ångra.", "4. Tryck på **{export}** och spara den nya filen.", "5. Återställ den nya filen i JW Library."], "add": "demo" },
+      { "id": "files", "h": "Säkerhetskopior", "c": [], "qa": [
+        ["Var hittar jag säkerhetskopian?", ["Öppna Personligt studium i JW Library, sedan menyn och Säkerhetskopiera och återställ, och välj Skapa en säkerhetskopia. Spara filen eller skicka den till dig själv. Namnet slutar på .jwlibrary."]],
+        ["Hur får jag tillbaka den nya filen till JW Library?", ["1. Gör först en ny säkerhetskopia i JW Library, så att du alltid kan gå tillbaka.", "2. Öppna Personligt studium, sedan menyn och Säkerhetskopiera och återställ.", "3. Välj Återställ och sedan den nya filen.", "Återställningen ersätter allt du har i JW Library på den enheten."]],
+        ["Kommer JW Library att godta den nya filen?", ["Filen behåller samma format och version och kontrolleras innan den sparas. Men JW Library kan ändras när som helst, så ha alltid en ny säkerhetskopia gjord av JW Library självt."]],
+        ["Ändras min originalfil?", ["Nej. LibKit läser den bara. Export skapar en ny fil."]]
+      ] },
+      { "id": "devices", "h": "Flera enheter", "c": [], "qa": [
+        ["Hur sätter jag ihop anteckningar från två enheter?", ["1. Gör en säkerhetskopia på varje enhet.", "2. Öppna en av dem här.", "3. Gå till **{merge}**, tryck på **{addBackups}** och välj den andra.", "4. Kontrollera vad som tas in och slå ihop.", "5. Exportera den nya filen och återställ den på båda enheterna."]],
+        ["Varför kom raderade anteckningar tillbaka efter sammanslagningen?", ["De fanns kvar i den andra säkerhetskopian. LibKit kan inte veta att du raderade dem med flit. Radera dem igen eller tryck på **{undo}**."]],
+        ["Kan jag få tillbaka anteckningar som jag har raderat?", ["Ja, om du har en äldre säkerhetskopia där de finns kvar. Öppna din nuvarande säkerhetskopia, gå till **{merge}** och lägg till den äldre."]]
+      ] },
+      { "id": "editing", "h": "Redigering", "c": [], "qa": [
+        ["Varför ser jag inte den markerade texten?", ["JW Library sparar bara plats och färg för en markering. Texten finns i publikationen, därför finns en länk till webbplatsen."]],
+        ["Hur ångrar jag en ändring?", ["Tryck på **{undo}** så många gånger du behöver. Avsnittet **{changes}** visar allt som skiljer sig från filen du öppnade, och där kan du återställa enskilda poster."]],
+        ["Hur skriver jag ut mina anteckningar eller sparar dem för Word?", ["Öppna **{more}** och välj **{saveAs}**. Du kan välja Word, PDF, Markdown, en tabell och andra format."]],
+        ["Hur delar jag en säkerhetskopia på ett säkert sätt?", ["Avsnittet **{private}** gör en kopia med lösenord. Det kan också göra en kopia utan dina texter, vilket är användbart när du ber någon om hjälp."]]
+      ] },
+      { "id": "problems", "h": "Om något går fel", "c": [], "qa": [
+        ["Filen går inte att öppna", ["- Kontrollera att namnet slutar på .jwlibrary och att filen har laddats ned helt.", "- Gör om säkerhetskopian i JW Library och prova den nya filen.", "- Om meddelandet säger att säkerhetskopian kommer från en nyare version stöder LibKit inte den versionen ännu."]],
+        ["Säkerhetskopian är skadad eller har fel", ["Öppna **{repair}**. LibKit visar vad det har hittat och ändrar ingenting förrän du väljer."]],
+        ["Fliken stängdes innan jag hade exporterat", ["Öppna LibKit igen i samma webbläsare. Om ett utkast har sparats, tryck på **{continue}** på startskärmen. Säkerhetskopior som öppnats med lösenord har inget utkast."]],
+        ["Det går långsamt eller minnet tar slut", ["Säkerhetskopior med många videor kräver mycket minne. Stäng andra flikar eller använd en dator."]]
+      ] },
+      { "id": "safety", "h": "Integritet och användning offline", "c": [], "qa": [
+        ["Är det säkert för mina data?", ["Filen läses och ändras bara i din webbläsare. Ingen server tar emot den. Läs mer på sidan [{privacy}](privacy)."]],
+        ["Hur kan jag kontrollera det själv?", ["1. Öppna den här sidan och stäng av internet.", "2. Öppna din säkerhetskopia, ändra något och exportera. Allt fungerar.", "3. Eller öppna fliken Nätverk i webbläsarens utvecklarverktyg och se att din fil inte skickas."]],
+        ["Kan jag använda det utan internet?", ["Ja, efter första besöket. Lägg till LibKit på hemskärmen eller installera det från webbläsarens meny."]],
+        ["Hur raderar jag allt från den här enheten?", ["Öppna **{settings}** och välj **{eraseTitle}**. Dina säkerhetskopior påverkas inte."]]
+      ] },
+      { "id": "keys", "h": "Tangentbord", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Behöver du mer hjälp?", "c": ["Skriv ett mejl till oss. Berätta vilken enhet och webbläsare du använder och vilket meddelande du ser. Skicka inte din säkerhetskopia: den innehåller personliga anteckningar.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

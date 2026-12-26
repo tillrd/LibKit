@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Last updated: {date}",
+    "brief": "In short",
+    "contents": "On this page",
+    "prevails": "This is a translation for your convenience. If it differs from the English version, the English version applies.",
+    "find": "Search help",
+    "nothing": "Nothing found. Try another word.",
+    "keep": "How long",
+    "tech": "Technical name",
+    "documents": "Documents"
+  },
+  "about": {
+    "lead": "LibKit opens a JW Library backup and shows everything inside it: notes, highlights, bookmarks, tags and playlists. You can search, edit, merge and repair them, then save a new backup.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "What matters here", "c": ["- **Your file stays with you.** It is opened and changed on your device and is never uploaded.", "- **The original is safe.** LibKit never writes to the file you opened. Export creates a new one and checks it first.", "- **Free for everyone.** No account, no payment, no ads."] },
+      { "id": "independent", "h": "An independent project", "c": ["LibKit is not affiliated with or approved by Jehovah’s Witnesses or JW.ORG. It contains no publications and downloads nothing from that site.", "JW Library and JW.ORG are names that belong to their owner. They are used here only to say which files the app works with."] },
+      { "id": "author", "h": "Author", "c": ["LibKit is made by [@tillrd](github). Questions, mistakes and ideas are welcome by email.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licences", "c": ["LibKit is available under the [PolyForm Shield licence](license).", "It is built with SQLite, sql.js, fflate, Preact and Next.js. The list of publication languages comes from JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "This page explains what happens to your data when you use LibKit: what stays on your device, what our hosting provider receives, and what you can do about it.",
+    "brief": ["Your backup is opened and changed only on your device. It is never sent to us or to anyone else.", "There is no account, no advertising and no selling of data.", "Visits to the site are counted without cookies. You can turn this off."],
+    "parts": [
+      { "id": "who", "h": "Who is responsible", "c": ["LibKit is made and run by [@tillrd](github), called “we” on this page. You can contact us about privacy by email.", "[{help}](help)"] },
+      { "id": "file", "h": "Your backup", "c": ["A backup can hold personal notes and can reveal your beliefs. That is why LibKit works without a server that receives files.", "- The file is read, changed and saved by your browser, on your device.", "- We can’t see its contents, its name or its size.", "- The original file is never changed. Export creates a new file.", "If you share the new file or keep it in a cloud, the rules of that service apply."] },
+      { "id": "device", "h": "What is stored on your device", "c": ["To work well, LibKit keeps a few things in your browser: settings, saved filters and actions, a draft of the open backup and the files of the app itself. We have no access to them.", "The draft contains a copy of the backup and is not encrypted. It is deleted when you close the backup. On a shared computer, turn off **{keepDraft}** in the settings.", "The full list is on the page [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Counting visits", "c": ["We use Vercel Web Analytics to learn how many people visit the site and which pages they open. It does not use cookies. For each page view, Vercel may receive:", "- the time and the address of the page, without anything after “?” or “#”", "- the site you came from, if your browser passes it on", "- your approximate location: country, region and city", "- the type of device, the operating system and the browser", "To tell visitors apart, Vercel creates a code from the request and discards it after 24 hours. According to Vercel, the records are not tied to a person or an IP address.", "Nothing from your backup is included, not even its name. What you do inside the editor is not counted."] },
+      { "id": "hosting", "h": "Hosting", "c": ["The site is hosted by Vercel Inc., a company in the United States. Like any web host, Vercel processes technical data such as your IP address in order to deliver the pages and protect them from attacks. This data can be processed in the United States and other countries.", "Vercel describes this in its [privacy policy](vercel) and in the [privacy notes on Web Analytics](analytics)."] },
+      { "id": "mail", "h": "If you write to us", "c": ["If you write to us by email, we receive your address and the text of your message. We use them only to reply to you."] },
+      { "id": "reasons", "h": "Why we may process this data", "c": ["Where the law asks for a legal basis, such as the GDPR in the European Union, we rely on our legitimate interest: to deliver the site safely and to know whether it is used. We don’t use the data for advertising or to build profiles, and we make no automated decisions about you."] },
+      { "id": "time", "h": "How long data is kept", "c": ["- **On your device:** until you erase it. Browsers may also remove it themselves.", "- **Visit statistics:** the reports we see cover between one month and two years, depending on our plan with Vercel. Vercel may keep the data longer.", "- **Technical data of the host:** as long as Vercel’s own policy says."] },
+      { "id": "rights", "h": "Your choices and rights", "c": ["- **Don’t be counted.** Turn on **{noCount}** in the settings or on the page [{cookies}](cookies).", "- **Erase local data.** Use **{eraseTitle}** in the settings.", "- **Ask us.** Depending on where you live, you may have the right to see, correct or delete your data, to object to its use and to complain to a data protection authority.", "We keep no accounts or names, so we usually can’t tell which records of a visit are yours."] },
+      { "id": "links", "h": "Links to other sites", "c": ["Some links lead to JW.ORG, GitHub or Vercel. A link to JW.ORG contains the address of the place in the publication, but not your notes. After you open a link, the rules of that site apply."] },
+      { "id": "children", "h": "Children", "c": ["LibKit does not ask anyone for a name, an age or contact details and does not knowingly collect personal data from children."] },
+      { "id": "changes", "h": "Changes to this page", "c": ["If the way LibKit handles data changes, we will update this page and the date at the top."] }
+    ]
+  },
+  "terms": {
+    "lead": "These terms apply when you use the LibKit website and app. By using LibKit, you agree to them. If you don’t agree, please don’t use it.",
+    "brief": ["LibKit is free and independent. It is not a product of JW.ORG.", "Always keep a fresh backup made by JW Library itself.", "The app is provided as is, without a warranty."],
+    "parts": [
+      { "id": "service", "h": "What LibKit does", "c": ["LibKit lets you view, edit, merge and repair backup files of JW Library. Everything happens in your browser. We don’t store your files and can’t recover them for you."] },
+      { "id": "independent", "h": "Independence", "c": ["LibKit is not affiliated with or approved by Jehovah’s Witnesses or JW.ORG. JW Library and JW.ORG are names that belong to their owner and are used only to describe which files the app works with.", "Your use of JW Library and JW.ORG is covered by their own terms."] },
+      { "id": "backups", "h": "Your backups", "c": ["Restoring a file replaces everything in JW Library on that device. Before you restore a file made by LibKit:", "1. Make a fresh backup in JW Library.", "2. Keep it in a safe place until you have checked the result.", "3. Review your changes in LibKit before export.", "LibKit checks every new file, but JW Library can change at any time, so we can’t promise that every version will accept it."] },
+      { "id": "use", "h": "Fair use", "c": ["Please:", "- open only your own backups or those you have permission to open", "- respect the copyright of publications and media", "- don’t attack, overload or disrupt the site", "- don’t present LibKit as an official product of JW.ORG"] },
+      { "id": "content", "h": "Your content", "c": ["Your notes and files remain yours. We get no rights to them and never receive them."] },
+      { "id": "licence", "h": "Licence", "c": ["The code of LibKit is available under the [PolyForm Shield licence](license). You may use, copy and change it under the conditions of that licence. It does not allow you to offer a copy or another competing app, even free of charge. Other components have their own licences, listed on the page [{about}](about)."] },
+      { "id": "warranty", "h": "No warranty", "c": ["LibKit is provided “as is” and “as available”, without a warranty of any kind. We don’t promise that it will always work, be free of mistakes or suit a particular purpose."] },
+      { "id": "liability", "h": "Liability", "c": ["As far as the law allows, we are not liable for lost data or other damage that results from using LibKit or being unable to use it.", "Nothing in these terms limits rights or liability that the law does not allow to be limited, including your rights as a consumer."] },
+      { "id": "changes", "h": "Changes", "c": ["We may change LibKit, pause it or stop offering it. We may also update these terms. The new version applies from the date at the top of this page."] },
+      { "id": "contact", "h": "Contact", "c": ["Questions about these terms can be sent by email. The page [{privacy}](privacy) explains how data is handled.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit does not use cookies. It does keep a few things in your browser’s own storage so that the app works. This page lists them all.",
+    "brief": ["No cookies for advertising, tracking or statistics.", "What is stored stays on your device and is not sent to us.", "You can erase all of it at any time."],
+    "parts": [
+      { "id": "difference", "h": "Cookies and storage", "c": ["A cookie is a small record that the browser sends to a site with every request. Browser storage is different: its contents stay on the device, and only the app on this site can read them.", "LibKit uses only storage, and only for things you use yourself. That is why you see no cookie banner here."] },
+      { "id": "list", "h": "What is stored", "c": [], "rows": [
+        ["Settings", "Remembers the language, the theme and whether to keep a draft and count your visits.", "Until you erase it", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Saved filters and actions", "Keeps the filters and actions that you created and named yourself.", "Until you delete them", "localStorage: bs.smart, bs.scripts"],
+        ["Draft", "Holds a copy of the open backup with your changes, so that a closed tab loses nothing.", "Until you close the backup or delete the draft", "IndexedDB: backup-studio"],
+        ["Files of the app", "Let LibKit start quickly and work without the internet. They contain nothing about you.", "Until the next version", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Counting visits", "c": ["Vercel Web Analytics counts visits without cookies. The page [{privacy}](privacy) explains what it receives. If you don’t want to be counted in this browser, turn on this switch:"], "add": "count" },
+      { "id": "erase", "h": "How to erase everything", "c": ["Open **{settings}** and choose **{eraseTitle}**. You can also clear the data of this site in your browser’s settings.", "This also resets the choice not to be counted. Your backup files are not touched."], "add": "erase" },
+      { "id": "others", "h": "Other sites", "c": ["Links lead to JW.ORG, GitHub and Vercel. Those sites may use their own cookies."] }
+    ]
+  },
+  "help": {
+    "lead": "Everything you need to open a backup, change it and return it to JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "How it works", "c": ["1. In JW Library, make a backup and save the file.", "2. Press **{openBackup}** here and choose the file.", "3. Change whatever you like. Every step can be undone.", "4. Press **{export}** and save the new file.", "5. Restore the new file in JW Library."], "add": "demo" },
+      { "id": "files", "h": "Backup files", "c": [], "qa": [
+        ["Where do I find the backup file?", ["In JW Library, open Personal Study, then the menu, then Backup and Restore, and choose Create a backup. Save the file or send it to yourself. Its name ends in .jwlibrary."]],
+        ["How do I put the new file back into JW Library?", ["1. First make a fresh backup in JW Library, so you can always go back.", "2. Open Personal Study, then the menu, then Backup and Restore.", "3. Choose Restore and select the new file.", "Restoring replaces everything you have in JW Library on that device."]],
+        ["Will JW Library accept the new file?", ["The file keeps the same format and version and is checked before saving. But JW Library can change at any time, so always keep a fresh backup made by JW Library itself."]],
+        ["Is my original file changed?", ["No. LibKit only reads it. Export creates a new file."]]
+      ] },
+      { "id": "devices", "h": "Several devices", "c": [], "qa": [
+        ["How do I join notes from two devices?", ["1. Make a backup on each device.", "2. Open one of them here.", "3. Go to **{merge}**, press **{addBackups}** and choose the other.", "4. Check what will be brought in and merge.", "5. Export the new file and restore it on both devices."]],
+        ["Why did deleted notes come back after merging?", ["They were still in the other backup. LibKit can’t know that you deleted them on purpose. Delete them again or press **{undo}**."]],
+        ["Can I bring back notes that I deleted?", ["Yes, if you have an older backup that still has them. Open your current backup, go to **{merge}** and add the older one."]]
+      ] },
+      { "id": "editing", "h": "Editing", "c": [], "qa": [
+        ["Why don’t I see the highlighted text?", ["JW Library saves only the place and color of a highlight. The text is in the publication, so there is a link to the site."]],
+        ["How do I take back a change?", ["Press **{undo}** as many times as you need. The section **{changes}** shows everything that differs from the file you opened, and you can put back single items there."]],
+        ["How do I print my notes or save them to Word?", ["Open **{more}** and choose **{saveAs}**. You can choose Word, PDF, Markdown, a table and other formats."]],
+        ["How do I share a backup safely?", ["The section **{private}** makes a copy with a password. It can also make a copy without your words, which is useful when you ask someone for help."]]
+      ] },
+      { "id": "problems", "h": "If something goes wrong", "c": [], "qa": [
+        ["The file does not open", ["- Check that the name ends in .jwlibrary and that the file was downloaded completely.", "- Make the backup again in JW Library and try the new file.", "- If the message says that the backup is from a newer version, LibKit does not support that version yet."]],
+        ["The backup is damaged or has mistakes", ["Open **{repair}**. LibKit shows what it found and changes nothing until you choose."]],
+        ["The tab closed before I exported", ["Open LibKit again in the same browser. If a draft was kept, press **{continue}** on the start screen. Backups opened with a password have no draft."]],
+        ["It is slow or runs out of memory", ["Backups with many videos need a lot of memory. Close other tabs or use a computer."]]
+      ] },
+      { "id": "safety", "h": "Privacy and offline use", "c": [], "qa": [
+        ["Is it safe for my data?", ["The file is read and changed only inside your browser. There is no server that receives it. More on the page [{privacy}](privacy)."]],
+        ["How can I check that myself?", ["1. Open this page and turn off the internet.", "2. Open your backup, change something and export it. Everything works.", "3. Or open the Network tab in the browser’s developer tools and see that your file is not sent."]],
+        ["Can I use it without the internet?", ["Yes, after the first visit. Add LibKit to your home screen or install it from the browser menu."]],
+        ["How do I erase everything from this device?", ["Open **{settings}** and choose **{eraseTitle}**. Your backup files are not touched."]]
+      ] },
+      { "id": "keys", "h": "Keyboard", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Still need help?", "c": ["Write us an email. Say which device and browser you use and what message you see. Please don’t send your backup: it contains personal notes.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

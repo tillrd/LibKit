@@ -1,0 +1,40 @@
+{
+  "name": "libkit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "bin": {
+    "libkit": "./cli/libkit.mjs"
+  },
+  "scripts": {
+    "engine": "node scripts/build-engine.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build-engine.mjs && NEXT_TELEMETRY_DISABLED=1 next build && node scripts/finish.mjs",
+    "preview": "node scripts/serve.mjs out 4173",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/ui",
+    "lang": "node scripts/check-lang.mjs",
+    "e2e": "node tests/e2e.mjs",
+    "test": "node scripts/build-engine.mjs && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "next": "^16.5.3",
+    "preact": "^11.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/sql.js": "^1.16.1",
+    "axe-core": "4.14.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}

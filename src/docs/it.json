@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Ultimo aggiornamento: {date}",
+    "brief": "In breve",
+    "contents": "In questa pagina",
+    "prevails": "Questa è una traduzione fornita per comodità. In caso di differenze rispetto alla versione inglese, vale la versione inglese.",
+    "find": "Cerca nell’aiuto",
+    "nothing": "Nessun risultato. Prova con un’altra parola.",
+    "keep": "Per quanto tempo",
+    "tech": "Nome tecnico",
+    "documents": "Documenti"
+  },
+  "about": {
+    "lead": "LibKit apre un backup di JW Library e mostra tutto ciò che contiene: note, evidenziazioni, segnalibri, etichette e playlist. Puoi cercare, modificare, unire e riparare questi contenuti e poi salvare un nuovo backup.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Cosa conta qui", "c": ["- **Il tuo file resta con te.** Viene aperto e modificato sul tuo dispositivo e non viene mai caricato online.", "- **L’originale è al sicuro.** LibKit non scrive mai nel file che hai aperto. L’esportazione ne crea uno nuovo e prima lo controlla.", "- **Gratis per tutti.** Nessun account, nessun pagamento, nessuna pubblicità."] },
+      { "id": "independent", "h": "Un progetto indipendente", "c": ["LibKit non è collegato ai Testimoni di Geova né a JW.ORG e non è approvato da loro. Non contiene pubblicazioni e non scarica nulla da quel sito.", "JW Library e JW.ORG sono nomi che appartengono al loro proprietario. Qui servono solo a indicare con quali file funziona l’app."] },
+      { "id": "author", "h": "Autore", "c": ["LibKit è realizzato da [@tillrd](github). Domande, segnalazioni di errori e idee sono benvenute via email.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licenze", "c": ["LibKit è disponibile con [licenza PolyForm Shield](license).", "È realizzato con SQLite, sql.js, fflate, Preact e Next.js. L’elenco delle lingue delle pubblicazioni viene da JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Questa pagina spiega cosa succede ai tuoi dati quando usi LibKit: cosa resta sul tuo dispositivo, cosa riceve il nostro fornitore di hosting e cosa puoi fare al riguardo.",
+    "brief": ["Il tuo backup viene aperto e modificato solo sul tuo dispositivo. Non viene mai inviato né a noi né a nessun altro.", "Non ci sono account, pubblicità né vendita di dati.", "Le visite al sito vengono contate senza cookie. Puoi disattivare il conteggio."],
+    "parts": [
+      { "id": "who", "h": "Chi è il responsabile", "c": ["LibKit è realizzato e gestito da [@tillrd](github), indicato in questa pagina con «noi». Puoi contattarci via email in materia di privacy.", "[{help}](help)"] },
+      { "id": "file", "h": "Il tuo backup", "c": ["Un backup può contenere note personali e rivelare le tue convinzioni. Per questo LibKit funziona senza un server che riceva file.", "- Il file viene letto, modificato e salvato dal tuo browser, sul tuo dispositivo.", "- Non possiamo vederne il contenuto, il nome o le dimensioni.", "- Il file originale non viene mai modificato. L’esportazione crea un nuovo file.", "Se condividi il nuovo file o lo conservi in un cloud, valgono le regole di quel servizio."] },
+      { "id": "device", "h": "Cosa viene conservato sul tuo dispositivo", "c": ["Per funzionare bene, LibKit conserva alcune cose nel tuo browser: impostazioni, filtri e azioni salvati, una bozza del backup aperto e i file dell’app stessa. Noi non vi abbiamo accesso.", "La bozza contiene una copia del backup e non è cifrata. Viene eliminata quando chiudi il backup. Su un computer condiviso, disattiva **{keepDraft}** nelle impostazioni.", "L’elenco completo è nella pagina [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Conteggio delle visite", "c": ["Usiamo Vercel Web Analytics per sapere quante persone visitano il sito e quali pagine aprono. Non usa cookie. Per ogni pagina visualizzata, Vercel può ricevere:", "- l’ora e l’indirizzo della pagina, senza ciò che segue «?» o «#»", "- il sito da cui provieni, se il tuo browser lo comunica", "- la tua posizione approssimativa: paese, regione e città", "- il tipo di dispositivo, il sistema operativo e il browser", "Per distinguere i visitatori, Vercel crea un codice a partire dalla richiesta e lo elimina dopo 24 ore. Secondo Vercel, le registrazioni non sono collegate a una persona o a un indirizzo IP.", "Non viene incluso nulla del tuo backup, nemmeno il nome. Ciò che fai dentro l’editor non viene contato."] },
+      { "id": "hosting", "h": "Hosting", "c": ["Il sito è ospitato da Vercel Inc., una società degli Stati Uniti. Come qualsiasi host web, Vercel tratta dati tecnici, come il tuo indirizzo IP, per consegnare le pagine e proteggerle dagli attacchi. Questi dati possono essere trattati negli Stati Uniti e in altri paesi.", "Vercel lo descrive nella sua [informativa sulla privacy](vercel) e nelle [note sulla privacy di Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Se ci scrivi", "c": ["Se ci scrivi un’email, riceviamo il tuo indirizzo e il testo del messaggio. Li usiamo solo per risponderti."] },
+      { "id": "reasons", "h": "Perché possiamo trattare questi dati", "c": ["Quando la legge richiede una base giuridica, come il GDPR nell’Unione europea, ci basiamo sul nostro legittimo interesse: offrire il sito in modo sicuro e sapere se viene usato. Non usiamo i dati per pubblicità o per creare profili e non prendiamo decisioni automatizzate che ti riguardano."] },
+      { "id": "time", "h": "Per quanto tempo si conservano i dati", "c": ["- **Sul tuo dispositivo:** finché non li cancelli. Anche i browser possono rimuoverli da soli.", "- **Statistiche delle visite:** i rapporti che vediamo coprono da un mese a due anni, a seconda del nostro piano con Vercel. Vercel può conservare i dati più a lungo.", "- **Dati tecnici dell’host:** per il tempo indicato nell’informativa di Vercel."] },
+      { "id": "rights", "h": "Le tue scelte e i tuoi diritti", "c": ["- **Non farti contare.** Attiva **{noCount}** nelle impostazioni o nella pagina [{cookies}](cookies).", "- **Cancella i dati locali.** Usa **{eraseTitle}** nelle impostazioni.", "- **Chiedi a noi.** A seconda di dove vivi, puoi avere il diritto di accedere ai tuoi dati, correggerli o cancellarli, di opporti al loro uso e di presentare reclamo a un’autorità per la protezione dei dati.", "Non conserviamo account né nomi, quindi di solito non possiamo sapere quali registrazioni di una visita siano le tue."] },
+      { "id": "links", "h": "Link ad altri siti", "c": ["Alcuni link portano a JW.ORG, GitHub o Vercel. Un link a JW.ORG contiene l’indirizzo del punto nella pubblicazione, ma non le tue note. Dopo l’apertura di un link valgono le regole di quel sito."] },
+      { "id": "children", "h": "Minori", "c": ["LibKit non chiede a nessuno il nome, l’età o i recapiti e non raccoglie consapevolmente dati personali di minori."] },
+      { "id": "changes", "h": "Modifiche a questa pagina", "c": ["Se cambia il modo in cui LibKit tratta i dati, aggiorneremo questa pagina e la data in alto."] }
+    ]
+  },
+  "terms": {
+    "lead": "Queste condizioni si applicano quando usi il sito web e l’app LibKit. Usando LibKit le accetti. Se non sei d’accordo, ti preghiamo di non usarlo.",
+    "brief": ["LibKit è gratuito e indipendente. Non è un prodotto di JW.ORG.", "Conserva sempre un backup recente creato da JW Library stessa.", "L’app è fornita così com’è, senza garanzia."],
+    "parts": [
+      { "id": "service", "h": "Cosa fa LibKit", "c": ["LibKit consente di visualizzare, modificare, unire e riparare i file di backup di JW Library. Tutto avviene nel tuo browser. Non conserviamo i tuoi file e non possiamo recuperarli per te."] },
+      { "id": "independent", "h": "Indipendenza", "c": ["LibKit non è collegato ai Testimoni di Geova né a JW.ORG e non è approvato da loro. JW Library e JW.ORG sono nomi che appartengono al loro proprietario e sono usati solo per indicare con quali file funziona l’app.", "Il tuo uso di JW Library e di JW.ORG è regolato dalle loro condizioni."] },
+      { "id": "backups", "h": "I tuoi backup", "c": ["Il ripristino di un file sostituisce tutto ciò che c’è in JW Library su quel dispositivo. Prima di ripristinare un file creato con LibKit:", "1. Fai un backup aggiornato in JW Library.", "2. Conservalo in un posto sicuro finché non hai controllato il risultato.", "3. Ricontrolla le tue modifiche in LibKit prima di esportare.", "LibKit controlla ogni nuovo file, ma JW Library può cambiare in qualsiasi momento, quindi non possiamo promettere che tutte le versioni lo accettino."] },
+      { "id": "use", "h": "Uso corretto", "c": ["Ti chiediamo di:", "- aprire solo i tuoi backup o quelli che hai il permesso di aprire", "- rispettare il diritto d’autore di pubblicazioni e contenuti multimediali", "- non attaccare, sovraccaricare o disturbare il sito", "- non presentare LibKit come un prodotto ufficiale di JW.ORG"] },
+      { "id": "content", "h": "I tuoi contenuti", "c": ["Le tue note e i tuoi file restano tuoi. Non acquisiamo alcun diritto su di essi e non li riceviamo mai."] },
+      { "id": "licence", "h": "Licenza", "c": ["Il codice di LibKit è disponibile con [licenza PolyForm Shield](license). Puoi usarlo, copiarlo e modificarlo alle condizioni di quella licenza. Non consente di offrire una copia o un’altra app concorrente, nemmeno gratis. Altri componenti hanno le proprie licenze, indicate nella pagina [{about}](about)."] },
+      { "id": "warranty", "h": "Nessuna garanzia", "c": ["LibKit è fornito «così com’è» e «come disponibile», senza garanzie di alcun tipo. Non promettiamo che funzioni sempre, che sia privo di errori o che sia adatto a uno scopo particolare."] },
+      { "id": "liability", "h": "Responsabilità", "c": ["Nei limiti consentiti dalla legge, non siamo responsabili della perdita di dati o di altri danni derivanti dall’uso di LibKit o dall’impossibilità di usarlo.", "Nulla in queste condizioni limita diritti o responsabilità che la legge non consente di limitare, compresi i tuoi diritti di consumatore."] },
+      { "id": "changes", "h": "Modifiche", "c": ["Possiamo modificare LibKit, sospenderlo o smettere di offrirlo. Possiamo anche aggiornare queste condizioni. La nuova versione si applica dalla data indicata in cima a questa pagina."] },
+      { "id": "contact", "h": "Contatti", "c": ["Le domande su queste condizioni possono essere inviate via email. La pagina [{privacy}](privacy) spiega come vengono trattati i dati.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit non usa cookie. Conserva però alcune cose nella memoria del tuo browser affinché l’app funzioni. Questa pagina le elenca tutte.",
+    "brief": ["Nessun cookie per pubblicità, tracciamento o statistiche.", "Ciò che viene conservato resta sul tuo dispositivo e non ci viene inviato.", "Puoi cancellare tutto in qualsiasi momento."],
+    "parts": [
+      { "id": "difference", "h": "Cookie e archiviazione", "c": ["Un cookie è un piccolo dato che il browser invia a un sito a ogni richiesta. L’archiviazione del browser è diversa: il contenuto resta sul dispositivo e solo l’app di questo sito può leggerlo.", "LibKit usa solo l’archiviazione, e solo per cose che usi tu. Per questo qui non vedi alcun banner sui cookie."] },
+      { "id": "list", "h": "Cosa viene conservato", "c": [], "rows": [
+        ["Impostazioni", "Ricordano la lingua, il tema e se tenere una bozza e contare le tue visite.", "Finché non le cancelli", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Filtri e azioni salvati", "Conservano i filtri e le azioni che hai creato e a cui hai dato un nome.", "Finché non li elimini", "localStorage: bs.smart, bs.scripts"],
+        ["Bozza", "Contiene una copia del backup aperto con le tue modifiche, così che una scheda chiusa non faccia perdere nulla.", "Finché non chiudi il backup o elimini la bozza", "IndexedDB: backup-studio"],
+        ["File dell’app", "Permettono a LibKit di avviarsi rapidamente e di funzionare senza internet. Non contengono nulla su di te.", "Fino alla versione successiva", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Conteggio delle visite", "c": ["Vercel Web Analytics conta le visite senza cookie. La pagina [{privacy}](privacy) spiega cosa riceve. Se non vuoi essere contato in questo browser, attiva questo interruttore:"], "add": "count" },
+      { "id": "erase", "h": "Come cancellare tutto", "c": ["Apri **{settings}** e scegli **{eraseTitle}**. Puoi anche cancellare i dati di questo sito nelle impostazioni del browser.", "In questo modo si azzera anche la scelta di non essere contato. I tuoi file di backup non vengono toccati."], "add": "erase" },
+      { "id": "others", "h": "Altri siti", "c": ["Alcuni link portano a JW.ORG, GitHub e Vercel. Quei siti possono usare i propri cookie."] }
+    ]
+  },
+  "help": {
+    "lead": "Tutto quello che serve per aprire un backup, modificarlo e riportarlo in JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Come funziona", "c": ["1. In JW Library, fai un backup e salva il file.", "2. Premi qui **{openBackup}** e scegli il file.", "3. Modifica quello che vuoi. Ogni passo si può annullare.", "4. Premi **{export}** e salva il nuovo file.", "5. Ripristina il nuovo file in JW Library."], "add": "demo" },
+      { "id": "files", "h": "File di backup", "c": [], "qa": [
+        ["Dove trovo il file di backup?", ["In JW Library, apri Studio personale, poi il menu, poi Backup e ripristino, e scegli Crea un backup. Salva il file o invialo a te stesso. Il nome finisce con .jwlibrary."]],
+        ["Come riporto il nuovo file in JW Library?", ["1. Per prima cosa fai un backup aggiornato in JW Library, così puoi sempre tornare indietro.", "2. Apri Studio personale, poi il menu, poi Backup e ripristino.", "3. Scegli Ripristina e seleziona il nuovo file.", "Il ripristino sostituisce tutto ciò che hai in JW Library su quel dispositivo."]],
+        ["JW Library accetterà il nuovo file?", ["Il file mantiene lo stesso formato e la stessa versione ed è controllato prima del salvataggio. Ma JW Library può cambiare in qualsiasi momento, quindi tieni sempre un backup aggiornato fatto da JW Library stessa."]],
+        ["Il mio file originale viene modificato?", ["No. LibKit si limita a leggerlo. L’esportazione crea un nuovo file."]]
+      ] },
+      { "id": "devices", "h": "Più dispositivi", "c": [], "qa": [
+        ["Come unisco le note di due dispositivi?", ["1. Fai un backup su ogni dispositivo.", "2. Aprine uno qui.", "3. Vai in **{merge}**, premi **{addBackups}** e scegli l’altro.", "4. Controlla cosa verrà aggiunto e unisci.", "5. Esporta il nuovo file e ripristinalo su entrambi i dispositivi."]],
+        ["Perché dopo l’unione sono ricomparse note eliminate?", ["Erano ancora nell’altro backup. LibKit non può sapere che le avevi eliminate di proposito. Eliminale di nuovo o premi **{undo}**."]],
+        ["Posso recuperare note che ho eliminato?", ["Sì, se hai un backup più vecchio che le contiene ancora. Apri il backup attuale, vai in **{merge}** e aggiungi quello più vecchio."]]
+      ] },
+      { "id": "editing", "h": "Modifica", "c": [], "qa": [
+        ["Perché non vedo il testo evidenziato?", ["JW Library salva solo la posizione e il colore di un’evidenziazione. Il testo è nella pubblicazione, per questo c’è un link al sito."]],
+        ["Come annullo una modifica?", ["Premi **{undo}** tutte le volte che serve. La sezione **{changes}** mostra tutto ciò che differisce dal file che hai aperto, e lì puoi ripristinare singoli elementi."]],
+        ["Come stampo le mie note o le salvo in Word?", ["Apri **{more}** e scegli **{saveAs}**. Puoi scegliere Word, PDF, Markdown, una tabella e altri formati."]],
+        ["Come condivido un backup in modo sicuro?", ["La sezione **{private}** crea una copia con password. Può anche creare una copia senza le tue parole, utile quando chiedi aiuto a qualcuno."]]
+      ] },
+      { "id": "problems", "h": "Se qualcosa va storto", "c": [], "qa": [
+        ["Il file non si apre", ["- Controlla che il nome finisca con .jwlibrary e che il file sia stato scaricato per intero.", "- Rifai il backup in JW Library e prova il nuovo file.", "- Se il messaggio dice che il backup proviene da una versione più recente, LibKit non supporta ancora quella versione."]],
+        ["Il backup è danneggiato o contiene errori", ["Apri **{repair}**. LibKit mostra cosa ha trovato e non cambia nulla finché non scegli tu."]],
+        ["La scheda si è chiusa prima dell’esportazione", ["Riapri LibKit nello stesso browser. Se è stata conservata una bozza, premi **{continue}** nella schermata iniziale. I backup aperti con password non hanno una bozza."]],
+        ["È lento o esaurisce la memoria", ["I backup con molti video richiedono molta memoria. Chiudi le altre schede o usa un computer."]]
+      ] },
+      { "id": "safety", "h": "Privacy e uso offline", "c": [], "qa": [
+        ["È sicuro per i miei dati?", ["Il file viene letto e modificato solo nel tuo browser. Non c’è alcun server che lo riceva. Maggiori informazioni nella pagina [{privacy}](privacy)."]],
+        ["Come posso verificarlo da solo?", ["1. Apri questa pagina e disattiva internet.", "2. Apri il tuo backup, cambia qualcosa ed esportalo. Funziona tutto.", "3. Oppure apri la scheda Rete negli strumenti per sviluppatori del browser e guarda che il file non viene inviato."]],
+        ["Posso usarlo senza internet?", ["Sì, dopo la prima visita. Aggiungi LibKit alla schermata Home o installalo dal menu del browser."]],
+        ["Come cancello tutto da questo dispositivo?", ["Apri **{settings}** e scegli **{eraseTitle}**. I tuoi file di backup non vengono toccati."]]
+      ] },
+      { "id": "keys", "h": "Tastiera", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Serve ancora aiuto?", "c": ["Scrivici un’email. Indica quale dispositivo e browser usi e quale messaggio vedi. Non inviare il tuo backup: contiene note personali.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

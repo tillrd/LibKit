@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "jsx": "react-jsx", "jsxImportSource": "preact", "incremental": false, "types": [] },
+  "include": ["./**/*", "../core/**/*"],
+  "exclude": []
+}

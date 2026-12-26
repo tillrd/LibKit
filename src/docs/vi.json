@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Cập nhật lần cuối: {date}",
+    "brief": "Tóm tắt",
+    "contents": "Trên trang này",
+    "prevails": "Đây là bản dịch để bạn tiện theo dõi. Nếu bản này khác bản tiếng Anh thì bản tiếng Anh được áp dụng.",
+    "find": "Tìm trong trợ giúp",
+    "nothing": "Không tìm thấy gì. Hãy thử từ khác.",
+    "keep": "Thời gian lưu",
+    "tech": "Tên kỹ thuật",
+    "documents": "Tài liệu"
+  },
+  "about": {
+    "lead": "LibKit mở bản sao lưu JW Library và hiển thị mọi thứ bên trong: ghi chú, phần tô sáng, dấu trang, thẻ và danh sách phát. Bạn có thể tìm kiếm, chỉnh sửa, gộp và sửa lỗi, rồi lưu thành bản sao lưu mới.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Điều chúng tôi coi trọng", "c": ["- **Tệp của bạn luôn ở chỗ bạn.** Tệp được mở và thay đổi trên thiết bị của bạn và không bao giờ được tải lên.", "- **Bản gốc được an toàn.** LibKit không bao giờ ghi vào tệp bạn đã mở. Khi xuất, một tệp mới được tạo và được kiểm tra trước.", "- **Miễn phí cho mọi người.** Không cần tài khoản, không trả tiền, không quảng cáo."] },
+      { "id": "independent", "h": "Một dự án độc lập", "c": ["LibKit không liên kết với và không được Nhân Chứng Giê-hô-va hay JW.ORG phê duyệt. Công cụ không chứa ấn phẩm nào và không tải gì từ trang web đó.", "JW Library và JW.ORG là tên thuộc về chủ sở hữu của chúng. Ở đây chúng chỉ được dùng để cho biết ứng dụng làm việc với loại tệp nào."] },
+      { "id": "author", "h": "Tác giả", "c": ["LibKit do [@tillrd](github) thực hiện. Bạn có thể gửi câu hỏi, báo lỗi và đề xuất ý tưởng qua email.", "[{help}](help)"] },
+      { "id": "licences", "h": "Giấy phép", "c": ["LibKit được cung cấp theo [giấy phép PolyForm Shield](license).", "Công cụ được xây dựng với SQLite, sql.js, fflate, Preact và Next.js. Danh sách ngôn ngữ ấn phẩm lấy từ JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Trang này giải thích điều gì xảy ra với dữ liệu của bạn khi dùng LibKit: những gì ở lại trên thiết bị, nhà cung cấp dịch vụ lưu trữ của chúng tôi nhận được gì, và bạn có thể làm gì.",
+    "brief": ["Bản sao lưu của bạn chỉ được mở và thay đổi trên thiết bị của bạn. Nó không bao giờ được gửi cho chúng tôi hay bất kỳ ai khác.", "Không có tài khoản, không quảng cáo và không bán dữ liệu.", "Lượt truy cập trang web được đếm mà không dùng cookie. Bạn có thể tắt việc này."],
+    "parts": [
+      { "id": "who", "h": "Ai chịu trách nhiệm", "c": ["LibKit do [@tillrd](github) thực hiện và vận hành, được gọi là “chúng tôi” trên trang này. Bạn có thể liên hệ với chúng tôi về quyền riêng tư qua email.", "[{help}](help)"] },
+      { "id": "file", "h": "Bản sao lưu của bạn", "c": ["Bản sao lưu có thể chứa ghi chú cá nhân và có thể tiết lộ niềm tin của bạn. Vì thế LibKit hoạt động mà không cần máy chủ nhận tệp.", "- Trình duyệt của bạn đọc, thay đổi và lưu tệp ngay trên thiết bị của bạn.", "- Chúng tôi không thể thấy nội dung, tên hay kích thước của tệp.", "- Tệp gốc không bao giờ bị thay đổi. Khi xuất sẽ tạo tệp mới.", "Nếu bạn chia sẻ tệp mới hoặc lưu nó trên đám mây, quy định của dịch vụ đó được áp dụng."] },
+      { "id": "device", "h": "Những gì được lưu trên thiết bị của bạn", "c": ["Để hoạt động tốt, LibKit giữ một vài thứ trong trình duyệt của bạn: cài đặt, các bộ lọc và thao tác đã lưu, bản nháp của bản sao lưu đang mở và các tệp của chính ứng dụng. Chúng tôi không truy cập được những thứ này.", "Bản nháp chứa một bản chép của bản sao lưu và không được mã hóa. Nó bị xóa khi bạn đóng bản sao lưu. Trên máy dùng chung, hãy tắt **{keepDraft}** trong phần cài đặt.", "Danh sách đầy đủ có ở trang [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Đếm lượt truy cập", "c": ["Chúng tôi dùng Vercel Web Analytics để biết có bao nhiêu người vào trang web và họ mở những trang nào. Công cụ này không dùng cookie. Với mỗi lượt xem trang, Vercel có thể nhận được:", "- thời gian và địa chỉ của trang, không gồm bất kỳ phần nào sau “?” hoặc “#”", "- trang web mà bạn đi từ đó đến, nếu trình duyệt của bạn chuyển thông tin này", "- vị trí gần đúng của bạn: quốc gia, vùng và thành phố", "- loại thiết bị, hệ điều hành và trình duyệt", "Để phân biệt khách truy cập, Vercel tạo một mã từ yêu cầu truy cập và bỏ mã đó sau 24 giờ. Theo Vercel, các bản ghi không gắn với một người hay địa chỉ IP nào.", "Không có gì từ bản sao lưu của bạn được đưa vào, kể cả tên tệp. Những gì bạn làm trong trình chỉnh sửa không được đếm."] },
+      { "id": "hosting", "h": "Lưu trữ trang web", "c": ["Trang web được lưu trữ bởi Vercel Inc., một công ty tại Hoa Kỳ. Như mọi dịch vụ lưu trữ web, Vercel xử lý dữ liệu kỹ thuật như địa chỉ IP của bạn để phân phối các trang và bảo vệ chúng trước các cuộc tấn công. Dữ liệu này có thể được xử lý tại Hoa Kỳ và các quốc gia khác.", "Vercel mô tả điều này trong [chính sách quyền riêng tư](vercel) và trong [ghi chú về quyền riêng tư của Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Nếu bạn viết cho chúng tôi", "c": ["Nếu bạn viết email cho chúng tôi, chúng tôi nhận được địa chỉ và nội dung thư của bạn. Chúng tôi chỉ dùng chúng để trả lời bạn."] },
+      { "id": "reasons", "h": "Vì sao chúng tôi được phép xử lý dữ liệu này", "c": ["Khi luật yêu cầu phải có cơ sở pháp lý, chẳng hạn Quy định chung về bảo vệ dữ liệu (GDPR) của Liên minh Châu Âu, chúng tôi dựa vào lợi ích chính đáng của mình: phân phối trang web một cách an toàn và biết trang có được sử dụng hay không. Chúng tôi không dùng dữ liệu để quảng cáo hay lập hồ sơ người dùng, và không đưa ra quyết định tự động nào về bạn."] },
+      { "id": "time", "h": "Dữ liệu được lưu bao lâu", "c": ["- **Trên thiết bị của bạn:** cho đến khi bạn xóa. Trình duyệt cũng có thể tự xóa.", "- **Thống kê truy cập:** các báo cáo chúng tôi xem được bao quát từ một tháng đến hai năm, tùy gói của chúng tôi tại Vercel. Vercel có thể giữ dữ liệu lâu hơn.", "- **Dữ liệu kỹ thuật của dịch vụ lưu trữ:** theo thời hạn mà chính sách riêng của Vercel quy định."] },
+      { "id": "rights", "h": "Lựa chọn và quyền của bạn", "c": ["- **Không bị đếm.** Bật **{noCount}** trong phần cài đặt hoặc ở trang [{cookies}](cookies).", "- **Xóa dữ liệu trên máy.** Dùng **{eraseTitle}** trong phần cài đặt.", "- **Yêu cầu chúng tôi.** Tùy nơi bạn sống, bạn có thể có quyền xem, sửa hoặc xóa dữ liệu của mình, phản đối việc sử dụng dữ liệu và khiếu nại lên cơ quan bảo vệ dữ liệu.", "Chúng tôi không giữ tài khoản hay tên, nên thường không thể biết bản ghi truy cập nào là của bạn."] },
+      { "id": "links", "h": "Liên kết đến trang khác", "c": ["Một số liên kết dẫn đến JW.ORG, GitHub hoặc Vercel. Liên kết đến JW.ORG chứa địa chỉ của vị trí trong ấn phẩm, nhưng không chứa ghi chú của bạn. Sau khi bạn mở liên kết, quy định của trang đó được áp dụng."] },
+      { "id": "children", "h": "Trẻ em", "c": ["LibKit không hỏi ai về tên, tuổi hay thông tin liên lạc và không cố ý thu thập dữ liệu cá nhân của trẻ em."] },
+      { "id": "changes", "h": "Thay đổi đối với trang này", "c": ["Nếu cách LibKit xử lý dữ liệu thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở đầu trang."] }
+    ]
+  },
+  "terms": {
+    "lead": "Các điều khoản này áp dụng khi bạn dùng trang web và ứng dụng LibKit. Khi dùng LibKit, bạn đồng ý với các điều khoản. Nếu không đồng ý, xin đừng sử dụng.",
+    "brief": ["LibKit miễn phí và độc lập. Đây không phải sản phẩm của JW.ORG.", "Luôn giữ một bản sao lưu mới do chính JW Library tạo.", "Ứng dụng được cung cấp nguyên trạng, không có bảo đảm."],
+    "parts": [
+      { "id": "service", "h": "LibKit làm gì", "c": ["LibKit cho phép bạn xem, chỉnh sửa, gộp và sửa lỗi các tệp sao lưu của JW Library. Mọi việc diễn ra trong trình duyệt của bạn. Chúng tôi không lưu tệp của bạn và không thể khôi phục chúng cho bạn."] },
+      { "id": "independent", "h": "Tính độc lập", "c": ["LibKit không liên kết với và không được Nhân Chứng Giê-hô-va hay JW.ORG phê duyệt. JW Library và JW.ORG là tên thuộc về chủ sở hữu của chúng và chỉ được dùng để cho biết ứng dụng làm việc với loại tệp nào.", "Việc bạn dùng JW Library và JW.ORG tuân theo điều khoản riêng của chúng."] },
+      { "id": "backups", "h": "Bản sao lưu của bạn", "c": ["Khôi phục một tệp sẽ thay thế mọi thứ trong JW Library trên thiết bị đó. Trước khi khôi phục tệp do LibKit tạo:", "1. Tạo một bản sao lưu mới trong JW Library.", "2. Cất nó ở nơi an toàn cho đến khi bạn đã kiểm tra kết quả.", "3. Xem lại các thay đổi trong LibKit trước khi xuất.", "LibKit kiểm tra mọi tệp mới, nhưng JW Library có thể thay đổi bất cứ lúc nào, nên chúng tôi không thể cam kết mọi phiên bản đều nhận tệp."] },
+      { "id": "use", "h": "Sử dụng đúng đắn", "c": ["Xin vui lòng:", "- chỉ mở bản sao lưu của chính bạn hoặc bản bạn được phép mở", "- tôn trọng bản quyền của ấn phẩm và nội dung đa phương tiện", "- không tấn công, gây quá tải hay làm gián đoạn trang web", "- không giới thiệu LibKit như sản phẩm chính thức của JW.ORG"] },
+      { "id": "content", "h": "Nội dung của bạn", "c": ["Ghi chú và tệp của bạn vẫn là của bạn. Chúng tôi không có quyền gì đối với chúng và không bao giờ nhận được chúng."] },
+      { "id": "licence", "h": "Giấy phép", "c": ["Mã nguồn của LibKit được cung cấp theo [giấy phép PolyForm Shield](license). Bạn có thể dùng, sao chép và thay đổi mã theo các điều kiện của giấy phép đó. Giấy phép không cho phép cung cấp bản sao hoặc ứng dụng cạnh tranh khác, kể cả miễn phí. Các thành phần khác có giấy phép riêng, được liệt kê ở trang [{about}](about)."] },
+      { "id": "warranty", "h": "Không bảo đảm", "c": ["LibKit được cung cấp “nguyên trạng” và “theo khả năng sẵn có”, không có bất kỳ bảo đảm nào. Chúng tôi không cam kết công cụ sẽ luôn hoạt động, không có lỗi hay phù hợp với một mục đích cụ thể."] },
+      { "id": "liability", "h": "Trách nhiệm", "c": ["Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về việc mất dữ liệu hay thiệt hại khác phát sinh từ việc dùng hoặc không dùng được LibKit.", "Không điều nào trong các điều khoản này giới hạn những quyền hay trách nhiệm mà pháp luật không cho phép giới hạn, kể cả quyền của bạn với tư cách người tiêu dùng."] },
+      { "id": "changes", "h": "Thay đổi", "c": ["Chúng tôi có thể thay đổi LibKit, tạm dừng hoặc ngừng cung cấp. Chúng tôi cũng có thể cập nhật các điều khoản này. Phiên bản mới áp dụng từ ngày ghi ở đầu trang này."] },
+      { "id": "contact", "h": "Liên hệ", "c": ["Câu hỏi về các điều khoản này có thể gửi qua email. Trang [{privacy}](privacy) giải thích cách dữ liệu được xử lý.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit không dùng cookie. Công cụ có giữ một vài thứ trong bộ nhớ lưu trữ riêng của trình duyệt để ứng dụng hoạt động. Trang này liệt kê tất cả.",
+    "brief": ["Không có cookie cho quảng cáo, theo dõi hay thống kê.", "Những gì được lưu ở lại trên thiết bị của bạn và không được gửi cho chúng tôi.", "Bạn có thể xóa tất cả bất cứ lúc nào."],
+    "parts": [
+      { "id": "difference", "h": "Cookie và bộ nhớ lưu trữ", "c": ["Cookie là một bản ghi nhỏ mà trình duyệt gửi cho trang web kèm theo mỗi yêu cầu. Bộ nhớ lưu trữ của trình duyệt thì khác: nội dung ở lại trên thiết bị và chỉ ứng dụng trên trang này đọc được.", "LibKit chỉ dùng bộ nhớ lưu trữ, và chỉ cho những thứ chính bạn sử dụng. Vì thế ở đây bạn không thấy bảng thông báo cookie."] },
+      { "id": "list", "h": "Những gì được lưu", "c": [], "rows": [
+        ["Cài đặt", "Ghi nhớ ngôn ngữ, giao diện, việc có giữ bản nháp và có đếm lượt truy cập của bạn hay không.", "Cho đến khi bạn xóa", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Bộ lọc và thao tác đã lưu", "Giữ các bộ lọc và thao tác do bạn tự tạo và đặt tên.", "Cho đến khi bạn xóa chúng", "localStorage: bs.smart, bs.scripts"],
+        ["Bản nháp", "Giữ một bản chép của bản sao lưu đang mở kèm các thay đổi của bạn, để thẻ trình duyệt bị đóng cũng không mất gì.", "Cho đến khi bạn đóng bản sao lưu hoặc xóa bản nháp", "IndexedDB: backup-studio"],
+        ["Tệp của ứng dụng", "Giúp LibKit khởi động nhanh và hoạt động không cần Internet. Chúng không chứa thông tin gì về bạn.", "Cho đến phiên bản tiếp theo", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Đếm lượt truy cập", "c": ["Vercel Web Analytics đếm lượt truy cập mà không dùng cookie. Trang [{privacy}](privacy) giải thích công cụ này nhận được gì. Nếu bạn không muốn bị đếm trên trình duyệt này, hãy bật công tắc sau:"], "add": "count" },
+      { "id": "erase", "h": "Cách xóa mọi thứ", "c": ["Mở **{settings}** và chọn **{eraseTitle}**. Bạn cũng có thể xóa dữ liệu của trang này trong cài đặt trình duyệt.", "Thao tác này cũng đặt lại lựa chọn không bị đếm. Các tệp sao lưu của bạn không bị ảnh hưởng."], "add": "erase" },
+      { "id": "others", "h": "Trang web khác", "c": ["Các liên kết dẫn đến JW.ORG, GitHub và Vercel. Những trang đó có thể dùng cookie riêng."] }
+    ]
+  },
+  "help": {
+    "lead": "Mọi điều bạn cần để mở bản sao lưu, thay đổi và đưa trở lại JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Cách hoạt động", "c": ["1. Trong JW Library, tạo bản sao lưu và lưu tệp.", "2. Bấm **{openBackup}** ở đây và chọn tệp.", "3. Sửa gì tùy ý. Bước nào cũng hoàn tác được.", "4. Bấm **{export}** và lưu tệp mới.", "5. Khôi phục tệp mới trong JW Library."], "add": "demo" },
+      { "id": "files", "h": "Tệp sao lưu", "c": [], "qa": [
+        ["Tìm tệp sao lưu ở đâu?", ["Trong JW Library, vào Học hỏi cá nhân, mở trình đơn, chọn Sao lưu và khôi phục, rồi chọn Tạo bản sao lưu. Lưu tệp hoặc gửi cho chính bạn. Tên tệp kết thúc bằng .jwlibrary."]],
+        ["Làm sao đưa tệp mới trở lại JW Library?", ["1. Trước hết hãy tạo một bản sao lưu mới trong JW Library để luôn có thể quay lại.", "2. Vào Học hỏi cá nhân, mở trình đơn, rồi chọn Sao lưu và khôi phục.", "3. Chọn Khôi phục và chọn tệp mới.", "Khôi phục sẽ thay thế mọi thứ bạn có trong JW Library trên thiết bị đó."]],
+        ["JW Library có nhận tệp mới không?", ["Tệp giữ nguyên định dạng và phiên bản, và được kiểm tra trước khi lưu. Nhưng JW Library có thể thay đổi bất cứ lúc nào, nên luôn giữ một bản sao lưu mới do chính JW Library tạo."]],
+        ["Tệp gốc của tôi có bị thay đổi không?", ["Không. LibKit chỉ đọc tệp. Khi xuất sẽ tạo tệp mới."]]
+      ] },
+      { "id": "devices", "h": "Nhiều thiết bị", "c": [], "qa": [
+        ["Làm sao gộp ghi chú từ hai thiết bị?", ["1. Tạo bản sao lưu trên mỗi thiết bị.", "2. Mở một trong hai bản ở đây.", "3. Vào **{merge}**, bấm **{addBackups}** và chọn bản còn lại.", "4. Kiểm tra những gì sẽ được đưa vào rồi gộp.", "5. Xuất tệp mới và khôi phục trên cả hai thiết bị."]],
+        ["Vì sao ghi chú đã xóa lại xuất hiện sau khi gộp?", ["Chúng vẫn còn trong bản sao lưu kia. LibKit không thể biết bạn đã cố ý xóa. Hãy xóa lại hoặc bấm **{undo}**."]],
+        ["Tôi có thể lấy lại ghi chú đã xóa không?", ["Được, nếu bạn có bản sao lưu cũ hơn vẫn còn các ghi chú đó. Mở bản sao lưu hiện tại, vào **{merge}** và thêm bản cũ."]]
+      ] },
+      { "id": "editing", "h": "Chỉnh sửa", "c": [], "qa": [
+        ["Sao tôi không thấy đoạn chữ đã tô sáng?", ["JW Library chỉ lưu vị trí và màu tô sáng. Chữ nằm trong ấn phẩm, vì vậy có liên kết đến trang web."]],
+        ["Làm sao rút lại một thay đổi?", ["Bấm **{undo}** bao nhiêu lần tùy bạn cần. Mục **{changes}** hiển thị mọi điểm khác với tệp bạn đã mở, và tại đó bạn có thể khôi phục từng mục."]],
+        ["Làm sao in ghi chú hoặc lưu sang Word?", ["Mở **{more}** và chọn **{saveAs}**. Bạn có thể chọn Word, PDF, Markdown, bảng và các định dạng khác."]],
+        ["Làm sao chia sẻ bản sao lưu cho an toàn?", ["Mục **{private}** tạo một bản chép có mật khẩu. Mục này cũng có thể tạo bản chép không có chữ bạn viết, hữu ích khi bạn nhờ người khác giúp."]]
+      ] },
+      { "id": "problems", "h": "Khi gặp trục trặc", "c": [], "qa": [
+        ["Tệp không mở được", ["- Kiểm tra xem tên tệp có kết thúc bằng .jwlibrary và tệp đã tải xuống đầy đủ chưa.", "- Tạo lại bản sao lưu trong JW Library và thử tệp mới.", "- Nếu thông báo cho biết bản sao lưu thuộc phiên bản mới hơn thì LibKit chưa hỗ trợ phiên bản đó."]],
+        ["Bản sao lưu bị hỏng hoặc có lỗi", ["Mở **{repair}**. LibKit hiển thị những gì tìm thấy và không thay đổi gì cho đến khi bạn chọn."]],
+        ["Thẻ trình duyệt bị đóng trước khi tôi xuất", ["Mở lại LibKit trong cùng trình duyệt. Nếu bản nháp còn được giữ, bấm **{continue}** ở màn hình bắt đầu. Bản sao lưu mở bằng mật khẩu không có bản nháp."]],
+        ["Chạy chậm hoặc hết bộ nhớ", ["Bản sao lưu có nhiều video cần nhiều bộ nhớ. Hãy đóng các thẻ khác hoặc dùng máy tính."]]
+      ] },
+      { "id": "safety", "h": "Quyền riêng tư và dùng ngoại tuyến", "c": [], "qa": [
+        ["Dữ liệu của tôi có an toàn không?", ["Tệp chỉ được đọc và sửa ngay trong trình duyệt của bạn. Không có máy chủ nào nhận tệp. Xem thêm ở trang [{privacy}](privacy)."]],
+        ["Làm sao tôi tự kiểm tra điều đó?", ["1. Mở trang này rồi tắt Internet.", "2. Mở bản sao lưu, sửa gì đó rồi xuất. Mọi thứ vẫn chạy.", "3. Hoặc mở thẻ Network trong công cụ cho nhà phát triển của trình duyệt để thấy tệp không bị gửi đi."]],
+        ["Tôi có thể dùng khi không có Internet không?", ["Được, sau lần truy cập đầu tiên. Thêm LibKit vào màn hình chính hoặc cài đặt từ trình đơn của trình duyệt."]],
+        ["Làm sao xóa mọi thứ khỏi thiết bị này?", ["Mở **{settings}** và chọn **{eraseTitle}**. Các tệp sao lưu của bạn không bị ảnh hưởng."]]
+      ] },
+      { "id": "keys", "h": "Bàn phím", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Vẫn cần giúp đỡ?", "c": ["Hãy viết email cho chúng tôi. Cho biết bạn dùng thiết bị và trình duyệt nào, và thông báo bạn nhìn thấy. Xin đừng gửi bản sao lưu: nó chứa ghi chú cá nhân.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

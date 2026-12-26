@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Terakhir diperbarui: {date}",
+    "brief": "Ringkasnya",
+    "contents": "Di halaman ini",
+    "prevails": "Ini terjemahan untuk memudahkan Anda. Jika berbeda dengan versi bahasa Inggris, versi bahasa Inggris yang berlaku.",
+    "find": "Cari di bantuan",
+    "nothing": "Tidak ada yang ditemukan. Coba kata lain.",
+    "keep": "Berapa lama",
+    "tech": "Nama teknis",
+    "documents": "Dokumen"
+  },
+  "about": {
+    "lead": "LibKit membuka cadangan JW Library dan menampilkan semua isinya: catatan, stabilo, pembatas buku, label, dan daftar putar. Anda bisa mencari, mengedit, menggabungkan, dan memperbaikinya, lalu menyimpan cadangan baru.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Hal yang penting di sini", "c": ["- **File Anda tetap pada Anda.** File dibuka dan diubah di perangkat Anda dan tidak pernah diunggah.", "- **File asli aman.** LibKit tidak pernah menulis ke file yang Anda buka. Ekspor membuat file baru dan memeriksanya lebih dulu.", "- **Gratis untuk semua orang.** Tanpa akun, tanpa pembayaran, tanpa iklan."] },
+      { "id": "independent", "h": "Proyek yang berdiri sendiri", "c": ["LibKit tidak terkait dengan atau disetujui oleh Saksi-Saksi Yehuwa atau JW.ORG. LibKit tidak berisi publikasi dan tidak mengunduh apa pun dari situs itu.", "JW Library dan JW.ORG adalah nama milik pemiliknya. Nama itu dipakai di sini hanya untuk menjelaskan file apa yang didukung aplikasi ini."] },
+      { "id": "author", "h": "Pembuat", "c": ["LibKit dibuat oleh [@tillrd](github). Pertanyaan, laporan kesalahan, dan ide bisa disampaikan lewat email.", "[{help}](help)"] },
+      { "id": "licences", "h": "Lisensi", "c": ["LibKit tersedia di bawah [lisensi PolyForm Shield](license).", "LibKit dibuat dengan SQLite, sql.js, fflate, Preact, dan Next.js. Daftar bahasa publikasi berasal dari JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Halaman ini menjelaskan apa yang terjadi pada data Anda saat memakai LibKit: apa yang tetap di perangkat Anda, apa yang diterima penyedia hosting kami, dan apa yang bisa Anda lakukan.",
+    "brief": ["Cadangan Anda dibuka dan diubah hanya di perangkat Anda. Cadangan tidak pernah dikirim kepada kami atau siapa pun.", "Tidak ada akun, tidak ada iklan, dan tidak ada penjualan data.", "Kunjungan ke situs dihitung tanpa cookie. Anda bisa mematikannya."],
+    "parts": [
+      { "id": "who", "h": "Siapa yang bertanggung jawab", "c": ["LibKit dibuat dan dijalankan oleh [@tillrd](github), yang di halaman ini disebut “kami”. Anda bisa menghubungi kami soal privasi lewat email.", "[{help}](help)"] },
+      { "id": "file", "h": "Cadangan Anda", "c": ["Cadangan bisa berisi catatan pribadi dan bisa mengungkap keyakinan Anda. Itu sebabnya LibKit bekerja tanpa server yang menerima file.", "- File dibaca, diubah, dan disimpan oleh browser Anda, di perangkat Anda.", "- Kami tidak bisa melihat isi, nama, atau ukurannya.", "- File asli tidak pernah diubah. Ekspor membuat file baru.", "Jika Anda membagikan file baru atau menyimpannya di cloud, aturan layanan tersebut berlaku."] },
+      { "id": "device", "h": "Apa yang disimpan di perangkat Anda", "c": ["Agar berfungsi dengan baik, LibKit menyimpan beberapa hal di browser Anda: pengaturan, filter dan tindakan tersimpan, draf dari cadangan yang sedang dibuka, dan file aplikasi itu sendiri. Kami tidak punya akses ke sana.", "Draf berisi salinan cadangan dan tidak dienkripsi. Draf dihapus saat Anda menutup cadangan. Di komputer yang dipakai bersama, matikan **{keepDraft}** di pengaturan.", "Daftar lengkapnya ada di halaman [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Penghitungan kunjungan", "c": ["Kami memakai Vercel Web Analytics untuk mengetahui berapa banyak orang yang mengunjungi situs dan halaman mana yang dibuka. Layanan ini tidak memakai cookie. Untuk setiap tampilan halaman, Vercel mungkin menerima:", "- waktu dan alamat halaman, tanpa apa pun setelah “?” atau “#”", "- situs asal Anda, jika browser Anda meneruskannya", "- perkiraan lokasi Anda: negara, wilayah, dan kota", "- jenis perangkat, sistem operasi, dan browser", "Untuk membedakan pengunjung, Vercel membuat kode dari permintaan akses dan membuangnya setelah 24 jam. Menurut Vercel, catatan tersebut tidak dikaitkan dengan orang atau alamat IP.", "Tidak ada apa pun dari cadangan Anda yang disertakan, bahkan namanya pun tidak. Apa yang Anda lakukan di dalam editor tidak dihitung."] },
+      { "id": "hosting", "h": "Hosting", "c": ["Situs ini di-hosting oleh Vercel Inc., sebuah perusahaan di Amerika Serikat. Seperti penyedia hosting web mana pun, Vercel memproses data teknis seperti alamat IP Anda untuk mengirimkan halaman dan melindunginya dari serangan. Data ini dapat diproses di Amerika Serikat dan negara lain.", "Vercel menjelaskannya dalam [kebijakan privasi](vercel) dan dalam [catatan privasi Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Jika Anda menulis kepada kami", "c": ["Jika Anda menulis email kepada kami, kami menerima alamat Anda dan isi pesan Anda. Kami memakainya hanya untuk membalas Anda."] },
+      { "id": "reasons", "h": "Mengapa kami boleh memproses data ini", "c": ["Jika hukum mensyaratkan dasar hukum, seperti GDPR di Uni Eropa, kami bersandar pada kepentingan sah kami: menyajikan situs dengan aman dan mengetahui apakah situs ini dipakai. Kami tidak memakai data untuk iklan atau membuat profil, dan kami tidak membuat keputusan otomatis tentang Anda."] },
+      { "id": "time", "h": "Berapa lama data disimpan", "c": ["- **Di perangkat Anda:** sampai Anda menghapusnya. Browser juga bisa menghapusnya sendiri.", "- **Statistik kunjungan:** laporan yang kami lihat mencakup rentang satu bulan sampai dua tahun, tergantung paket kami di Vercel. Vercel mungkin menyimpan data lebih lama.", "- **Data teknis penyedia hosting:** selama yang ditentukan kebijakan Vercel sendiri."] },
+      { "id": "rights", "h": "Pilihan dan hak Anda", "c": ["- **Jangan dihitung.** Aktifkan **{noCount}** di pengaturan atau di halaman [{cookies}](cookies).", "- **Hapus data lokal.** Gunakan **{eraseTitle}** di pengaturan.", "- **Ajukan permintaan kepada kami.** Tergantung tempat tinggal Anda, Anda mungkin berhak melihat, memperbaiki, atau menghapus data Anda, menolak penggunaannya, dan mengadu kepada otoritas perlindungan data.", "Kami tidak menyimpan akun atau nama, jadi biasanya kami tidak bisa mengetahui catatan kunjungan mana yang milik Anda."] },
+      { "id": "links", "h": "Tautan ke situs lain", "c": ["Sebagian tautan menuju JW.ORG, GitHub, atau Vercel. Tautan ke JW.ORG berisi alamat tempat tersebut di publikasi, tetapi tidak berisi catatan Anda. Setelah Anda membuka tautan, aturan situs itu yang berlaku."] },
+      { "id": "children", "h": "Anak-anak", "c": ["LibKit tidak meminta nama, usia, atau informasi kontak dari siapa pun dan tidak dengan sengaja mengumpulkan data pribadi anak-anak."] },
+      { "id": "changes", "h": "Perubahan pada halaman ini", "c": ["Jika cara LibKit menangani data berubah, kami akan memperbarui halaman ini dan tanggal di bagian atas."] }
+    ]
+  },
+  "terms": {
+    "lead": "Ketentuan ini berlaku saat Anda memakai situs web dan aplikasi LibKit. Dengan memakai LibKit, Anda menyetujuinya. Jika tidak setuju, mohon jangan memakainya.",
+    "brief": ["LibKit gratis dan berdiri sendiri. LibKit bukan produk JW.ORG.", "Selalu simpan cadangan baru yang dibuat oleh JW Library sendiri.", "Aplikasi disediakan apa adanya, tanpa jaminan."],
+    "parts": [
+      { "id": "service", "h": "Apa yang dilakukan LibKit", "c": ["LibKit memungkinkan Anda melihat, mengedit, menggabungkan, dan memperbaiki file cadangan JW Library. Semuanya berlangsung di browser Anda. Kami tidak menyimpan file Anda dan tidak bisa memulihkannya untuk Anda."] },
+      { "id": "independent", "h": "Kemandirian", "c": ["LibKit tidak terkait dengan atau disetujui oleh Saksi-Saksi Yehuwa atau JW.ORG. JW Library dan JW.ORG adalah nama milik pemiliknya dan dipakai hanya untuk menjelaskan file apa yang didukung aplikasi ini.", "Pemakaian JW Library dan JW.ORG oleh Anda tunduk pada ketentuannya masing-masing."] },
+      { "id": "backups", "h": "Cadangan Anda", "c": ["Memulihkan file akan mengganti semua isi JW Library di perangkat itu. Sebelum memulihkan file buatan LibKit:", "1. Buat cadangan baru di JW Library.", "2. Simpan di tempat aman sampai Anda selesai memeriksa hasilnya.", "3. Tinjau perubahan Anda di LibKit sebelum ekspor.", "LibKit memeriksa setiap file baru, tetapi JW Library bisa berubah kapan saja, jadi kami tidak bisa menjanjikan bahwa setiap versi akan menerimanya."] },
+      { "id": "use", "h": "Pemakaian yang wajar", "c": ["Mohon:", "- buka hanya cadangan Anda sendiri atau yang Anda diizinkan untuk membukanya", "- hormati hak cipta publikasi dan media", "- jangan menyerang, membebani berlebihan, atau mengganggu situs", "- jangan menampilkan LibKit sebagai produk resmi JW.ORG"] },
+      { "id": "content", "h": "Konten Anda", "c": ["Catatan dan file Anda tetap milik Anda. Kami tidak memperoleh hak apa pun atasnya dan tidak pernah menerimanya."] },
+      { "id": "licence", "h": "Lisensi", "c": ["Kode LibKit tersedia di bawah [lisensi PolyForm Shield](license). Anda boleh memakai, menyalin, dan mengubahnya sesuai syarat lisensi tersebut. Lisensi itu tidak mengizinkan Anda menawarkan salinan atau aplikasi pesaing lain, meskipun gratis. Komponen lain memiliki lisensinya sendiri, yang tercantum di halaman [{about}](about)."] },
+      { "id": "warranty", "h": "Tanpa jaminan", "c": ["LibKit disediakan “apa adanya” dan “sebagaimana tersedia”, tanpa jaminan apa pun. Kami tidak menjanjikan bahwa LibKit akan selalu berfungsi, bebas dari kesalahan, atau cocok untuk tujuan tertentu."] },
+      { "id": "liability", "h": "Tanggung jawab", "c": ["Sejauh diizinkan hukum, kami tidak bertanggung jawab atas hilangnya data atau kerugian lain akibat memakai LibKit atau tidak bisa memakainya.", "Tidak ada dalam ketentuan ini yang membatasi hak atau tanggung jawab yang menurut hukum tidak boleh dibatasi, termasuk hak Anda sebagai konsumen."] },
+      { "id": "changes", "h": "Perubahan", "c": ["Kami dapat mengubah LibKit, menghentikannya sementara, atau berhenti menyediakannya. Kami juga dapat memperbarui ketentuan ini. Versi baru berlaku sejak tanggal di bagian atas halaman ini."] },
+      { "id": "contact", "h": "Kontak", "c": ["Pertanyaan tentang ketentuan ini dapat dikirim lewat email. Halaman [{privacy}](privacy) menjelaskan cara data ditangani.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit tidak memakai cookie. LibKit memang menyimpan beberapa hal di penyimpanan milik browser Anda agar aplikasi berfungsi. Halaman ini mencantumkan semuanya.",
+    "brief": ["Tidak ada cookie untuk iklan, pelacakan, atau statistik.", "Apa yang disimpan tetap di perangkat Anda dan tidak dikirim kepada kami.", "Anda bisa menghapus semuanya kapan saja."],
+    "parts": [
+      { "id": "difference", "h": "Cookie dan penyimpanan", "c": ["Cookie adalah catatan kecil yang dikirim browser ke situs pada setiap permintaan. Penyimpanan browser berbeda: isinya tetap di perangkat, dan hanya aplikasi di situs ini yang bisa membacanya.", "LibKit hanya memakai penyimpanan, dan hanya untuk hal-hal yang Anda pakai sendiri. Itu sebabnya Anda tidak melihat banner cookie di sini."] },
+      { "id": "list", "h": "Apa yang disimpan", "c": [], "rows": [
+        ["Pengaturan", "Mengingat bahasa, tema, serta apakah draf disimpan dan kunjungan Anda dihitung.", "Sampai Anda menghapusnya", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Filter dan tindakan tersimpan", "Menyimpan filter dan tindakan yang Anda buat dan beri nama sendiri.", "Sampai Anda menghapusnya", "localStorage: bs.smart, bs.scripts"],
+        ["Draf", "Menyimpan salinan cadangan yang sedang dibuka beserta perubahan Anda, sehingga tab yang tertutup tidak menghilangkan apa pun.", "Sampai Anda menutup cadangan atau menghapus draf", "IndexedDB: backup-studio"],
+        ["File aplikasi", "Membuat LibKit cepat dimulai dan bisa bekerja tanpa internet. File ini tidak berisi apa pun tentang Anda.", "Sampai versi berikutnya", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Penghitungan kunjungan", "c": ["Vercel Web Analytics menghitung kunjungan tanpa cookie. Halaman [{privacy}](privacy) menjelaskan apa yang diterimanya. Jika Anda tidak ingin dihitung di browser ini, aktifkan sakelar ini:"], "add": "count" },
+      { "id": "erase", "h": "Cara menghapus semuanya", "c": ["Buka **{settings}** dan pilih **{eraseTitle}**. Anda juga bisa menghapus data situs ini di pengaturan browser.", "Ini juga mengatur ulang pilihan untuk tidak dihitung. File cadangan Anda tidak disentuh."], "add": "erase" },
+      { "id": "others", "h": "Situs lain", "c": ["Tautan menuju JW.ORG, GitHub, dan Vercel. Situs-situs itu mungkin memakai cookie mereka sendiri."] }
+    ]
+  },
+  "help": {
+    "lead": "Semua yang Anda perlukan untuk membuka cadangan, mengubahnya, dan mengembalikannya ke JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Cara kerja", "c": ["1. Di JW Library, buat cadangan dan simpan filenya.", "2. Tekan **{openBackup}** di sini dan pilih file tersebut.", "3. Ubah apa saja sesuka Anda. Setiap langkah bisa diurungkan.", "4. Tekan **{export}** dan simpan file baru.", "5. Pulihkan file baru di JW Library."], "add": "demo" },
+      { "id": "files", "h": "File cadangan", "c": [], "qa": [
+        ["Di mana saya menemukan file cadangan?", ["Di JW Library, buka Pelajaran Pribadi, lalu menu, lalu Cadangkan dan Pulihkan, dan pilih buat cadangan. Simpan filenya atau kirim ke diri sendiri. Namanya berakhiran .jwlibrary."]],
+        ["Bagaimana memasukkan file baru kembali ke JW Library?", ["1. Pertama, buat cadangan baru di JW Library, supaya Anda selalu bisa kembali.", "2. Buka Pelajaran Pribadi, lalu menu, lalu Cadangkan dan Pulihkan.", "3. Pilih Pulihkan lalu pilih file baru.", "Pemulihan akan mengganti semua isi JW Library Anda di perangkat itu."]],
+        ["Apakah JW Library akan menerima file baru?", ["File tetap memakai format dan versi yang sama dan diperiksa sebelum disimpan. Tetapi JW Library bisa berubah kapan saja, jadi selalu simpan cadangan baru yang dibuat oleh JW Library sendiri."]],
+        ["Apakah file asli saya diubah?", ["Tidak. LibKit hanya membacanya. Ekspor membuat file baru."]]
+      ] },
+      { "id": "devices", "h": "Beberapa perangkat", "c": [], "qa": [
+        ["Bagaimana menggabungkan catatan dari dua perangkat?", ["1. Buat cadangan di masing-masing perangkat.", "2. Buka salah satunya di sini.", "3. Buka **{merge}**, tekan **{addBackups}**, dan pilih yang lain.", "4. Periksa apa yang akan dimasukkan lalu gabungkan.", "5. Ekspor file baru dan pulihkan di kedua perangkat."]],
+        ["Mengapa catatan yang sudah dihapus muncul lagi setelah digabungkan?", ["Catatan itu masih ada di cadangan yang lain. LibKit tidak bisa tahu bahwa Anda sengaja menghapusnya. Hapus lagi atau tekan **{undo}**."]],
+        ["Bisakah saya mengembalikan catatan yang sudah saya hapus?", ["Bisa, jika Anda punya cadangan lama yang masih memuatnya. Buka cadangan Anda yang sekarang, buka **{merge}**, dan tambahkan cadangan yang lama."]]
+      ] },
+      { "id": "editing", "h": "Mengedit", "c": [], "qa": [
+        ["Mengapa teks yang distabilo tidak terlihat?", ["JW Library hanya menyimpan tempat dan warna stabilo. Teksnya ada di publikasi, jadi tersedia tautan ke situs."]],
+        ["Bagaimana membatalkan perubahan?", ["Tekan **{undo}** sebanyak yang Anda perlukan. Bagian **{changes}** menampilkan semua yang berbeda dari file yang Anda buka, dan di sana Anda bisa mengembalikan item satu per satu."]],
+        ["Bagaimana mencetak catatan atau menyimpannya ke Word?", ["Buka **{more}** dan pilih **{saveAs}**. Anda bisa memilih Word, PDF, Markdown, tabel, dan format lain."]],
+        ["Bagaimana membagikan cadangan dengan aman?", ["Bagian **{private}** membuat salinan dengan kata sandi. Bagian ini juga bisa membuat salinan tanpa tulisan Anda, berguna saat Anda meminta bantuan seseorang."]]
+      ] },
+      { "id": "problems", "h": "Jika ada masalah", "c": [], "qa": [
+        ["File tidak bisa dibuka", ["- Pastikan namanya berakhiran .jwlibrary dan file sudah terunduh lengkap.", "- Buat lagi cadangan di JW Library dan coba file baru.", "- Jika pesannya menyatakan cadangan berasal dari versi yang lebih baru, LibKit belum mendukung versi itu."]],
+        ["Cadangan rusak atau berisi kesalahan", ["Buka **{repair}**. LibKit menampilkan apa yang ditemukan dan tidak mengubah apa pun sampai Anda memilih."]],
+        ["Tab tertutup sebelum saya mengekspor", ["Buka LibKit lagi di browser yang sama. Jika draf tersimpan, tekan **{continue}** di layar awal. Cadangan yang dibuka dengan kata sandi tidak punya draf."]],
+        ["Lambat atau kehabisan memori", ["Cadangan dengan banyak video memerlukan banyak memori. Tutup tab lain atau gunakan komputer."]]
+      ] },
+      { "id": "safety", "h": "Privasi dan pemakaian offline", "c": [], "qa": [
+        ["Apakah data saya aman?", ["File hanya dibaca dan diubah di dalam browser Anda. Tidak ada server yang menerimanya. Selengkapnya di halaman [{privacy}](privacy)."]],
+        ["Bagaimana saya bisa memeriksanya sendiri?", ["1. Buka halaman ini lalu matikan internet.", "2. Buka cadangan Anda, ubah sesuatu, lalu ekspor. Semuanya berfungsi.", "3. Atau buka tab Jaringan di alat pengembang browser dan lihat bahwa file Anda tidak dikirim."]],
+        ["Bisakah saya memakainya tanpa internet?", ["Bisa, setelah kunjungan pertama. Tambahkan LibKit ke layar utama atau instal dari menu browser."]],
+        ["Bagaimana menghapus semua dari perangkat ini?", ["Buka **{settings}** dan pilih **{eraseTitle}**. File cadangan Anda tidak disentuh."]]
+      ] },
+      { "id": "keys", "h": "Keyboard", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Masih perlu bantuan?", "c": ["Tulis email kepada kami. Sebutkan perangkat dan browser yang Anda pakai serta pesan yang Anda lihat. Mohon jangan kirim cadangan Anda: isinya catatan pribadi.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

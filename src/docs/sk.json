@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Naposledy aktualizované: {date}",
+    "brief": "V skratke",
+    "contents": "Na tejto stránke",
+    "prevails": "Toto je preklad pre vaše pohodlie. Ak sa líši od anglickej verzie, platí anglická verzia.",
+    "find": "Hľadať v pomoci",
+    "nothing": "Nič sa nenašlo. Skúste iné slovo.",
+    "keep": "Ako dlho",
+    "tech": "Technický názov",
+    "documents": "Dokumenty"
+  },
+  "about": {
+    "lead": "LibKit otvorí zálohu JW Library a ukáže všetko, čo v nej je: poznámky, zvýraznenia, záložky, štítky a playlisty. Môžete v nich vyhľadávať, upravovať ich, zlučovať a opravovať a potom uložiť novú zálohu.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Na čom tu záleží", "c": ["- **Váš súbor zostáva u vás.** Otvára sa a upravuje vo vašom zariadení a nikdy sa nikam nenahráva.", "- **Originál je v bezpečí.** LibKit nikdy nezapisuje do súboru, ktorý ste otvorili. Export vytvorí nový súbor a najprv ho skontroluje.", "- **Zadarmo pre každého.** Bez účtu, bez platieb a bez reklám."] },
+      { "id": "independent", "h": "Nezávislý projekt", "c": ["LibKit nie je spojený s Jehovovými svedkami ani s JW.ORG a nie je nimi schválený. Neobsahuje žiadne publikácie a z tohto webu nič nesťahuje.", "JW Library a JW.ORG sú názvy, ktoré patria svojmu vlastníkovi. Tu slúžia len na označenie súborov, s ktorými aplikácia pracuje."] },
+      { "id": "author", "h": "Autor", "c": ["LibKit vytvára [@tillrd](github). Otázky, hlásenia chýb aj nápady sú vítané e-mailom.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licencie", "c": ["LibKit je dostupný pod [licenciou PolyForm Shield](license).", "Je vytvorený pomocou SQLite, sql.js, fflate, Preact a Next.js. Zoznam jazykov publikácií pochádza z JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Táto stránka vysvetľuje, čo sa deje s vašimi údajmi, keď používate LibKit: čo zostáva vo vašom zariadení, čo dostáva náš poskytovateľ hostingu a čo s tým môžete urobiť.",
+    "brief": ["Vaša záloha sa otvára a upravuje len vo vašom zariadení. Nikdy sa neposiela nám ani nikomu inému.", "Žiadny účet, žiadna reklama a žiadny predaj údajov.", "Návštevy webu sa počítajú bez súborov cookie. Môžete to vypnúť."],
+    "parts": [
+      { "id": "who", "h": "Kto je zodpovedný", "c": ["LibKit vytvára a prevádzkuje [@tillrd](github), na tejto stránke označovaný ako „my“. Vo veci súkromia nás môžete kontaktovať e-mailom.", "[{help}](help)"] },
+      { "id": "file", "h": "Vaša záloha", "c": ["Záloha môže obsahovať osobné poznámky a môže prezrádzať vaše presvedčenie. Preto LibKit funguje bez servera, ktorý by prijímal súbory.", "- Súbor číta, upravuje a ukladá váš prehliadač vo vašom zariadení.", "- Nevidíme jeho obsah, názov ani veľkosť.", "- Pôvodný súbor sa nikdy nemení. Export vytvorí nový súbor.", "Ak nový súbor zdieľate alebo ho máte v cloude, platia pravidlá danej služby."] },
+      { "id": "device", "h": "Čo sa ukladá vo vašom zariadení", "c": ["Aby LibKit dobre fungoval, ukladá si vo vašom prehliadači niekoľko vecí: nastavenia, uložené filtre a akcie, koncept otvorenej zálohy a súbory samotnej aplikácie. Nemáme k nim prístup.", "Koncept obsahuje kópiu zálohy a nie je šifrovaný. Vymaže sa, keď zálohu zatvoríte. Na spoločnom počítači vypnite v nastaveniach voľbu **{keepDraft}**.", "Úplný zoznam je na stránke [„{cookies}“](cookies)."] },
+      { "id": "visits", "h": "Počítanie návštev", "c": ["Používame Vercel Web Analytics, aby sme vedeli, koľko ľudí web navštevuje a ktoré stránky otvárajú. Táto služba nepoužíva súbory cookie. Pri každom zobrazení stránky môže Vercel dostať:", "- čas a adresu stránky, bez čohokoľvek za „?“ alebo „#“", "- web, z ktorého prichádzate, ak ho váš prehliadač odovzdá", "- vašu približnú polohu: krajinu, región a mesto", "- typ zariadenia, operačný systém a prehliadač", "Aby Vercel rozlíšil návštevníkov, vytvorí z požiadavky kód a po 24 hodinách ho zahodí. Podľa Vercel záznamy nie sú spojené s konkrétnou osobou ani IP adresou.", "Nezahŕňa sa nič z vašej zálohy, ani jej názov. To, čo robíte v editore, sa nepočíta."] },
+      { "id": "hosting", "h": "Hosting", "c": ["Web hostuje Vercel Inc., spoločnosť v Spojených štátoch. Ako každý poskytovateľ hostingu spracúva Vercel technické údaje, napríklad vašu IP adresu, aby stránky doručil a chránil ich pred útokmi. Tieto údaje sa môžu spracúvať v Spojených štátoch a ďalších krajinách.", "Vercel to opisuje vo svojich [zásadách ochrany súkromia](vercel) a v [poznámkach o súkromí vo Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Ak nám napíšete", "c": ["Ak nám napíšete e-mail, dostaneme vašu adresu a text správy. Použijeme ich iba na to, aby sme vám odpovedali."] },
+      { "id": "reasons", "h": "Prečo smieme tieto údaje spracúvať", "c": ["Tam, kde zákon vyžaduje právny základ, napríklad GDPR v Európskej únii, sa opierame o náš oprávnený záujem: bezpečne doručovať web a vedieť, či sa používa. Údaje nepoužívame na reklamu ani na vytváranie profilov a neprijímame o vás žiadne automatizované rozhodnutia."] },
+      { "id": "time", "h": "Ako dlho sa údaje uchovávajú", "c": ["- **Vo vašom zariadení:** kým ich nevymažete. Prehliadače ich môžu odstrániť aj samy.", "- **Štatistiky návštev:** prehľady, ktoré vidíme, pokrývajú od jedného mesiaca do dvoch rokov podľa nášho plánu vo Vercel. Vercel môže údaje uchovávať dlhšie.", "- **Technické údaje hostingu:** tak dlho, ako určujú vlastné zásady Vercel."] },
+      { "id": "rights", "h": "Vaše voľby a práva", "c": ["- **Nenechajte sa počítať.** Zapnite **{noCount}** v nastaveniach alebo na stránke [„{cookies}“](cookies).", "- **Vymažte miestne údaje.** Použite v nastaveniach **{eraseTitle}**.", "- **Opýtajte sa nás.** Podľa toho, kde žijete, môžete mať právo svoje údaje vidieť, opraviť alebo vymazať, namietať proti ich použitiu a podať sťažnosť úradu na ochranu osobných údajov.", "Nevedieme účty ani mená, takže zvyčajne nevieme určiť, ktoré záznamy o návšteve sú vaše."] },
+      { "id": "links", "h": "Odkazy na iné weby", "c": ["Niektoré odkazy vedú na JW.ORG, GitHub alebo Vercel. Odkaz na JW.ORG obsahuje adresu miesta v publikácii, ale nie vaše poznámky. Po otvorení odkazu platia pravidlá daného webu."] },
+      { "id": "children", "h": "Deti", "c": ["LibKit od nikoho nežiada meno, vek ani kontaktné údaje a vedome nezhromažďuje osobné údaje detí."] },
+      { "id": "changes", "h": "Zmeny tejto stránky", "c": ["Ak sa zmení spôsob, akým LibKit zaobchádza s údajmi, aktualizujeme túto stránku a dátum hore."] }
+    ]
+  },
+  "terms": {
+    "lead": "Tieto podmienky platia, keď používate web a aplikáciu LibKit. Používaním LibKit s nimi súhlasíte. Ak nesúhlasíte, aplikáciu, prosím, nepoužívajte.",
+    "brief": ["LibKit je bezplatný a nezávislý. Nie je to produkt JW.ORG.", "Vždy majte čerstvú zálohu vytvorenú priamo v JW Library.", "Aplikácia sa poskytuje taká, aká je, bez záruky."],
+    "parts": [
+      { "id": "service", "h": "Čo LibKit robí", "c": ["LibKit umožňuje prezerať, upravovať, zlučovať a opravovať záložné súbory JW Library. Všetko sa deje vo vašom prehliadači. Vaše súbory neukladáme a nemôžeme ich za vás obnoviť."] },
+      { "id": "independent", "h": "Nezávislosť", "c": ["LibKit nie je spojený s Jehovovými svedkami ani s JW.ORG a nie je nimi schválený. JW Library a JW.ORG sú názvy, ktoré patria svojmu vlastníkovi, a slúžia len na opis súborov, s ktorými aplikácia pracuje.", "Na vaše používanie JW Library a JW.ORG sa vzťahujú ich vlastné podmienky."] },
+      { "id": "backups", "h": "Vaše zálohy", "c": ["Obnovenie súboru nahradí všetko, čo je v JW Library v danom zariadení. Než obnovíte súbor vytvorený v LibKit:", "1. Vytvorte v JW Library čerstvú zálohu.", "2. Uložte ju na bezpečné miesto, kým neskontrolujete výsledok.", "3. Pred exportom si v LibKit prejdite svoje zmeny.", "LibKit kontroluje každý nový súbor, ale JW Library sa môže kedykoľvek zmeniť, takže nemôžeme sľúbiť, že ho prijme každá verzia."] },
+      { "id": "use", "h": "Slušné používanie", "c": ["Prosíme:", "- otvárajte len vlastné zálohy alebo tie, na ktoré máte povolenie", "- rešpektujte autorské práva k publikáciám a médiám", "- na web neútočte, nepreťažujte ho ani nenarúšajte jeho prevádzku", "- nevydávajte LibKit za oficiálny produkt JW.ORG"] },
+      { "id": "content", "h": "Váš obsah", "c": ["Vaše poznámky a súbory zostávajú vaše. Nezískavame k nim žiadne práva a nikdy ich nedostávame."] },
+      { "id": "licence", "h": "Licencia", "c": ["Kód LibKit je dostupný pod [licenciou PolyForm Shield](license). Za podmienok tejto licencie ho smiete používať, kopírovať a meniť. Nedovoľuje ponúkať jeho kópiu ani inú konkurenčnú aplikáciu, a to ani zadarmo. Ostatné súčasti majú vlastné licencie uvedené na stránke [„{about}“](about)."] },
+      { "id": "warranty", "h": "Bez záruky", "c": ["LibKit sa poskytuje „tak, ako je“ a „podľa dostupnosti“, bez akejkoľvek záruky. Nesľubujeme, že bude vždy fungovať, že bude bez chýb ani že sa bude hodiť na konkrétny účel."] },
+      { "id": "liability", "h": "Zodpovednosť", "c": ["Pokiaľ to zákon dovoľuje, nezodpovedáme za stratené údaje ani iné škody, ktoré vzniknú používaním LibKit alebo nemožnosťou ho používať.", "Nič v týchto podmienkach neobmedzuje práva ani zodpovednosť, ktoré zákon obmedziť nedovoľuje, vrátane vašich práv spotrebiteľa."] },
+      { "id": "changes", "h": "Zmeny", "c": ["LibKit môžeme meniť, pozastaviť alebo ho prestať ponúkať. Môžeme tiež aktualizovať tieto podmienky. Nová verzia platí od dátumu uvedeného hore na tejto stránke."] },
+      { "id": "contact", "h": "Kontakt", "c": ["Otázky k týmto podmienkam môžete poslať e-mailom. Stránka [„{privacy}“](privacy) vysvetľuje, ako sa zaobchádza s údajmi.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit nepoužíva súbory cookie. Ukladá si však niekoľko vecí do vlastného úložiska vášho prehliadača, aby aplikácia fungovala. Táto stránka ich všetky uvádza.",
+    "brief": ["Žiadne súbory cookie na reklamu, sledovanie ani štatistiky.", "Uložené údaje zostávajú vo vašom zariadení a neposielajú sa nám.", "Všetko môžete kedykoľvek vymazať."],
+    "parts": [
+      { "id": "difference", "h": "Cookie a úložisko", "c": ["Cookie je malý záznam, ktorý prehliadač posiela webu s každou požiadavkou. Úložisko prehliadača je niečo iné: jeho obsah zostáva v zariadení a čítať ho môže len aplikácia na tomto webe.", "LibKit používa len úložisko, a to iba na veci, ktoré sami používate. Preto tu nevidíte žiadnu lištu o súboroch cookie."] },
+      { "id": "list", "h": "Čo sa ukladá", "c": [], "rows": [
+        ["Nastavenia", "Pamätá si jazyk, vzhľad a to, či ukladať koncept a počítať vaše návštevy.", "Kým ich nevymažete", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Uložené filtre a akcie", "Uchováva filtre a akcie, ktoré ste sami vytvorili a pomenovali.", "Kým ich nevymažete", "localStorage: bs.smart, bs.scripts"],
+        ["Koncept", "Obsahuje kópiu otvorenej zálohy s vašimi zmenami, aby sa pri zatvorení karty nič nestratilo.", "Kým nezatvoríte zálohu alebo nevymažete koncept", "IndexedDB: backup-studio"],
+        ["Súbory aplikácie", "Vďaka nim sa LibKit rýchlo spúšťa a funguje bez internetu. Neobsahujú o vás nič.", "Do ďalšej verzie", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Počítanie návštev", "c": ["Vercel Web Analytics počíta návštevy bez súborov cookie. Čo táto služba dostáva, vysvetľuje stránka [„{privacy}“](privacy). Ak nechcete byť v tomto prehliadači počítaní, zapnite tento prepínač:"], "add": "count" },
+      { "id": "erase", "h": "Ako všetko vymazať", "c": ["Otvorte **{settings}** a zvoľte **{eraseTitle}**. Údaje tohto webu môžete vymazať aj v nastaveniach prehliadača.", "Tým sa zruší aj voľba nepočítať vaše návštevy. Vašich záložných súborov sa to nedotkne."], "add": "erase" },
+      { "id": "others", "h": "Iné weby", "c": ["Odkazy vedú na JW.ORG, GitHub a Vercel. Tieto weby môžu používať vlastné súbory cookie."] }
+    ]
+  },
+  "help": {
+    "lead": "Všetko, čo potrebujete na otvorenie zálohy, jej úpravu a vrátenie do JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Ako to funguje", "c": ["1. V JW Library vytvorte zálohu a uložte súbor.", "2. Tu ťuknite na **{openBackup}** a vyberte súbor.", "3. Upravte, čo chcete. Každý krok sa dá vrátiť.", "4. Ťuknite na **{export}** a uložte nový súbor.", "5. Nový súbor obnovte v JW Library."], "add": "demo" },
+      { "id": "files", "h": "Záložné súbory", "c": [], "qa": [
+        ["Kde nájdem súbor zálohy?", ["V JW Library otvorte Osobné štúdium, potom ponuku, potom Zálohovanie a obnovenie a zvoľte Vytvoriť zálohu. Súbor uložte alebo si ho pošlite. Jeho názov sa končí na .jwlibrary."]],
+        ["Ako nový súbor vrátim do JW Library?", ["1. Najprv v JW Library vytvorte čerstvú zálohu, aby ste sa vždy mohli vrátiť.", "2. Otvorte Osobné štúdium, potom ponuku a Zálohovanie a obnovenie.", "3. Zvoľte Obnoviť a vyberte nový súbor.", "Obnovenie nahradí všetko, čo máte v JW Library v tom zariadení."]],
+        ["Prijme JW Library nový súbor?", ["Súbor si zachová rovnaký formát aj verziu a pred uložením sa kontroluje. JW Library sa však môže kedykoľvek zmeniť, preto majte vždy čerstvú zálohu vytvorenú priamo v JW Library."]],
+        ["Mení sa môj pôvodný súbor?", ["Nie. LibKit ho len číta. Export vytvorí nový súbor."]]
+      ] },
+      { "id": "devices", "h": "Viac zariadení", "c": [], "qa": [
+        ["Ako spojím poznámky z dvoch zariadení?", ["1. Na každom zariadení vytvorte zálohu.", "2. Jednu z nich otvorte tu.", "3. Prejdite na **{merge}**, ťuknite na **{addBackups}** a vyberte druhú.", "4. Skontrolujte, čo sa pridá, a zlúčte.", "5. Exportujte nový súbor a obnovte ho v oboch zariadeniach."]],
+        ["Prečo sa po zlúčení vrátili vymazané poznámky?", ["Boli stále v druhej zálohe. LibKit nemôže vedieť, že ste ich vymazali zámerne. Vymažte ich znova alebo ťuknite na **{undo}**."]],
+        ["Môžem vrátiť vymazané poznámky?", ["Áno, ak máte staršiu zálohu, v ktorej ešte sú. Otvorte aktuálnu zálohu, prejdite na **{merge}** a pridajte tú staršiu."]]
+      ] },
+      { "id": "editing", "h": "Úpravy", "c": [], "qa": [
+        ["Prečo nevidím zvýraznený text?", ["JW Library ukladá len miesto a farbu zvýraznenia. Text je v publikácii, preto je tu odkaz na web."]],
+        ["Ako vrátim zmenu späť?", ["Ťuknite na **{undo}** toľkokrát, koľkokrát potrebujete. Sekcia **{changes}** ukazuje všetko, čo sa líši od otvoreného súboru, a môžete tam vrátiť jednotlivé položky."]],
+        ["Ako si poznámky vytlačím alebo uložím do Wordu?", ["Otvorte **{more}** a zvoľte **{saveAs}**. Môžete vybrať Word, PDF, Markdown, tabuľku a ďalšie formáty."]],
+        ["Ako bezpečne zdieľať zálohu?", ["Sekcia **{private}** vytvorí kópiu s heslom. Vie tiež vytvoriť kópiu bez vašich textov, čo sa hodí, keď niekoho žiadate o pomoc."]]
+      ] },
+      { "id": "problems", "h": "Keď sa niečo pokazí", "c": [], "qa": [
+        ["Súbor sa neotvorí", ["- Skontrolujte, či sa názov končí na .jwlibrary a či sa súbor stiahol celý.", "- Vytvorte v JW Library zálohu znova a skúste nový súbor.", "- Ak správa hovorí, že záloha je z novšej verzie, LibKit túto verziu zatiaľ nepodporuje."]],
+        ["Záloha je poškodená alebo obsahuje chyby", ["Otvorte **{repair}**. LibKit ukáže, čo našiel, a nič nezmení, kým si nevyberiete."]],
+        ["Karta sa zavrela ešte pred exportom", ["Otvorte LibKit znova v tom istom prehliadači. Ak sa koncept uložil, ťuknite na úvodnej obrazovke na **{continue}**. Zálohy otvorené s heslom koncept nemajú."]],
+        ["Beží pomaly alebo sa míňa pamäť", ["Zálohy s mnohými videami potrebujú veľa pamäte. Zatvorte ostatné karty alebo použite počítač."]]
+      ] },
+      { "id": "safety", "h": "Súkromie a používanie bez internetu", "c": [], "qa": [
+        ["Je to pre moje údaje bezpečné?", ["Súbor sa číta a upravuje len vo vašom prehliadači. Žiadny server ho nedostane. Viac na stránke [„{privacy}“](privacy)."]],
+        ["Ako si to môžem overiť?", ["1. Otvorte túto stránku a vypnite internet.", "2. Otvorte zálohu, niečo zmeňte a exportujte. Všetko funguje.", "3. Alebo v nástrojoch pre vývojárov otvorte kartu Sieť a uvidíte, že váš súbor sa neodosiela."]],
+        ["Môžem aplikáciu používať bez internetu?", ["Áno, po prvej návšteve. Pridajte si LibKit na plochu alebo ho nainštalujte z ponuky prehliadača."]],
+        ["Ako z tohto zariadenia vymažem všetko?", ["Otvorte **{settings}** a zvoľte **{eraseTitle}**. Vašich záložných súborov sa to nedotkne."]]
+      ] },
+      { "id": "keys", "h": "Klávesnica", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Stále potrebujete pomoc?", "c": ["Napíšte nám e-mail. Uveďte, aké zariadenie a prehliadač používate a akú správu vidíte. Neposielajte, prosím, svoju zálohu: obsahuje osobné poznámky.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}

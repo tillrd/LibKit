@@ -1,0 +1,111 @@
+{
+  "ui": {
+    "updated": "Laatst bijgewerkt: {date}",
+    "brief": "In het kort",
+    "contents": "Op deze pagina",
+    "prevails": "Dit is een vertaling voor je gemak. Als die afwijkt van de Engelse versie, geldt de Engelse versie.",
+    "find": "Zoeken in de help",
+    "nothing": "Niets gevonden. Probeer een ander woord.",
+    "keep": "Hoe lang",
+    "tech": "Technische naam",
+    "documents": "Documenten"
+  },
+  "about": {
+    "lead": "LibKit opent een back-up van JW Library en laat alles zien wat erin staat: notities, markeringen, bladwijzers, labels en afspeellijsten. Je kunt ze doorzoeken, wijzigen, samenvoegen en herstellen en daarna een nieuwe back-up bewaren.",
+    "brief": [],
+    "parts": [
+      { "id": "principles", "h": "Wat hier telt", "c": ["- **Je bestand blijft bij jou.** Het wordt op je apparaat geopend en gewijzigd en nooit geüpload.", "- **Het origineel is veilig.** LibKit schrijft nooit naar het bestand dat je hebt geopend. Bij het exporteren ontstaat een nieuw bestand, dat eerst wordt gecontroleerd.", "- **Gratis voor iedereen.** Geen account, geen betaling, geen advertenties."] },
+      { "id": "independent", "h": "Een onafhankelijk project", "c": ["LibKit is niet verbonden aan of goedgekeurd door Jehovah’s Getuigen of JW.ORG. Het bevat geen publicaties en downloadt niets van die site.", "JW Library en JW.ORG zijn namen die toebehoren aan hun eigenaar. Ze worden hier alleen gebruikt om aan te geven met welke bestanden de app werkt."] },
+      { "id": "author", "h": "Maker", "c": ["LibKit is gemaakt door [@tillrd](github). Vragen, fouten en ideeën zijn welkom per e-mail.", "[{help}](help)"] },
+      { "id": "licences", "h": "Licenties", "c": ["LibKit is beschikbaar onder de [PolyForm Shield-licentie](license).", "Het is gemaakt met SQLite, sql.js, fflate, Preact en Next.js. De lijst met publicatietalen komt uit JWLManager (MIT)."] }
+    ]
+  },
+  "privacy": {
+    "lead": "Deze pagina legt uit wat er met je gegevens gebeurt als je LibKit gebruikt: wat op je apparaat blijft, wat onze hostingprovider ontvangt en wat je daaraan kunt doen.",
+    "brief": ["Je back-up wordt alleen op je apparaat geopend en gewijzigd. Hij wordt nooit naar ons of iemand anders gestuurd.", "Er is geen account, geen reclame en geen verkoop van gegevens.", "Bezoeken aan de site worden zonder cookies geteld. Je kunt dit uitzetten."],
+    "parts": [
+      { "id": "who", "h": "Wie verantwoordelijk is", "c": ["LibKit wordt gemaakt en beheerd door [@tillrd](github), op deze pagina “wij” genoemd. Je kunt per e-mail contact met ons opnemen over privacy.", "[{help}](help)"] },
+      { "id": "file", "h": "Je back-up", "c": ["Een back-up kan persoonlijke notities bevatten en kan je geloofsovertuiging onthullen. Daarom werkt LibKit zonder een server die bestanden ontvangt.", "- Het bestand wordt door je browser op je apparaat gelezen, gewijzigd en bewaard.", "- Wij kunnen de inhoud, de naam en de grootte niet zien.", "- Het originele bestand wordt nooit gewijzigd. Bij het exporteren ontstaat een nieuw bestand.", "Als je het nieuwe bestand deelt of in een cloud bewaart, gelden de regels van die dienst."] },
+      { "id": "device", "h": "Wat op je apparaat wordt opgeslagen", "c": ["Om goed te werken bewaart LibKit een paar dingen in je browser: instellingen, bewaarde filters en acties, een concept van de geopende back-up en de bestanden van de app zelf. Wij hebben daar geen toegang toe.", "Het concept bevat een kopie van de back-up en is niet versleuteld. Het wordt verwijderd als je de back-up sluit. Zet op een gedeelde computer **{keepDraft}** uit in de instellingen.", "De volledige lijst staat op de pagina [{cookies}](cookies)."] },
+      { "id": "visits", "h": "Bezoeken tellen", "c": ["We gebruiken Vercel Web Analytics om te weten hoeveel mensen de site bezoeken en welke pagina’s ze openen. Daarbij worden geen cookies gebruikt. Bij elke paginaweergave kan Vercel het volgende ontvangen:", "- het tijdstip en het adres van de pagina, zonder alles na “?” of “#”", "- de site waar je vandaan kwam, als je browser die doorgeeft", "- je locatie bij benadering: land, regio en stad", "- het type apparaat, het besturingssysteem en de browser", "Om bezoekers uit elkaar te houden maakt Vercel uit het verzoek een code en gooit die na 24 uur weg. Volgens Vercel zijn de gegevens niet gekoppeld aan een persoon of een IP-adres.", "Er wordt niets uit je back-up meegestuurd, zelfs niet de naam. Wat je in de editor doet, wordt niet geteld."] },
+      { "id": "hosting", "h": "Hosting", "c": ["De site wordt gehost door Vercel Inc., een bedrijf in de Verenigde Staten. Zoals elke webhost verwerkt Vercel technische gegevens zoals je IP-adres om de pagina’s te leveren en tegen aanvallen te beschermen. Deze gegevens kunnen in de Verenigde Staten en andere landen worden verwerkt.", "Vercel beschrijft dit in zijn [privacybeleid](vercel) en in de [privacy-informatie over Web Analytics](analytics)."] },
+      { "id": "mail", "h": "Als je ons schrijft", "c": ["Als je ons een e-mail schrijft, ontvangen we je adres en de tekst van je bericht. We gebruiken die alleen om je te antwoorden."] },
+      { "id": "reasons", "h": "Waarom we deze gegevens mogen verwerken", "c": ["Waar de wet een rechtsgrond vraagt, zoals de AVG in de Europese Unie, beroepen we ons op ons gerechtvaardigd belang: de site veilig leveren en weten of hij wordt gebruikt. We gebruiken de gegevens niet voor reclame of om profielen op te bouwen, en we nemen geen geautomatiseerde besluiten over jou."] },
+      { "id": "time", "h": "Hoe lang gegevens worden bewaard", "c": ["- **Op je apparaat:** tot je ze wist. Browsers kunnen ze ook zelf verwijderen.", "- **Bezoekstatistieken:** de rapporten die wij zien beslaan tussen een maand en twee jaar, afhankelijk van ons abonnement bij Vercel. Vercel kan de gegevens langer bewaren.", "- **Technische gegevens van de host:** zo lang als het eigen beleid van Vercel aangeeft."] },
+      { "id": "rights", "h": "Je keuzes en rechten", "c": ["- **Niet meetellen.** Zet **{noCount}** aan in de instellingen of op de pagina [{cookies}](cookies).", "- **Lokale gegevens wissen.** Gebruik **{eraseTitle}** in de instellingen.", "- **Vraag het ons.** Afhankelijk van waar je woont, kun je het recht hebben om je gegevens in te zien, te corrigeren of te verwijderen, bezwaar te maken tegen het gebruik ervan en een klacht in te dienen bij een toezichthouder voor gegevensbescherming.", "We houden geen accounts of namen bij, dus meestal kunnen we niet vaststellen welke gegevens van een bezoek van jou zijn."] },
+      { "id": "links", "h": "Links naar andere sites", "c": ["Sommige links leiden naar JW.ORG, GitHub of Vercel. Een link naar JW.ORG bevat het adres van de plaats in de publicatie, maar niet je notities. Nadat je een link hebt geopend, gelden de regels van die site."] },
+      { "id": "children", "h": "Kinderen", "c": ["LibKit vraagt niemand naar een naam, leeftijd of contactgegevens en verzamelt niet bewust persoonsgegevens van kinderen."] },
+      { "id": "changes", "h": "Wijzigingen van deze pagina", "c": ["Als de manier waarop LibKit met gegevens omgaat verandert, werken we deze pagina en de datum bovenaan bij."] }
+    ]
+  },
+  "terms": {
+    "lead": "Deze voorwaarden gelden als je de website en app van LibKit gebruikt. Door LibKit te gebruiken ga je ermee akkoord. Ga je niet akkoord, gebruik het dan niet.",
+    "brief": ["LibKit is gratis en onafhankelijk. Het is geen product van JW.ORG.", "Bewaar altijd een recente back-up die JW Library zelf heeft gemaakt.", "De app wordt geleverd zoals hij is, zonder garantie."],
+    "parts": [
+      { "id": "service", "h": "Wat LibKit doet", "c": ["Met LibKit kun je back-upbestanden van JW Library bekijken, wijzigen, samenvoegen en herstellen. Alles gebeurt in je browser. We slaan je bestanden niet op en kunnen ze niet voor je terughalen."] },
+      { "id": "independent", "h": "Onafhankelijkheid", "c": ["LibKit is niet verbonden aan of goedgekeurd door Jehovah’s Getuigen of JW.ORG. JW Library en JW.ORG zijn namen die toebehoren aan hun eigenaar en worden alleen gebruikt om te beschrijven met welke bestanden de app werkt.", "Voor je gebruik van JW Library en JW.ORG gelden hun eigen voorwaarden."] },
+      { "id": "backups", "h": "Je back-ups", "c": ["Een bestand herstellen vervangt alles in JW Library op dat apparaat. Voordat je een bestand herstelt dat met LibKit is gemaakt:", "1. Maak een nieuwe back-up in JW Library.", "2. Bewaar die op een veilige plek tot je het resultaat hebt gecontroleerd.", "3. Bekijk je wijzigingen in LibKit vóór het exporteren.", "LibKit controleert elk nieuw bestand, maar JW Library kan altijd veranderen, dus we kunnen niet beloven dat elke versie het accepteert."] },
+      { "id": "use", "h": "Eerlijk gebruik", "c": ["Wil je:", "- alleen je eigen back-ups openen of back-ups die je mag openen", "- het auteursrecht op publicaties en media respecteren", "- de site niet aanvallen, overbelasten of verstoren", "- LibKit niet voorstellen als een officieel product van JW.ORG"] },
+      { "id": "content", "h": "Je inhoud", "c": ["Je notities en bestanden blijven van jou. Wij krijgen er geen rechten op en ontvangen ze nooit."] },
+      { "id": "licence", "h": "Licentie", "c": ["De code van LibKit is beschikbaar onder de [PolyForm Shield-licentie](license). Je mag die gebruiken, kopiëren en wijzigen onder de voorwaarden van die licentie. Je mag er geen kopie of andere concurrerende app mee aanbieden, ook niet gratis. Andere onderdelen hebben hun eigen licenties, vermeld op de pagina [{about}](about)."] },
+      { "id": "warranty", "h": "Geen garantie", "c": ["LibKit wordt geleverd “zoals het is” en “zoals beschikbaar”, zonder enige garantie. We beloven niet dat het altijd werkt, vrij van fouten is of geschikt is voor een bepaald doel."] },
+      { "id": "liability", "h": "Aansprakelijkheid", "c": ["Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor verloren gegevens of andere schade door het gebruik van LibKit of doordat je het niet kunt gebruiken.", "Niets in deze voorwaarden beperkt rechten of aansprakelijkheid die volgens de wet niet mogen worden beperkt, waaronder je rechten als consument."] },
+      { "id": "changes", "h": "Wijzigingen", "c": ["We kunnen LibKit wijzigen, tijdelijk stopzetten of niet langer aanbieden. We kunnen ook deze voorwaarden bijwerken. De nieuwe versie geldt vanaf de datum bovenaan deze pagina."] },
+      { "id": "contact", "h": "Contact", "c": ["Vragen over deze voorwaarden kun je per e-mail sturen. De pagina [{privacy}](privacy) legt uit hoe er met gegevens wordt omgegaan.", "[{help}](help)"] }
+    ]
+  },
+  "cookies": {
+    "lead": "LibKit gebruikt geen cookies. Het bewaart wel een paar dingen in de eigen opslag van je browser, zodat de app werkt. Deze pagina somt ze allemaal op.",
+    "brief": ["Geen cookies voor reclame, tracking of statistieken.", "Wat wordt opgeslagen blijft op je apparaat en wordt niet naar ons gestuurd.", "Je kunt alles op elk moment wissen."],
+    "parts": [
+      { "id": "difference", "h": "Cookies en opslag", "c": ["Een cookie is een klein gegeven dat de browser bij elk verzoek naar een site meestuurt. Browseropslag is anders: de inhoud blijft op het apparaat en alleen de app op deze site kan die lezen.", "LibKit gebruikt alleen opslag, en alleen voor dingen die je zelf gebruikt. Daarom zie je hier geen cookiemelding."] },
+      { "id": "list", "h": "Wat wordt opgeslagen", "c": [], "rows": [
+        ["Instellingen", "Onthoudt de taal, het thema en of er een concept wordt bewaard en je bezoeken worden geteld.", "Tot je ze wist", "localStorage: bs.lang, bs.theme, bs.draft, bs.nocount"],
+        ["Bewaarde filters en acties", "Houdt de filters en acties vast die je zelf hebt gemaakt en benoemd.", "Tot je ze verwijdert", "localStorage: bs.smart, bs.scripts"],
+        ["Concept", "Bevat een kopie van de geopende back-up met je wijzigingen, zodat er bij een gesloten tabblad niets verloren gaat.", "Tot je de back-up sluit of het concept verwijdert", "IndexedDB: backup-studio"],
+        ["Bestanden van de app", "Zorgen dat LibKit snel start en zonder internet werkt. Er staat niets over jou in.", "Tot de volgende versie", "Cache Storage: app-…"]
+      ] },
+      { "id": "visits", "h": "Bezoeken tellen", "c": ["Vercel Web Analytics telt bezoeken zonder cookies. De pagina [{privacy}](privacy) legt uit wat het ontvangt. Wil je in deze browser niet meegeteld worden, zet dan deze schakelaar aan:"], "add": "count" },
+      { "id": "erase", "h": "Alles wissen", "c": ["Open **{settings}** en kies **{eraseTitle}**. Je kunt de gegevens van deze site ook wissen in de instellingen van je browser.", "Daarmee vervalt ook de keuze om niet meegeteld te worden. Je back-upbestanden blijven ongemoeid."], "add": "erase" },
+      { "id": "others", "h": "Andere sites", "c": ["Links leiden naar JW.ORG, GitHub en Vercel. Die sites kunnen hun eigen cookies gebruiken."] }
+    ]
+  },
+  "help": {
+    "lead": "Alles wat je nodig hebt om een back-up te openen, te wijzigen en terug te zetten in JW Library.",
+    "brief": [],
+    "parts": [
+      { "id": "start", "h": "Zo werkt het", "c": ["1. Maak in JW Library een back-up en bewaar het bestand.", "2. Tik hier op **{openBackup}** en kies het bestand.", "3. Wijzig wat je wilt. Elke stap kun je ongedaan maken.", "4. Tik op **{export}** en bewaar het nieuwe bestand.", "5. Herstel het nieuwe bestand in JW Library."], "add": "demo" },
+      { "id": "files", "h": "Back-upbestanden", "c": [], "qa": [
+        ["Waar vind ik het back-upbestand?", ["Open in JW Library Persoonlijke studie, dan het menu, dan Back-up en herstel, en kies Maak een back-up. Bewaar het bestand of stuur het naar jezelf. De naam eindigt op .jwlibrary."]],
+        ["Hoe zet ik het nieuwe bestand terug in JW Library?", ["1. Maak eerst een nieuwe back-up in JW Library, zodat je altijd terug kunt.", "2. Open Persoonlijke studie, dan het menu, dan Back-up en herstel.", "3. Kies Herstel en selecteer het nieuwe bestand.", "Herstellen vervangt alles wat je op dat apparaat in JW Library hebt."]],
+        ["Accepteert JW Library het nieuwe bestand?", ["Het bestand houdt dezelfde indeling en versie en wordt vóór het bewaren gecontroleerd. Maar JW Library kan altijd veranderen, dus bewaar altijd een recente back-up die JW Library zelf heeft gemaakt."]],
+        ["Wordt mijn originele bestand gewijzigd?", ["Nee. LibKit leest het alleen. Bij het exporteren ontstaat een nieuw bestand."]]
+      ] },
+      { "id": "devices", "h": "Meerdere apparaten", "c": [], "qa": [
+        ["Hoe voeg ik notities van twee apparaten samen?", ["1. Maak op elk apparaat een back-up.", "2. Open er één hier.", "3. Ga naar **{merge}**, tik op **{addBackups}** en kies de andere.", "4. Controleer wat wordt overgenomen en voeg samen.", "5. Exporteer het nieuwe bestand en herstel het op beide apparaten."]],
+        ["Waarom kwamen verwijderde notities terug na het samenvoegen?", ["Ze stonden nog in de andere back-up. LibKit kan niet weten dat je ze met opzet hebt verwijderd. Verwijder ze opnieuw of tik op **{undo}**."]],
+        ["Kan ik verwijderde notities terughalen?", ["Ja, als je een oudere back-up hebt waarin ze nog staan. Open je huidige back-up, ga naar **{merge}** en voeg de oudere toe."]]
+      ] },
+      { "id": "editing", "h": "Bewerken", "c": [], "qa": [
+        ["Waarom zie ik de gemarkeerde tekst niet?", ["JW Library bewaart alleen de plaats en kleur van een markering. De tekst staat in de publicatie, daarom is er een link naar de site."]],
+        ["Hoe maak ik een wijziging ongedaan?", ["Tik zo vaak als nodig op **{undo}**. Het onderdeel **{changes}** laat alles zien wat afwijkt van het bestand dat je hebt geopend, en daar kun je losse items terugzetten."]],
+        ["Hoe druk ik mijn notities af of bewaar ik ze voor Word?", ["Open **{more}** en kies **{saveAs}**. Je kunt kiezen uit Word, PDF, Markdown, een tabel en andere indelingen."]],
+        ["Hoe deel ik een back-up veilig?", ["Het onderdeel **{private}** maakt een kopie met een wachtwoord. Het kan ook een kopie zonder je teksten maken, wat handig is als je iemand om hulp vraagt."]]
+      ] },
+      { "id": "problems", "h": "Als er iets misgaat", "c": [], "qa": [
+        ["Het bestand gaat niet open", ["- Controleer of de naam op .jwlibrary eindigt en of het bestand helemaal is gedownload.", "- Maak de back-up opnieuw in JW Library en probeer het nieuwe bestand.", "- Als de melding zegt dat de back-up van een nieuwere versie komt, ondersteunt LibKit die versie nog niet."]],
+        ["De back-up is beschadigd of bevat fouten", ["Open **{repair}**. LibKit laat zien wat het heeft gevonden en wijzigt niets voordat je kiest."]],
+        ["Het tabblad ging dicht voordat ik had geëxporteerd", ["Open LibKit opnieuw in dezelfde browser. Als er een concept is bewaard, tik dan op het startscherm op **{continue}**. Back-ups die met een wachtwoord zijn geopend, hebben geen concept."]],
+        ["Het is traag of het geheugen raakt vol", ["Back-ups met veel video’s vragen veel geheugen. Sluit andere tabbladen of gebruik een computer."]]
+      ] },
+      { "id": "safety", "h": "Privacy en offline gebruik", "c": [], "qa": [
+        ["Is het veilig voor mijn gegevens?", ["Het bestand wordt alleen in je browser gelezen en gewijzigd. Er is geen server die het ontvangt. Meer op de pagina [{privacy}](privacy)."]],
+        ["Hoe kan ik dat zelf controleren?", ["1. Open deze pagina en zet internet uit.", "2. Open je back-up, wijzig iets en exporteer. Alles werkt.", "3. Of open het tabblad Netwerk in de ontwikkelaarstools van de browser en zie dat je bestand niet wordt verstuurd."]],
+        ["Kan ik het zonder internet gebruiken?", ["Ja, na het eerste bezoek. Zet LibKit op je beginscherm of installeer het via het browsermenu."]],
+        ["Hoe wis ik alles van dit apparaat?", ["Open **{settings}** en kies **{eraseTitle}**. Je back-upbestanden blijven ongemoeid."]]
+      ] },
+      { "id": "keys", "h": "Toetsenbord", "c": [], "add": "keys" },
+      { "id": "contact", "h": "Nog hulp nodig?", "c": ["Schrijf ons een e-mail. Vermeld welk apparaat en welke browser je gebruikt en welke melding je ziet. Stuur je back-up niet mee: die bevat persoonlijke notities.", "[{writeMail}](mail) [@tillrd](github)"] }
+    ]
+  }
+}
