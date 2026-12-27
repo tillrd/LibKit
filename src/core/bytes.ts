@@ -92,10 +92,12 @@ export function time(s: string | null | undefined): number {
   return isNaN(n) ? 0 : n;
 }
 
-/** Year and month of a moment, such as 2024-03, in the time zone of this device. */
-export function month(s: string | null | undefined): string | null {
+/** The day of a moment, such as 2024-03-09, in the time zone of this device. */
+export function day(s: string | null | undefined): string | null {
   const n = time(s), d = new Date(n), y = d.getFullYear();
-  return n > 0 && y < 10000 ? y + '-' + ('0' + (d.getMonth() + 1)).slice(-2) : null;
+  return n > 0 && y < 10000 ? y + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2) : null;
 }
+/** Year and month, such as 2024-03. */
+export function month(s: string | null | undefined): string | null { const d = day(s); return d && d.slice(0, -3); }
 
 export const nowIso = (): string => new Date().toISOString().slice(0, 19) + 'Z';

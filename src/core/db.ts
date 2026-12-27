@@ -2,7 +2,7 @@
 // Undo uses temporary triggers that write inverse SQL, so it covers every edit, bulk ones included,
 // and never reaches the exported file.
 import type { SqlJsStatic, Database } from 'sql.js';
-import { fold, month, time, type Bytes } from './bytes';
+import { day, fold, month, time, type Bytes } from './bytes';
 
 export type Row = Record<string, any>;
 type Val = string | number | null | Uint8Array;
@@ -30,6 +30,7 @@ export class Db {
     this.raw.create_function('fold', (s: unknown) => fold(s));
     this.raw.create_function('has', (s: unknown, needle: string) => (fold(s).indexOf(needle) < 0 ? 0 : 1));
     this.raw.create_function('ms', (s: string) => time(s));
+    this.raw.create_function('day', (s: string) => day(s));
     this.raw.create_function('month', (s: string) => month(s));
     if (track && bytes) this.track();
   }

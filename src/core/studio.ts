@@ -9,6 +9,7 @@ import { Repair, similar } from './repair';
 import { compare, filterItems, take, type Item, type ItemFilter, type Policy } from './sync';
 import { exportData, importNotes, parseNotes, type ExportArgs, type NewNote } from './convert';
 import { anonymous, isLocked, lock, unlock } from './secret';
+import { share, sharedTags } from './share';
 import { demo, type DemoText } from './demo';
 import { blobBytes, time, type Bytes } from './bytes';
 import { entryBytes, type Entry } from './zip';
@@ -89,7 +90,7 @@ export class Studio {
   do_close() { if (this.b) this.b.db.close(); this.b = null; this.others.forEach((o) => o.b.db.close()); this.others = []; this.own = null; this.base = 0; this.kept = -1; this.incoming = []; this.report = null; this.secret = false; }
   do_info() {
     const b = this.cur;
-    return { name: b.fileName, device: b.device, date: b.date, schema: b.schema, size: b.source ? b.source.size : 0, counts: this.q.counts() };
+    return { name: b.fileName, part: b.part, device: b.device, date: b.date, schema: b.schema, size: b.source ? b.source.size : 0, counts: this.q.counts() };
   }
   do_page(a: { kind: Kind; filter: Filter; offset: number; limit: number }) { return this.q.page(a.kind, a.filter || {}, a.offset || 0, a.limit || 100); }
   do_ids(a: { kind: Kind } & Sel) { return this.q.resolve(a.kind, a); }
@@ -152,18 +153,18 @@ export class Studio {
       // The same database was added twice. An edited copy is no longer the same as its file.
       const e = steps ? null : b.baseDb, k = e ? e.crc + '|' + e.size : '', same = (k && seen[k]) || '';
       if (k && !same && !steps) seen[k] = name;
-      return { id, name, same, lost, device: b.device, date: b.date, made: b.made, schema: b.schema, size: b.source ? b.source.size : 0, counts: new Query(b).counts() };
+      return { id, name, same, lost, part: b.part, device: b.device, date: b.date, made: b.made, schema: b.schema, size: b.source ? b.source.size : 0, counts: new Query(b).counts() };
     };
     const current = one(0, this.cur, this.cur.fileName, now.steps, now.lost);
     return { current, drafts: !this.secret, list: this.others.map((o) => one(o.id, o.b, o.name, this.steps(o), this.lost(o))).sort((x, y) => y.date - x.date) };
   }
-  /** Makes another added backup the main one, each keeps its edits and its undo steps. Without an id: the newest format, then the latest changes, and only before the first edit. */
+  /** Makes another added backup the main one, each keeps its edits and its undo steps. Without an id: the newest format, then the latest changes, and only before the first edit. A file with shared notes is never chosen while there is a whole backup. */
   do_main(a: { id?: number }) {
     const was = this.cur, now = this.state()!;
     if (!a.id && now.steps) throw fail('mainEdited');
     let o: Other | undefined;
     if (a.id) o = this.other(a.id);
-    else for (const x of this.others) { const y = o ? o.b : was; if (x.b.schema > y.schema || (x.b.schema === y.schema && x.b.date > y.date)) o = x; }
+    else for (const x of this.others) { const y = o ? o.b : was; if (x.b.part !== y.part ? y.part : x.b.schema > y.schema || (x.b.schema === y.schema && x.b.date > y.date)) o = x; }
     if (o) {
       const b = o.b;
       b.db.track(); b.db.rev = Math.max(b.db.rev, was.db.rev) + 1;
@@ -266,6 +267,12 @@ export class Studio {
   // Files out and in
   async do_save(a: { password?: string }) { const r = await this.cur.save(this.SQL); return a.password ? { ...r, blob: await lock(r.blob, a.password), name: r.name.replace(/\.jwlibrary$/, '') + '.locked' } : r; }
   do_anonymous() { return anonymous(this.SQL, this.cur); }
+  do_shareInfo(a: Sel) { const ids = this.q.resolve('notes', a); return { notes: ids.length, tags: sharedTags(this.cur.db, ids) }; }
+  /** A file with the chosen notes only. The backup itself stays as it is. */
+  async do_share(a: Sel & { tags?: number[]; name?: string; password?: string }) {
+    const r = await share(this.SQL, this.cur, this.q.resolve('notes', a), a.tags || [], a.name || 'LibKit notes');
+    return a.password ? { ...r, blob: await lock(r.blob, a.password), name: r.name.replace(/\.jwlibrary$/, '') + '.locked' } : r;
+  }
   do_export(a: ExportArgs) { return exportData(this.cur, this.q, a); }
   async do_importRead(a: { files: { name: string; file: Blob }[] }) {
     this.cur; this.incoming = [];

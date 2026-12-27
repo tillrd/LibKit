@@ -10,6 +10,8 @@ export interface Filter {
   books?: number[];
   /** A year or a month, 2024 or 2024-03: notes by the day they were created, the rest by the issue of the magazine. */
   when?: string;
+  /** First and last day on which a note was created, such as 2024-03-09. Both days are included. */
+  since?: string; until?: string;
   only?: 'untagged' | 'empty' | 'untitled' | 'attached' | 'free' | 'withNote';
   sort?: 'new' | 'old' | 'place' | 'title' | 'created';
   ids?: number[];
@@ -70,6 +72,8 @@ export class Query {
       loc();
       if (f.tag != null) add('EXISTS(SELECT 1 FROM TagMap t WHERE t.NoteId=n.NoteId AND t.TagId=?)', f.tag);
       if (f.color != null) add('u.ColorIndex=?', f.color);
+      if (f.since) add('day(n.Created)>=?', f.since);
+      if (f.until) add('day(n.Created)<=?', f.until);
       if (f.year) add('substr(n.Created,1,4)=?', String(f.year));
       if (f.only === 'untagged') add('NOT EXISTS(SELECT 1 FROM TagMap t WHERE t.NoteId=n.NoteId)');
       if (f.only === 'empty') add("trim(ifnull(n.Title,''))='' AND trim(ifnull(n.Content,''))=''");

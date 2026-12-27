@@ -34,13 +34,12 @@ export async function unlock(file: Blob, password: string): Promise<Blob> {
   try { return new Blob([await crypto.subtle.decrypt({ name: 'AES-GCM', iv: head.slice(28, 40), additionalData: head }, k, b.subarray(40))]); } catch { throw fail('badPassword'); }
 }
 
-/** A copy that keeps structure, places, colours and dates but none of the user's words, files or device name. */
-export async function anonymous(SQL: SqlJsStatic, b: Backup) {
-  const db = new Db(SQL, b.db.snapshot(), false), usual = new Db(SQL, null, false), name = (n: string) => '"' + n.replace(/"/g, '""') + '"';
+/** Removes tables that this app does not know and masks unknown columns: they could hold anything. */
+export function strip(SQL: SqlJsStatic, db: Db) {
+  const usual = new Db(SQL, null, false), name = (n: string) => '"' + n.replace(/"/g, '""') + '"';
   try {
     // Letters become x so that lengths and layout stay realistic. Vowel signs of Hindi, Hebrew and others are marks, not letters.
     db.raw.create_function('mask', (s: unknown) => (s == null ? null : String(s).replace(/\p{M}/gu, '').replace(/[\p{L}\p{N}]/gu, 'x')));
-    // Tables and columns that this app does not know could hold anything.
     usual.raw.exec(schemaSql());
     const known = usual.tables();
     for (const t of db.tables()) {
@@ -49,6 +48,14 @@ export async function anonymous(SQL: SqlJsStatic, b: Backup) {
       const cols = usual.columns(t).concat('Specialty', 'Edition');
       for (const c of db.columns(t)) if (cols.indexOf(c) < 0) db.raw.exec(`UPDATE ${name(t)} SET ${name(c)}=mask(${name(c)}) WHERE typeof(${name(c)}) IN ('text','blob')`);
     }
+  } finally { usual.close(); }
+}
+
+/** A copy that keeps structure, places, colours and dates but none of the user's words, files or device name. */
+export async function anonymous(SQL: SqlJsStatic, b: Backup) {
+  const db = new Db(SQL, b.db.snapshot(), false);
+  try {
+    strip(SQL, db);
     db.raw.exec(`UPDATE Note SET Title=mask(Title),Content=mask(Content);
       UPDATE InputField SET Value=mask(Value) WHERE Value NOT IN ('0','1');
       UPDATE Bookmark SET Title=mask(Title),Snippet=mask(Snippet);
@@ -64,5 +71,5 @@ export async function anonymous(SQL: SqlJsStatic, b: Backup) {
       CREATE TEMP TABLE g AS SELECT PlaylistItemId id FROM PlaylistItemIndependentMediaMap;
       DELETE FROM PlaylistItemIndependentMediaMap; DELETE FROM PlaylistItem WHERE PlaylistItemId IN (SELECT id FROM temp.g); DELETE FROM IndependentMedia`);
     return await b.save(SQL, { db: db.snapshot(), device: 'device', clean: true });
-  } finally { db.close(); usual.close(); }
+  } finally { db.close(); }
 }

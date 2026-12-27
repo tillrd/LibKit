@@ -12,6 +12,9 @@ export interface Manifest {
   [k: string]: unknown;
 }
 
+/** Stands in the place of the device name in files with shared notes. JW Library shows such a name but gives it no meaning. */
+export const SHARED = 'LibKit notes';
+
 export const MIN_SCHEMA = 13, MAX_SCHEMA = 16;
 const NEED = ['BlockRange', 'Bookmark', 'InputField', 'Location', 'Note', 'Tag', 'TagMap', 'UserMark'];
 
@@ -80,6 +83,8 @@ export class Backup {
   get dbName(): string { return (this.manifest.userDataBackup && this.manifest.userDataBackup.databaseName) || 'userData.db'; }
   get schema(): number { return this.db.val('PRAGMA main.user_version'); }
   get device(): string { return (this.manifest.userDataBackup && this.manifest.userDataBackup.deviceName) || ''; }
+  /** Only notes that someone shared, not a whole backup. */
+  get part(): boolean { return this.device === SHARED; }
   get date(): number { return time(this.db.val('SELECT LastModified FROM LastModified LIMIT 1') || this.manifest.creationDate); }
 
   /** When the backup file was made. The date above is the last change inside it. */
@@ -88,7 +93,7 @@ export class Backup {
   async original(SQL: SqlJsStatic): Promise<Db> { return new Db(SQL, await entryBytes(this.baseDb!), false); }
 
   /** Builds a backup file and opens it again to prove that it is readable. A clean one leaves out everything the app does not know. */
-  async save(SQL: SqlJsStatic, opts: { db?: Bytes; device?: string; clean?: boolean } = {}): Promise<{ blob: Blob; name: string; hash: string }> {
+  async save(SQL: SqlJsStatic, opts: { db?: Bytes; device?: string; clean?: boolean; name?: string } = {}): Promise<{ blob: Blob; name: string; hash: string }> {
     if (!opts.db) {
       const broken = this.db.all('PRAGMA main.foreign_key_check');
       if (broken.length) throw fail('brokenLinks', String(broken.length));
@@ -111,7 +116,8 @@ export class Backup {
     const now = nowIso();
     const device = opts.device == null ? u.deviceName || 'device' : opts.device;
     const d = new Date(), day = `${d.getFullYear()}-${('0' + (d.getMonth() + 1)).slice(-2)}-${('0' + d.getDate()).slice(-2)}`;
-    const name = `UserdataBackup_${day}_${device.replace(/[^\p{L}\p{N} _.-]/gu, '').trim() || 'device'}.jwlibrary`;
+    const safe = (s: string) => s.replace(/[^\p{L}\p{M}\p{N} _.,（），、،-]/gu, '').trim();
+    const name = opts.name ? `${safe(opts.name) || 'LibKit'} ${day}.jwlibrary` : `UserdataBackup_${day}_${safe(device) || 'device'}.jwlibrary`;
     // Dates keep the notation the app used in this file, e.g. +0000 on iOS and Z elsewhere.
     const like = (sample: string | undefined, iso: string) => (/\+0000$/.test(sample || '') ? iso.replace(/(\.\d+)?Z$/, '+0000') : iso);
     const manifest: Manifest = {
