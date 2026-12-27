@@ -314,3 +314,11 @@ test('statistics add up', async () => {
   const y = await s.call('stats'); assert.equal(y.top.find((r) => r.v === 'мороженое').n, 900); assert.ok(!y.top.some((r) => r.v === 'который'));
   await s.call('notesDelete', { filter: {} }); const z = await s.call('stats'); assert.equal(z.busiest, null); assert.equal(z.longest, null); assert.equal(z.months.length, 0);
 });
+
+test('joint merge: an item that stands in a playlist twice comes over twice', async () => {
+  const d = await open(), db = d.b.db, q = "SELECT t.Name||'/'||p.Label FROM TagMap m JOIN Tag t USING(TagId) JOIN PlaylistItem p USING(PlaylistItemId) ORDER BY m.Position";
+  db.raw.exec("UPDATE Tag SET Name='A#B' WHERE Type=2"); const x = db.one('SELECT TagId t,PlaylistItemId p FROM TagMap WHERE PlaylistItemId IS NOT NULL'); db.run('INSERT INTO TagMap(PlaylistItemId,TagId,Position) VALUES(?,?,99)', [x.p, x.t]);
+  const file = await d.call('save'), s = await open(); await s.call('tagsDelete', { ids: s.b.db.col('SELECT TagId FROM Tag WHERE Type=2') });
+  await addAll(s, [file]); await s.call('mergeAll'); assert.deepEqual(s.b.db.col(q), db.col(q)); assert.equal(s.b.db.col(q).length, 3);
+  await s.call('mergeAll'); assert.equal(s.b.db.col(q).length, 3); await reopen(await s.call('save'));
+});

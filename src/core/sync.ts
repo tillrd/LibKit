@@ -64,8 +64,8 @@ export function compare(here: Backup, other: Db, otherHasPlaylists: boolean, sam
       push({ kind: 'mark', key: g, state: 'diff', a: a.id, b: b.id, title: '', color: a.color, colorThere: b.color, loc: pickLoc(a) });
     }
     // Small tables are compared in memory.
-    const both = (kind: ItemKind, sql: (s: string) => string, view: (r: Row) => string) => {
-      const side = (s: string) => { const m: { [k: string]: Row } = Object.create(null); for (const r of db.all(sql(s))) m[r.key] = r; return m; };
+    const both = (kind: ItemKind, sql: (s: string) => string, view: (r: Row) => string, many = false) => {
+      const side = (s: string) => { const m: { [k: string]: Row } = Object.create(null); for (const r of db.all(sql(s))) { let k = r.key; for (let n = 2; many && m[k]; n++) k = r.key + '\x01' + n; m[k] = r; } return m; };
       const A = side('main'), B = side('src');
       for (const k in A) {
         const a = A[k], b = B[k];
@@ -79,7 +79,7 @@ export function compare(here: Backup, other: Db, otherHasPlaylists: boolean, sam
     both('tag', (s) => `SELECT TagId id,Type||'#'||Name key,Name title FROM ${s}.Tag`, () => '');
     if (otherHasPlaylists && here.hasPlaylists()) {
       both('playlist', (s) => `SELECT p.PlaylistItemId id,g.Name||'#'||p.Label||'#'||ifnull(p.StartTrimOffsetTicks,'')||'#'||ifnull(p.EndTrimOffsetTicks,'')||'#'||ifnull((SELECT i.Hash FROM ${s}.PlaylistItemIndependentMediaMap x JOIN ${s}.IndependentMedia i ON i.IndependentMediaId=x.IndependentMediaId WHERE x.PlaylistItemId=p.PlaylistItemId LIMIT 1),'')||'#'||ifnull((SELECT ${lk('l')} FROM ${s}.PlaylistItemLocationMap x JOIN ${s}.Location l ON l.LocationId=x.LocationId WHERE x.PlaylistItemId=p.PlaylistItemId LIMIT 1),'') key,
-        p.Label title,g.Name list,p.EndAction e FROM ${s}.TagMap m JOIN ${s}.PlaylistItem p ON p.PlaylistItemId=m.PlaylistItemId JOIN ${s}.Tag g ON g.TagId=m.TagId`, (r) => r.list);
+        p.Label title,g.Name list,p.EndAction e FROM ${s}.TagMap m JOIN ${s}.PlaylistItem p ON p.PlaylistItemId=m.PlaylistItemId JOIN ${s}.Tag g ON g.TagId=m.TagId ORDER BY m.TagId,m.Position`, (r) => r.list, true); // the same item may stand in a list more than once
     }
   });
   return out;
@@ -238,7 +238,7 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
         for (const v of db.all('SELECT * FROM src.PlaylistItemMarkerBibleVerseMap WHERE PlaylistItemMarkerId=?', [m.PlaylistItemMarkerId])) db.run('INSERT INTO main.PlaylistItemMarkerBibleVerseMap VALUES(?,?)', [k, v.VerseId]);
         for (const v of db.all('SELECT * FROM src.PlaylistItemMarkerParagraphMap WHERE PlaylistItemMarkerId=?', [m.PlaylistItemMarkerId])) db.run('INSERT INTO main.PlaylistItemMarkerParagraphMap(PlaylistItemMarkerId,MepsDocumentId,ParagraphIndex,MarkerIndexWithinParagraph) VALUES(?,?,?,?)', [k, v.MepsDocumentId, v.ParagraphIndex, v.MarkerIndexWithinParagraph]);
       }
-      ops.tagOn(ops.tagId(2, x.key.split('#')[0]), 'PlaylistItemId', id); res.added++;
+      ops.tagOn(ops.tagId(2, x.there!), 'PlaylistItemId', id); res.added++;
     }
     if (label === 'merge' && policy !== 'restore') db.run('UPDATE main.LastModified SET LastModified=?', [nowIso()]);
     return res;
