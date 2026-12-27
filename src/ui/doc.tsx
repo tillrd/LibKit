@@ -6,7 +6,7 @@ export const isDoc = (name: string) => DOCS.indexOf(name) >= 0;
 export const GUIDES = ['open-jwlibrary-file', 'merge-jw-library-backups', 'restore-deleted-notes', 'export-notes'];
 export const isGuide = (name: string) => GUIDES.indexOf(name) >= 0;
 /** Changes together with the text of the privacy, terms and cookies pages. */
-export const UPDATED = '2026-12-26';
+export const UPDATED = '2026-12-27';
 const DATED = ['privacy', 'terms', 'cookies'];
 const OUT: { [k: string]: string } = { github: 'https://github.com/tillrd', license: 'https://polyformproject.org/licenses/shield/1.0.0', vercel: 'https://vercel.com/legal/privacy-policy', analytics: 'https://vercel.com/docs/analytics/privacy-policy' };
 

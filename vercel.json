@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
+  "installCommand": "env -u npm_config_cache_dir npm install",
+  "buildCommand": "env -u npm_config_cache_dir npm run build",
   "cleanUrls": true,
   "headers": [
     { "source": "/(.*)", "headers": [

@@ -44,10 +44,13 @@
     if (want !== 'en') ask('lang/' + want);
     if (location.hash.slice(0, 2) !== '#/') ask('docs/' + want); // The long texts of the start page and the pages about the app
   })();
-  // Visit counting gets the plain page address only, without the part after #, and nothing at all when the person has turned it off.
+  // Visit counting and speed measurement get the plain page address only, without the part after #, and nothing at all when the person has turned it off.
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  window.va('beforeSend', function (e) {
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  function plain(e) {
     try { if (localStorage.getItem('bs.nocount') === 'true') return null; } catch (x) {}
     return { type: e.type, url: e.url.split(/[?#]/)[0] };
-  });
+  }
+  window.va('beforeSend', plain);
+  window.si('beforeSend', plain);
 })();

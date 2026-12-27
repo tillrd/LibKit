@@ -47,6 +47,8 @@ export default class Doc extends Document<{ lang: string; missing: boolean; guid
           {plain ? null : <script defer src="/engine/app.js" />}
           {dev ? <script dangerouslySetInnerHTML={{ __html: reload() }} /> : null}
           {process.env.VERCEL_ENV === 'production' && !missing ? <script defer src="/_vercel/insights/script.js" /> : null}
+          {/* Speed Insights as a plain script: the component of @vercel/speed-insights needs the Next.js client, which these pages do not load. */}
+          {process.env.VERCEL_ENV === 'production' && !missing ? <script defer src="/_vercel/speed-insights/script.js" /> : null}
         </body>
       </Html>
     );

@@ -204,7 +204,9 @@ step('pages about the app: own addresses, soft movement, the file stays open', a
 });
 
 step('visits: the address without its end, nothing after opting out', async () => {
-  const p = await page(), send = () => p.evaluate(() => window.vaq.filter((x) => x[0] === 'beforeSend')[0][1]({ type: 'pageview', url: 'https://x.test/ru/privacy?a=1#/notes/5' }));
+  const p = await page(), ask = (queue, type) => p.evaluate(([q, type]) => window[q].filter((x) => x[0] === 'beforeSend')[0][1]({ type, url: 'https://x.test/ru/privacy?a=1#/notes/5' }), [queue, type]);
+  // Web Analytics reads the queue vaq, Speed Insights reads siq. Both must give the same answer.
+  const send = async () => { const visit = await ask('vaq', 'pageview'), speed = await ask('siq', 'vital'); assert.equal(visit && visit.url, speed && speed.url); return visit; };
   assert.deepEqual(await send(), { type: 'pageview', url: 'https://x.test/ru/privacy' });
   await p.locator('.site a[data-doc=cookies]').click(); await p.locator('.doc .switch input').check(); assert.equal(await send(), null);
   await p.reload(); await p.waitForSelector('.doc .switch input:checked'); assert.equal(await send(), null); assert.equal((await p.context().cookies()).length, 0); await p.context().close();
