@@ -396,7 +396,6 @@
  "askCount": "允许本应用统计访问量和速度吗？",
  "allow": "允许",
  "refuse": "不允许",
- "madeBy": "作者：{name}",
  "writeMail": "写邮件",
  "mailHint": "如果邮件应用没有打开，请复制此地址并写信到该地址。",
  "copyAddress": "复制地址",

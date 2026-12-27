@@ -396,7 +396,6 @@
  "askCount": "Môže aplikácia merať návštevy a rýchlosť?",
  "allow": "Povoliť",
  "refuse": "Nie",
- "madeBy": "Autor: {name}",
  "writeMail": "Napísať e-mail",
  "mailHint": "Ak sa poštová aplikácia neotvorila, skopírujte túto adresu a napíšte na ňu.",
  "copyAddress": "Kopírovať adresu",

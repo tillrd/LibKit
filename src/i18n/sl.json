@@ -396,7 +396,6 @@
  "askCount": "Ali sme aplikacija meriti obiske in hitrost?",
  "allow": "Dovoli",
  "refuse": "Ne",
- "madeBy": "Avtor: {name}",
  "writeMail": "Napišite e-pošto",
  "mailHint": "Če se poštna aplikacija ni odprla, kopirajte ta naslov in pišite nanj.",
  "copyAddress": "Kopiraj naslov",

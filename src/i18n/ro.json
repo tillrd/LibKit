@@ -396,7 +396,6 @@
  "askCount": "Poate aplicația să măsoare vizitele și viteza?",
  "allow": "Permit",
  "refuse": "Nu",
- "madeBy": "Autor: {name}",
  "writeMail": "Scrieți un e-mail",
  "mailHint": "Dacă aplicația de e-mail nu s-a deschis, copiați această adresă și scrieți la ea.",
  "copyAddress": "Copiază adresa",

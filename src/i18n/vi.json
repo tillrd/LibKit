@@ -396,7 +396,6 @@
  "askCount": "Cho phép ứng dụng đo lượt truy cập và tốc độ?",
  "allow": "Cho phép",
  "refuse": "Không",
- "madeBy": "Tác giả: {name}",
  "writeMail": "Viết email",
  "mailHint": "Nếu ứng dụng thư không mở, hãy sao chép địa chỉ này và viết thư đến đó.",
  "copyAddress": "Sao chép địa chỉ",

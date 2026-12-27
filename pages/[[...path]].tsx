@@ -19,7 +19,7 @@ export const getStaticProps = ({ params }: { params: { path?: string[] } }) => {
   const path = params.path || [], own = (x: string) => isDoc(x) || isGuide(x), name = path.filter(own)[0] || '', lang = path.filter((x) => !own(x))[0] || 'en', d = read(lang), t: Words = {}, docs = read(lang, 'docs');
   const book = withGuides().includes(lang) ? read(lang, 'guides') : null, guides: GuideList | null = book && { h: book.ui.guides, list: GUIDES.map((g) => [g, book[g].title]) }, page = isGuide(name) ? book[name] : docs[name];
   // Only the words that this page shows
-  const keys = ['app', 'appKind', 'heroTitle', 'heroText', 'openBackup', 'dropHere', 'pickMany', 'tryDemo', 'fact1', 'fact2', 'fact3', 'unofficial', 'madeBy', 'back', 'commands', 'export', 'undo', 'redo', 'search', ...DOCS];
+  const keys = ['app', 'appKind', 'heroTitle', 'heroText', 'openBackup', 'dropHere', 'pickMany', 'tryDemo', 'fact1', 'fact2', 'fact3', 'unofficial', 'back', 'commands', 'export', 'undo', 'redo', 'search', ...DOCS];
   for (const m of JSON.stringify(name ? page : docs.help).matchAll(/\{(\w+)\}/g)) keys.push(m[1]);
   for (const k of keys) t[k] = d[k];
   const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
@@ -29,7 +29,6 @@ export const getStaticProps = ({ params }: { params: { path?: string[] } }) => {
 export default function Start({ t, codes: all, lang, name, docs, site, guide }: Props) {
   const guides = (docs as any).guides as GuideList | undefined, heading = guide ? guide.title : name ? t[name] : t.heroTitle, say = (k: string) => t[k], title = pageTitle(name, say, guide ? guide.title : undefined);
   const about = shortText(guide ? guide.description : name ? docs[name].lead : t.heroText), address = site + at(lang, name), url = (x: string) => at(lang, x);
-  const [before, after] = t.madeBy.split('{name}');
   return (
     <>
       <Head>
@@ -70,7 +69,7 @@ export default function Start({ t, codes: all, lang, name, docs, site, guide }: 
           </div>
             <footer className="site"><div className="in">
               <div className="line"><b translate="no">{t.app}</b><nav aria-label={t.app}><ul>{DOCS.map((d) => <li key={d}><a href={at(lang, d)}>{t[d]}</a></li>)}<li><a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" translate="no">GitHub</a></li></ul></nav></div>
-              <div className="line end"><p>{t.unofficial}</p><p className="by">{before}<a href="https://github.com/tillrd" target="_blank" rel="noopener noreferrer" dir="ltr" translate="no">@tillrd</a>{after}</p></div></div></footer>
+              <div className="line end"><p>{t.unofficial}</p><p className="by"><span dir="ltr" lang="en" translate="no"><a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer">LibKit</a>by<a href="https://github.com/tillrd" target="_blank" rel="noopener noreferrer">@tillrd</a></span></p></div></div></footer>
           </div>}</main>
         </div>
       </div>

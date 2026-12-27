@@ -396,7 +396,6 @@
  "askCount": "Bolehkah aplikasi ini mengukur kunjungan dan kecepatan?",
  "allow": "Izinkan",
  "refuse": "Tidak",
- "madeBy": "oleh {name}",
  "writeMail": "Tulis email",
  "mailHint": "Jika aplikasi email tidak terbuka, salin alamat ini dan tulis ke sana.",
  "copyAddress": "Salin alamat",

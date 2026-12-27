@@ -396,7 +396,6 @@
  "askCount": "L’app può misurare visite e velocità?",
  "allow": "Consenti",
  "refuse": "No",
- "madeBy": "di {name}",
  "writeMail": "Scrivi un’email",
  "mailHint": "Se l’app di posta non si è aperta, copia questo indirizzo e scrivi lì.",
  "copyAddress": "Copia indirizzo",

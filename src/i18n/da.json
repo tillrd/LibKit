@@ -396,7 +396,6 @@
  "askCount": "Må appen måle besøg og hastighed?",
  "allow": "Tillad",
  "refuse": "Nej",
- "madeBy": "Lavet af {name}",
  "writeMail": "Skriv en e-mail",
  "mailHint": "Hvis din mailapp ikke åbnede, så kopiér denne adresse og skriv til den.",
  "copyAddress": "Kopiér adressen",

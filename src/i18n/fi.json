@@ -396,7 +396,6 @@
  "askCount": "Saako sovellus mitata käyntejä ja nopeutta?",
  "allow": "Salli",
  "refuse": "Ei",
- "madeBy": "Tekijä: {name}",
  "writeMail": "Kirjoita sähköpostia",
  "mailHint": "Jos sähköpostisovellus ei avautunut, kopioi tämä osoite ja kirjoita siihen.",
  "copyAddress": "Kopioi osoite",

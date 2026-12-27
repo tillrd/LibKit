@@ -101,7 +101,7 @@ for (let part = 0; part < 4; part++) step('screens, part ' + (part + 1), async (
 
 step('footer and about', async () => {
   const p = await page({ viewport: { width: 375, height: 700 } }), by = p.locator('.site .by a');
-  assert.equal(await by.getAttribute('href'), 'https://github.com/tillrd'); assert.equal(await p.locator('.site nav a[href="https://github.com/tillrd/LibKit"]').innerText(), 'GitHub'); assert.match(await p.locator('.site').innerText(), /open-source tool[^]*not affiliated/);
+  assert.deepEqual(await by.evaluateAll((l) => l.map((a) => [a.textContent, a.getAttribute('href')])), [['LibKit', 'https://github.com/tillrd/LibKit'], ['@tillrd', 'https://github.com/tillrd']]); assert.equal((await p.locator('.site .by').innerText()).replace(/\s+/g, ' ').trim(), 'LibKit by @tillrd'); assert.equal(await p.locator('.site nav a[href="https://github.com/tillrd/LibKit"]').innerText(), 'GitHub'); assert.match(await p.locator('.site').innerText(), /open-source tool[^]*not affiliated/);
 await p.locator('.site a[href="/terms"]').click(); await p.waitForURL('**/terms'); await settle(p); assert.equal(await p.locator('h1').innerText(), 'Terms');
   await axe(p, 'terms'); await p.locator('.backto').click(); await p.waitForSelector('.site'); await settle(p); await axe(p, 'footer'); await p.context().close();
   for (const [w, h] of [[320, 700], [375, 700], [1280, 1400]]) {

@@ -396,7 +396,6 @@
  "askCount": "Mérheti az alkalmazás a látogatást és a sebességet?",
  "allow": "Engedélyezem",
  "refuse": "Nem",
- "madeBy": "Készítette: {name}",
  "writeMail": "E-mail írása",
  "mailHint": "Ha a levelezőalkalmazás nem nyílt meg, másold ki ezt a címet, és írj rá.",
  "copyAddress": "Cím másolása",

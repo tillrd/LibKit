@@ -396,7 +396,6 @@
  "askCount": "Pot l’aplicació mesurar les visites i la velocitat?",
  "allow": "Permet",
  "refuse": "No",
- "madeBy": "Autor: {name}",
  "writeMail": "Escriviu un correu",
  "mailHint": "Si l’aplicació de correu no s’ha obert, copieu aquesta adreça i escriviu-hi.",
  "copyAddress": "Copia l’adreça",

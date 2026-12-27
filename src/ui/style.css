@@ -380,7 +380,7 @@ td i { color: var(--soft); }
 .site .end { margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--line); }
 .site .end p:first-child { max-width: 640px; }
 .site a, .by a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-underline-offset: 3px; }
-.site .by { display: flex; flex-wrap: wrap; align-items: center; } .site .by a { margin: 0 .3em; }
+.site .by span { display: inline-flex; align-items: center; } .site .by a { margin: 0 .3em; } .site .by a:first-child { margin-left: 0; } .site .by a:last-child { margin-right: 0; }
 /* Works only in the app: until it has started, or without JavaScript, the button is not shown. */
 html:not([data-ready]) [data-mail] { visibility: hidden; }
 .doc p .btn { margin-inline-end: 12px; }

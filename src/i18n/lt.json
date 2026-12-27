@@ -396,7 +396,6 @@
  "askCount": "Ar programėlė gali matuoti apsilankymus ir greitį?",
  "allow": "Leisti",
  "refuse": "Ne",
- "madeBy": "Autorius: {name}",
  "writeMail": "Rašyti el. laišką",
  "mailHint": "Jei pašto programa neatsidarė, nukopijuokite šį adresą ir rašykite juo.",
  "copyAddress": "Kopijuoti adresą",

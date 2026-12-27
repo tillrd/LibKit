@@ -396,7 +396,6 @@
  "askCount": "앱이 방문과 속도를 측정해도 될까요?",
  "allow": "허용",
  "refuse": "아니요",
- "madeBy": "제작: {name}",
  "writeMail": "이메일 쓰기",
  "mailHint": "메일 앱이 열리지 않으면 이 주소를 복사해 메일을 보내 주세요.",
  "copyAddress": "주소 복사",

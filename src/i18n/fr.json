@@ -396,7 +396,6 @@
  "askCount": "L’application peut-elle mesurer les visites et la vitesse ?",
  "allow": "Autoriser",
  "refuse": "Non",
- "madeBy": "par {name}",
  "writeMail": "Écrire un e-mail",
  "mailHint": "Si votre application de messagerie ne s’est pas ouverte, copiez cette adresse et écrivez-y.",
  "copyAddress": "Copier l’adresse",

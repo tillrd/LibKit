@@ -396,7 +396,6 @@
  "askCount": "Uygulama ziyaretleri ve hızı ölçebilir mi?",
  "allow": "İzin ver",
  "refuse": "Hayır",
- "madeBy": "Geliştiren: {name}",
  "writeMail": "E-posta yaz",
  "mailHint": "E-posta uygulamanız açılmadıysa bu adresi kopyalayıp oraya yazın.",
  "copyAddress": "Adresi kopyala",

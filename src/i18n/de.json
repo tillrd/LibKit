@@ -396,7 +396,6 @@
  "askCount": "Darf die App Besuche und Tempo messen?",
  "allow": "Erlauben",
  "refuse": "Nein",
- "madeBy": "von {name}",
  "writeMail": "E-Mail schreiben",
  "mailHint": "Falls sich Ihre Mail-App nicht geöffnet hat, kopieren Sie diese Adresse und schreiben Sie dorthin.",
  "copyAddress": "Adresse kopieren",

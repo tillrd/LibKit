@@ -396,7 +396,6 @@
  "askCount": "Czy aplikacja może mierzyć odwiedziny i szybkość?",
  "allow": "Zezwól",
  "refuse": "Nie",
- "madeBy": "Autor: {name}",
  "writeMail": "Napisz e-mail",
  "mailHint": "Jeśli aplikacja pocztowa się nie otworzyła, skopiuj ten adres i napisz na niego.",
  "copyAddress": "Kopiuj adres",

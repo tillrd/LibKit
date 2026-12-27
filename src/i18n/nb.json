@@ -396,7 +396,6 @@
  "askCount": "Kan appen måle besøk og hastighet?",
  "allow": "Tillat",
  "refuse": "Nei",
- "madeBy": "Laget av {name}",
  "writeMail": "Skriv en e-post",
  "mailHint": "Hvis e-postappen ikke åpnet seg, kopierer du denne adressen og skriver til den.",
  "copyAddress": "Kopier adressen",
