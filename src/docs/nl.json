@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Meerdere apparaten", "c": [], "qa": [
         ["Hoe voeg ik notities van twee apparaten samen?", ["1. Maak op elk apparaat een back-up.", "2. Open er één hier.", "3. Ga naar **{merge}**, tik op **{addBackups}** en kies de andere.", "4. Controleer wat wordt overgenomen en voeg samen.", "5. Exporteer het nieuwe bestand en herstel het op beide apparaten."]],
+    ["Wat is het verschil tussen samenvoegen en herstellen?", ["Herstellen in JW Library vervangt alles op het apparaat door wat in het bestand staat. Samenvoegen maakt hier van meerdere back-ups één nieuw bestand. Herstel dat bestand om op elk apparaat alles te hebben."]],
         ["Waarom kwamen verwijderde notities terug na het samenvoegen?", ["Ze stonden nog in de andere back-up. LibKit kan niet weten dat je ze met opzet hebt verwijderd. Verwijder ze opnieuw of tik op **{undo}**."]],
         ["Kan ik verwijderde notities terughalen?", ["Ja, als je een oudere back-up hebt waarin ze nog staan. Open je huidige back-up, ga naar **{merge}** en voeg de oudere toe."]],
     ["Hoe deel ik een deel van mijn notities?", ["1. Selecteer de notities in **{notes}**. Met de filters vind je ze op label of datum.", "2. Druk op **{more}**, dan op **{shareNotes}**, en verstuur het bestand.", "3. De ander opent hier de eigen back-up, gaat naar **{merge}** en voegt je bestand toe met **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Als er iets misgaat", "c": [], "qa": [
         ["Het bestand gaat niet open", ["- Controleer of de naam op .jwlibrary eindigt en of het bestand helemaal is gedownload.", "- Maak de back-up opnieuw in JW Library en probeer het nieuwe bestand.", "- Als de melding zegt dat de back-up van een nieuwere versie komt, ondersteunt LibKit die versie nog niet."]],
+    ["Ik kan mijn bestand in Google Drive of een andere cloud niet kiezen", ["Download het bestand eerst naar je apparaat. Kies het daarna hier uit de downloads."]],
+    ["JW Library herstelt het nieuwe bestand niet", ["- Werk JW Library op dat apparaat bij.", "- Open **{repair}**, herstel wat er gevonden is en exporteer opnieuw.", "- Werkt het nog steeds niet, herstel dan de recente back-up die je in JW Library hebt gemaakt."]],
         ["De back-up is beschadigd of bevat fouten", ["Open **{repair}**. LibKit laat zien wat het heeft gevonden en wijzigt niets voordat je kiest."]],
         ["Het tabblad ging dicht voordat ik had geëxporteerd", ["Open LibKit opnieuw in dezelfde browser. Als er een concept is bewaard, tik dan op het startscherm op **{continue}**. Back-ups die met een wachtwoord zijn geopend, hebben geen concept."]],
         ["Het is traag of het geheugen raakt vol", ["Back-ups met veel video’s vragen veel geheugen. Sluit andere tabbladen of gebruik een computer."]]

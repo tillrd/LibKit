@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Più dispositivi", "c": [], "qa": [
         ["Come unisco le note di due dispositivi?", ["1. Fai un backup su ogni dispositivo.", "2. Aprine uno qui.", "3. Vai in **{merge}**, premi **{addBackups}** e scegli l’altro.", "4. Controlla cosa verrà aggiunto e unisci.", "5. Esporta il nuovo file e ripristinalo su entrambi i dispositivi."]],
+    ["Che differenza c’è tra unire e ripristinare?", ["Il ripristino in JW Library sostituisce tutto ciò che è sul dispositivo con il contenuto del file. Unire qui mette insieme più backup in un nuovo file. Ripristina quel file per avere tutto su ogni dispositivo."]],
         ["Perché dopo l’unione sono ricomparse note eliminate?", ["Erano ancora nell’altro backup. LibKit non può sapere che le avevi eliminate di proposito. Eliminale di nuovo o premi **{undo}**."]],
         ["Posso recuperare note che ho eliminato?", ["Sì, se hai un backup più vecchio che le contiene ancora. Apri il backup attuale, vai in **{merge}** e aggiungi quello più vecchio."]],
     ["Come condivido alcune delle mie note?", ["1. In **{notes}** seleziona le note. I filtri aiutano a trovarle per etichetta o data.", "2. Premi **{more}**, poi **{shareNotes}**, e invia il file.", "3. L’altra persona apre qui il proprio backup, va in **{merge}** e aggiunge il tuo file con **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Se qualcosa va storto", "c": [], "qa": [
         ["Il file non si apre", ["- Controlla che il nome finisca con .jwlibrary e che il file sia stato scaricato per intero.", "- Rifai il backup in JW Library e prova il nuovo file.", "- Se il messaggio dice che il backup proviene da una versione più recente, LibKit non supporta ancora quella versione."]],
+    ["Non riesco a scegliere il file in Google Drive o in un altro cloud", ["Prima scarica il file sul dispositivo. Poi sceglilo qui dai download."]],
+    ["JW Library non ripristina il nuovo file", ["- Aggiorna JW Library su quel dispositivo.", "- Apri **{repair}**, correggi ciò che trova ed esporta di nuovo.", "- Se ancora non funziona, ripristina il backup recente che hai fatto in JW Library."]],
         ["Il backup è danneggiato o contiene errori", ["Apri **{repair}**. LibKit mostra cosa ha trovato e non cambia nulla finché non scegli tu."]],
         ["La scheda si è chiusa prima dell’esportazione", ["Riapri LibKit nello stesso browser. Se è stata conservata una bozza, premi **{continue}** nella schermata iniziale. I backup aperti con password non hanno una bozza."]],
         ["È lento o esaurisce la memoria", ["I backup con molti video richiedono molta memoria. Chiudi le altre schede o usa un computer."]]

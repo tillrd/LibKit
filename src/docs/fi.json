@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Useita laitteita", "c": [], "qa": [
         ["Miten yhdistän kahden laitteen muistiinpanot?", ["1. Tee varmuuskopio kummallakin laitteella.", "2. Avaa toinen niistä täällä.", "3. Mene kohtaan **{merge}**, paina **{addBackups}** ja valitse toinen.", "4. Tarkista, mitä tuodaan mukaan, ja yhdistä.", "5. Vie uusi tiedosto ja palauta se molemmille laitteille."]],
+    ["Mitä eroa on yhdistämisellä ja palauttamisella?", ["Palauttaminen JW Libraryssa korvaa kaiken laitteessa olevan tiedoston sisällöllä. Yhdistäminen täällä kokoaa useat kopiot yhdeksi uudeksi tiedostoksi. Palauta se, niin kaikki on jokaisella laitteella."]],
         ["Miksi poistetut muistiinpanot palasivat yhdistämisen jälkeen?", ["Ne olivat vielä toisessa varmuuskopiossa. LibKit ei voi tietää, että poistit ne tarkoituksella. Poista ne uudelleen tai paina **{undo}**."]],
         ["Voinko saada poistamani muistiinpanot takaisin?", ["Kyllä, jos sinulla on vanhempi varmuuskopio, jossa ne vielä ovat. Avaa nykyinen varmuuskopio, mene kohtaan **{merge}** ja lisää vanhempi."]],
     ["Miten jaan osan muistiinpanoistani?", ["1. Valitse muistiinpanot kohdassa **{notes}**. Suodattimilla löydät ne tunnisteen tai päivämäärän mukaan.", "2. Paina **{more}**, sitten **{shareNotes}**, ja lähetä tiedosto.", "3. Toinen henkilö avaa tässä oman varmuuskopionsa, siirtyy kohtaan **{merge}** ja lisää tiedostosi painikkeella **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Jos jokin menee vikaan", "c": [], "qa": [
         ["Tiedosto ei avaudu", ["- Tarkista, että nimi päättyy .jwlibrary ja että tiedosto on latautunut kokonaan.", "- Tee varmuuskopio uudelleen JW Libraryssa ja kokeile uutta tiedostoa.", "- Jos viestin mukaan varmuuskopio on uudemmasta versiosta, LibKit ei vielä tue kyseistä versiota."]],
+    ["En voi valita tiedostoani Google Drivesta tai muusta pilvestä", ["Lataa tiedosto ensin laitteeseen. Valitse se sitten täällä latauksista."]],
+    ["JW Library ei palauta uutta tiedostoa", ["- Päivitä JW Library kyseisessä laitteessa.", "- Avaa **{repair}**, korjaa löydetyt virheet ja vie uudelleen.", "- Jos se ei vieläkään toimi, palauta tuore varmuuskopio, jonka teit JW Libraryssa."]],
         ["Varmuuskopio on vaurioitunut tai siinä on virheitä", ["Avaa **{repair}**. LibKit näyttää, mitä se löysi, eikä muuta mitään ennen kuin valitset."]],
         ["Välilehti sulkeutui ennen kuin ehdin viedä", ["Avaa LibKit uudelleen samassa selaimessa. Jos luonnos säilytettiin, paina aloitusnäkymässä **{continue}**. Salasanalla avatuista varmuuskopioista ei tehdä luonnosta."]],
         ["Toiminta on hidasta tai muisti loppuu", ["Varmuuskopiot, joissa on paljon videoita, vaativat paljon muistia. Sulje muut välilehdet tai käytä tietokonetta."]]

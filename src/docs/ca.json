@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Diversos dispositius", "c": [], "qa": [
         ["Com ajunto les notes de dos dispositius?", ["1. Feu una còpia de seguretat a cada dispositiu.", "2. Obriu-ne una aquí.", "3. Aneu a **{merge}**, premeu **{addBackups}** i trieu l’altra.", "4. Reviseu el que s’incorporarà i combineu.", "5. Exporteu el fitxer nou i restaureu-lo als dos dispositius."]],
+    ["Quina diferència hi ha entre unir i restaurar?", ["Restaurar a JW Library substitueix tot el que hi ha al dispositiu pel que hi ha al fitxer. Unir aquí ajunta diverses còpies en un fitxer nou. Restaureu aquest fitxer per tenir-ho tot a cada dispositiu."]],
         ["Per què han tornat notes suprimides després de combinar?", ["Encara eren a l’altra còpia. LibKit no pot saber que les vau suprimir expressament. Suprimiu-les de nou o premeu **{undo}**."]],
         ["Puc recuperar notes que vaig suprimir?", ["Sí, si teniu una còpia més antiga que encara les contingui. Obriu la còpia actual, aneu a **{merge}** i afegiu la més antiga."]],
     ["Com comparteixo algunes de les meves notes?", ["1. A **{notes}**, seleccioneu les notes. Els filtres ajuden a trobar-les per etiqueta o data.", "2. Premeu **{more}**, després **{shareNotes}**, i envieu el fitxer.", "3. L’altra persona obre aquí la seva pròpia còpia, va a **{merge}** i afegeix el vostre fitxer amb **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Si alguna cosa va malament", "c": [], "qa": [
         ["El fitxer no s’obre", ["- Comproveu que el nom acaba en .jwlibrary i que el fitxer s’ha baixat del tot.", "- Torneu a fer la còpia de seguretat a JW Library i proveu el fitxer nou.", "- Si el missatge diu que la còpia és d’una versió més nova, LibKit encara no admet aquesta versió."]],
+    ["No puc triar el meu fitxer a Google Drive o en un altre núvol", ["Primer baixeu el fitxer al dispositiu. Després trieu-lo aquí des de les baixades."]],
+    ["JW Library no restaura el fitxer nou", ["- Actualitzeu JW Library en aquest dispositiu.", "- Obriu **{repair}**, corregiu el que trobi i exporteu de nou.", "- Si encara no funciona, restaureu la còpia recent que vau fer a JW Library."]],
         ["La còpia està malmesa o té errors", ["Obriu **{repair}**. LibKit mostra el que ha trobat i no canvia res fins que trieu."]],
         ["La pestanya s’ha tancat abans d’exportar", ["Torneu a obrir LibKit al mateix navegador. Si s’ha desat un esborrany, premeu **{continue}** a la pantalla d’inici. Les còpies obertes amb contrasenya no tenen esborrany."]],
         ["Va lent o es queda sense memòria", ["Les còpies amb molts vídeos necessiten molta memòria. Tanqueu altres pestanyes o feu servir un ordinador."]]

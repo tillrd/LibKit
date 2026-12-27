@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Mehrere Geräte", "c": [], "qa": [
         ["Wie vereine ich Notizen von zwei Geräten?", ["1. Erstellen Sie auf jedem Gerät eine Sicherung.", "2. Öffnen Sie eine davon hier.", "3. Gehen Sie zu **{merge}**, tippen Sie auf **{addBackups}** und wählen Sie die andere.", "4. Prüfen Sie, was übernommen wird, und vereinen Sie.", "5. Exportieren Sie die neue Datei und stellen Sie sie auf beiden Geräten wieder her."]],
+    ["Was ist der Unterschied zwischen Vereinen und Wiederherstellen?", ["Das Wiederherstellen in JW Library ersetzt alles auf dem Gerät durch den Inhalt der Datei. Das Vereinen hier macht aus mehreren Sicherungen eine neue Datei. Stellen Sie diese wieder her, dann haben Sie auf jedem Gerät alles."]],
         ["Warum sind gelöschte Notizen nach dem Vereinen wieder da?", ["Sie waren noch in der anderen Sicherung. LibKit kann nicht wissen, dass Sie sie absichtlich gelöscht haben. Löschen Sie sie erneut oder tippen Sie auf **{undo}**."]],
         ["Kann ich gelöschte Notizen zurückholen?", ["Ja, wenn Sie eine ältere Sicherung haben, die sie noch enthält. Öffnen Sie Ihre aktuelle Sicherung, gehen Sie zu **{merge}** und fügen Sie die ältere hinzu."]],
     ["Wie teile ich einige meiner Notizen?", ["1. Wählen Sie unter **{notes}** die Notizen aus. Mit den Filtern finden Sie sie nach Kategorie oder Datum.", "2. Tippen Sie auf **{more}**, dann auf **{shareNotes}**, und senden Sie die Datei.", "3. Die andere Person öffnet hier ihre eigene Sicherung, geht zu **{merge}** und fügt Ihre Datei mit **{addBackups}** hinzu.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Wenn etwas schiefgeht", "c": [], "qa": [
         ["Die Datei lässt sich nicht öffnen", ["- Prüfen Sie, ob der Name auf .jwlibrary endet und die Datei vollständig geladen wurde.", "- Erstellen Sie die Sicherung in JW Library noch einmal und versuchen Sie es mit der neuen Datei.", "- Wenn die Meldung besagt, dass die Sicherung aus einer neueren Version stammt, unterstützt LibKit diese Version noch nicht."]],
+    ["Ich kann meine Datei in Google Drive oder einer anderen Cloud nicht auswählen", ["Laden Sie die Datei zuerst auf Ihr Gerät herunter. Wählen Sie sie dann hier aus den Downloads."]],
+    ["JW Library stellt die neue Datei nicht wieder her", ["- Aktualisieren Sie JW Library auf diesem Gerät.", "- Öffnen Sie **{repair}**, beheben Sie das Gefundene und exportieren Sie erneut.", "- Wenn es immer noch nicht klappt, stellen Sie die aktuelle Sicherung wieder her, die Sie in JW Library erstellt haben."]],
         ["Die Sicherung ist beschädigt oder hat Fehler", ["Öffnen Sie **{repair}**. LibKit zeigt, was es gefunden hat, und ändert nichts, bevor Sie wählen."]],
         ["Der Tab wurde geschlossen, bevor ich exportiert habe", ["Öffnen Sie LibKit erneut im selben Browser. Wurde ein Entwurf behalten, tippen Sie auf dem Startbildschirm auf **{continue}**. Für Sicherungen, die mit Passwort geöffnet wurden, gibt es keinen Entwurf."]],
         ["Es ist langsam oder der Speicher reicht nicht", ["Sicherungen mit vielen Videos brauchen viel Speicher. Schließen Sie andere Tabs oder verwenden Sie einen Computer."]]

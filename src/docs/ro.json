@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Mai multe dispozitive", "c": [], "qa": [
         ["Cum adun notițele de pe două dispozitive?", ["1. Faceți o copie de rezervă pe fiecare dispozitiv.", "2. Deschideți una dintre ele aici.", "3. Mergeți la **{merge}**, apăsați **{addBackups}** și alegeți-o pe cealaltă.", "4. Verificați ce va fi adus și uniți.", "5. Exportați fișierul nou și restaurați-l pe ambele dispozitive."]],
+    ["Care este diferența dintre unire și restaurare?", ["Restaurarea în JW Library înlocuiește tot ce este pe dispozitiv cu ce este în fișier. Unirea de aici adună mai multe copii într-un fișier nou. Restaurați acel fișier ca să aveți totul pe fiecare dispozitiv."]],
         ["De ce au reapărut notițe șterse după unire?", ["Erau încă în cealaltă copie. LibKit nu poate ști că le-ați șters intenționat. Ștergeți-le din nou sau apăsați **{undo}**."]],
         ["Pot recupera notițe pe care le-am șters?", ["Da, dacă aveți o copie mai veche care încă le conține. Deschideți copia actuală, mergeți la **{merge}** și adăugați-o pe cea mai veche."]],
     ["Cum trimit altcuiva o parte din notițele mele?", ["1. În **{notes}**, selectați notițele. Filtrele vă ajută să le găsiți după etichetă sau dată.", "2. Apăsați **{more}**, apoi **{shareNotes}**, și trimiteți fișierul.", "3. Cealaltă persoană își deschide aici propria copie, merge la **{merge}** și adaugă fișierul cu **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Dacă ceva nu merge", "c": [], "qa": [
         ["Fișierul nu se deschide", ["- Verificați că numele se termină în .jwlibrary și că fișierul a fost descărcat complet.", "- Faceți din nou copia de rezervă în JW Library și încercați fișierul nou.", "- Dacă mesajul spune că această copie provine dintr-o versiune mai nouă, LibKit nu acceptă încă acea versiune."]],
+    ["Nu pot alege fișierul din Google Drive sau din alt cloud", ["Descărcați mai întâi fișierul pe dispozitiv. Apoi alegeți-l aici din descărcări."]],
+    ["JW Library nu restaurează fișierul nou", ["- Actualizați JW Library pe acel dispozitiv.", "- Deschideți **{repair}**, corectați ce s-a găsit și exportați din nou.", "- Dacă tot nu merge, restaurați copia recentă făcută în JW Library."]],
         ["Copia este deteriorată sau are greșeli", ["Deschideți **{repair}**. LibKit arată ce a găsit și nu schimbă nimic până nu alegeți."]],
         ["Fila s-a închis înainte de export", ["Deschideți din nou LibKit în același browser. Dacă s-a păstrat o ciornă, apăsați **{continue}** pe ecranul de pornire. Copiile deschise cu parolă nu au ciornă."]],
         ["Merge greu sau rămâne fără memorie", ["Copiile cu multe videoclipuri au nevoie de multă memorie. Închideți alte file sau folosiți un computer."]]

@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Keli įrenginiai", "c": [], "qa": [
         ["Kaip sujungti dviejų įrenginių užrašus?", ["1. Sukurkite atsarginę kopiją kiekviename įrenginyje.", "2. Vieną iš jų atverkite čia.", "3. Eikite į **{merge}**, paspauskite **{addBackups}** ir pasirinkite kitą.", "4. Patikrinkite, kas bus perkelta, ir sujunkite.", "5. Eksportuokite naują failą ir atkurkite jį abiejuose įrenginiuose."]],
+    ["Kuo skiriasi sujungimas ir atkūrimas?", ["Atkūrimas programoje JW Library pakeičia viską įrenginyje tuo, kas yra faile. Sujungimas čia surenka kelias kopijas į vieną naują failą. Atkurkite tą failą ir viską turėsite kiekviename įrenginyje."]],
         ["Kodėl po sujungimo sugrįžo ištrinti užrašai?", ["Jie tebebuvo kitoje atsarginėje kopijoje. LibKit negali žinoti, kad juos ištrynėte tyčia. Ištrinkite juos dar kartą arba paspauskite **{undo}**."]],
         ["Ar galiu susigrąžinti ištrintus užrašus?", ["Taip, jei turite senesnę atsarginę kopiją, kurioje jie dar yra. Atverkite dabartinę kopiją, eikite į **{merge}** ir pridėkite senesniąją."]],
     ["Kaip pasidalyti dalimi užrašų?", ["1. Skiltyje **{notes}** pasirinkite užrašus. Filtrai padeda juos rasti pagal gairę arba datą.", "2. Paspauskite **{more}**, tada **{shareNotes}** ir išsiųskite failą.", "3. Kitas žmogus čia atidaro savo kopiją, eina į **{merge}** ir prideda jūsų failą mygtuku **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Jei kas nors nepavyksta", "c": [], "qa": [
         ["Failas neatsiveria", ["- Patikrinkite, ar pavadinimas baigiasi .jwlibrary ir ar failas atsisiųstas visas.", "- Dar kartą sukurkite atsarginę kopiją JW Library ir išbandykite naują failą.", "- Jei pranešime sakoma, kad kopija sukurta naujesne versija, LibKit tos versijos dar nepalaiko."]],
+    ["Negaliu pasirinkti failo „Google“ diske ar kitoje debesijoje", ["Pirmiausia atsisiųskite failą į įrenginį. Tada pasirinkite jį čia iš atsisiuntimų."]],
+    ["JW Library neatkuria naujo failo", ["- Atnaujinkite JW Library tame įrenginyje.", "- Atverkite **{repair}**, pataisykite, kas rasta, ir eksportuokite dar kartą.", "- Jei vis tiek neveikia, atkurkite naujausią kopiją, kurią padarėte programoje JW Library."]],
         ["Atsarginė kopija sugadinta arba joje yra klaidų", ["Atverkite **{repair}**. LibKit parodo, ką rado, ir nieko nekeičia, kol nepasirenkate."]],
         ["Kortelė užsivėrė, kol dar nebuvau eksportavęs", ["Vėl atverkite LibKit toje pačioje naršyklėje. Jei juodraštis išliko, pradžios ekrane paspauskite **{continue}**. Su slaptažodžiu atvertoms kopijoms juodraštis nekuriamas."]],
         ["Veikia lėtai arba pritrūksta atminties", ["Atsarginėms kopijoms su daug vaizdo įrašų reikia daug atminties. Užverkite kitas korteles arba naudokitės kompiuteriu."]]

@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Flera enheter", "c": [], "qa": [
         ["Hur sätter jag ihop anteckningar från två enheter?", ["1. Gör en säkerhetskopia på varje enhet.", "2. Öppna en av dem här.", "3. Gå till **{merge}**, tryck på **{addBackups}** och välj den andra.", "4. Kontrollera vad som tas in och slå ihop.", "5. Exportera den nya filen och återställ den på båda enheterna."]],
+    ["Vad är skillnaden mellan att slå ihop och att återställa?", ["Återställning i JW Library ersätter allt på enheten med det som finns i filen. Sammanslagning här samlar flera kopior i en ny fil. Återställ den filen för att ha allt på varje enhet."]],
         ["Varför kom raderade anteckningar tillbaka efter sammanslagningen?", ["De fanns kvar i den andra säkerhetskopian. LibKit kan inte veta att du raderade dem med flit. Radera dem igen eller tryck på **{undo}**."]],
         ["Kan jag få tillbaka anteckningar som jag har raderat?", ["Ja, om du har en äldre säkerhetskopia där de finns kvar. Öppna din nuvarande säkerhetskopia, gå till **{merge}** och lägg till den äldre."]],
     ["Hur delar jag några av mina anteckningar?", ["1. Välj anteckningarna under **{notes}**. Filtren hjälper dig att hitta dem efter etikett eller datum.", "2. Tryck på **{more}**, sedan på **{shareNotes}**, och skicka filen.", "3. Den andra personen öppnar sin egen säkerhetskopia här, går till **{merge}** och lägger till din fil med **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Om något går fel", "c": [], "qa": [
         ["Filen går inte att öppna", ["- Kontrollera att namnet slutar på .jwlibrary och att filen har laddats ned helt.", "- Gör om säkerhetskopian i JW Library och prova den nya filen.", "- Om meddelandet säger att säkerhetskopian kommer från en nyare version stöder LibKit inte den versionen ännu."]],
+    ["Jag kan inte välja min fil i Google Drive eller ett annat moln", ["Ladda först ner filen till enheten. Välj den sedan här bland nedladdningarna."]],
+    ["JW Library återställer inte den nya filen", ["- Uppdatera JW Library på den enheten.", "- Öppna **{repair}**, åtgärda det som hittas och exportera igen.", "- Om det fortfarande inte fungerar, återställ den färska säkerhetskopian som du gjorde i JW Library."]],
         ["Säkerhetskopian är skadad eller har fel", ["Öppna **{repair}**. LibKit visar vad det har hittat och ändrar ingenting förrän du väljer."]],
         ["Fliken stängdes innan jag hade exporterat", ["Öppna LibKit igen i samma webbläsare. Om ett utkast har sparats, tryck på **{continue}** på startskärmen. Säkerhetskopior som öppnats med lösenord har inget utkast."]],
         ["Det går långsamt eller minnet tar slut", ["Säkerhetskopior med många videor kräver mycket minne. Stäng andra flikar eller använd en dator."]]

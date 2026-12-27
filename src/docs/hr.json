@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Više uređaja", "c": [], "qa": [
         ["Kako spojiti bilješke s dva uređaja?", ["1. Napravite sigurnosnu kopiju na svakom uređaju.", "2. Jednu od njih otvorite ovdje.", "3. Idite na **{merge}**, pritisnite **{addBackups}** i odaberite drugu.", "4. Provjerite što će biti dodano i spojite.", "5. Izvezite novu datoteku i vratite je na oba uređaja."]],
+    ["Koja je razlika između spajanja i vraćanja?", ["Vraćanje u JW Library zamjenjuje sve na uređaju sadržajem datoteke. Spajanje ovdje skuplja više kopija u jednu novu datoteku. Vratite tu datoteku i imat ćete sve na svakom uređaju."]],
         ["Zašto su se izbrisane bilješke vratile nakon spajanja?", ["Još su bile u drugoj kopiji. LibKit ne može znati da su namjerno izbrisane. Izbrišite ih ponovno ili pritisnite **{undo}**."]],
         ["Mogu li vratiti izbrisane bilješke?", ["Da, ako imate stariju kopiju u kojoj ih još ima. Otvorite trenutačnu kopiju, idite na **{merge}** i dodajte stariju."]],
     ["Kako podijeliti dio svojih bilješki?", ["1. U odjeljku **{notes}** odaberite bilješke. Filtri pomažu pronaći ih po oznaci ili datumu.", "2. Pritisnite **{more}**, zatim **{shareNotes}** i pošaljite datoteku.", "3. Druga osoba ovdje otvara vlastitu kopiju, ide na **{merge}** i dodaje vašu datoteku gumbom **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Ako nešto pođe po zlu", "c": [], "qa": [
         ["Datoteka se ne otvara", ["- Provjerite završava li naziv na .jwlibrary i je li datoteka preuzeta u cijelosti.", "- Ponovno napravite sigurnosnu kopiju u JW Library i pokušajte s novom datotekom.", "- Ako poruka kaže da je kopija iz novije verzije, LibKit tu verziju još ne podržava."]],
+    ["Ne mogu odabrati datoteku na Google disku ili u drugom oblaku", ["Najprije preuzmite datoteku na uređaj. Zatim je ovdje odaberite među preuzimanjima."]],
+    ["JW Library ne vraća novu datoteku", ["- Ažurirajte JW Library na tom uređaju.", "- Otvorite **{repair}**, popravite pronađeno i ponovno izvezite.", "- Ako i dalje ne radi, vratite svježu kopiju koju ste napravili u JW Library."]],
         ["Sigurnosna kopija je oštećena ili ima pogrešaka", ["Otvorite **{repair}**. LibKit prikazuje što je pronašao i ništa ne mijenja dok ne odaberete."]],
         ["Kartica se zatvorila prije izvoza", ["Ponovno otvorite LibKit u istom pregledniku. Ako je skica sačuvana, na početnom zaslonu pritisnite **{continue}**. Kopije otvorene s lozinkom nemaju skicu."]],
         ["Radi sporo ili ponestaje memorije", ["Kopije s mnogo videozapisa trebaju mnogo memorije. Zatvorite druge kartice ili upotrijebite računalo."]]

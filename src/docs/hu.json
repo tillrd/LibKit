@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Több eszköz", "c": [], "qa": [
         ["Hogyan egyesíthetem két eszköz jegyzeteit?", ["1. Készíts biztonsági mentést mindkét eszközön.", "2. Nyisd meg az egyiket itt.", "3. Menj ide: **{merge}**, koppints erre: **{addBackups}**, és válaszd ki a másikat.", "4. Ellenőrizd, mi kerül át, és egyesítsd.", "5. Exportáld az új fájlt, és állítsd vissza mindkét eszközön."]],
+    ["Mi a különbség az egyesítés és a visszaállítás között?", ["A JW Library visszaállítása mindent lecserél az eszközön arra, ami a fájlban van. Az itteni egyesítés több mentést gyűjt egy új fájlba. Állítsd vissza ezt a fájlt, és minden eszközön meglesz minden."]],
         ["Miért jöttek vissza a törölt jegyzetek az egyesítés után?", ["Még benne voltak a másik biztonsági mentésben. A LibKit nem tudhatja, hogy szándékosan törölted őket. Töröld őket újra, vagy koppints erre: **{undo}**."]],
         ["Visszahozhatom a törölt jegyzeteket?", ["Igen, ha van egy régebbi biztonsági mentésed, amelyben még megvannak. Nyisd meg a mostani mentésedet, menj ide: **{merge}**, és add hozzá a régebbit."]],
     ["Hogyan oszthatom meg néhány jegyzetemet?", ["1. A **{notes}** részben jelöld ki a jegyzeteket. A szűrőkkel címke vagy dátum alapján is megtalálod őket.", "2. Nyomd meg a **{more}**, majd a **{shareNotes}** gombot, és küldd el a fájlt.", "3. A másik személy itt megnyitja a saját mentését, a **{merge}** részhez lép, és az **{addBackups}** gombbal hozzáadja a fájlodat.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Ha valami nem sikerül", "c": [], "qa": [
         ["A fájl nem nyílik meg", ["- Ellenőrizd, hogy a neve .jwlibrary végződésű-e, és hogy a fájl teljesen letöltődött-e.", "- Készítsd el újra a biztonsági mentést a JW Libraryben, és próbáld az új fájllal.", "- Ha az üzenet szerint a mentés újabb verzióból származik, a LibKit azt a verziót még nem támogatja."]],
+    ["Nem tudom kiválasztani a fájlomat a Google Drive-ban vagy más felhőben", ["Először töltsd le a fájlt az eszközre. Utána válaszd ki itt a letöltések közül."]],
+    ["A JW Library nem állítja vissza az új fájlt", ["- Frissítsd a JW Libraryt azon az eszközön.", "- Nyisd meg ezt: **{repair}**, javítsd ki a talált hibákat, és exportálj újra.", "- Ha még mindig nem működik, állítsd vissza a JW Libraryben készített friss mentést."]],
         ["A biztonsági mentés sérült vagy hibás", ["Nyisd meg ezt: **{repair}**. A LibKit megmutatja, mit talált, és semmit nem módosít, amíg nem választasz."]],
         ["A lap bezárult, mielőtt exportáltam volna", ["Nyisd meg újra a LibKitet ugyanabban a böngészőben. Ha megmaradt a piszkozat, koppints a kezdőképernyőn erre: **{continue}**. A jelszóval megnyitott mentésekhez nem készül piszkozat."]],
         ["Lassú, vagy elfogy a memória", ["A sok videót tartalmazó biztonsági mentésekhez sok memória kell. Zárd be a többi lapot, vagy használj számítógépet."]]

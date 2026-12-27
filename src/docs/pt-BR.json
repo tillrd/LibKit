@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Vários aparelhos", "c": [], "qa": [
         ["Como junto as anotações de dois aparelhos?", ["1. Faça um backup em cada aparelho.", "2. Abra um deles aqui.", "3. Vá em **{merge}**, toque em **{addBackups}** e escolha o outro.", "4. Confira o que será trazido e junte.", "5. Exporte o novo arquivo e restaure nos dois aparelhos."]],
+    ["Qual é a diferença entre juntar e restaurar?", ["Restaurar no JW Library substitui tudo no aparelho pelo que está no arquivo. Juntar aqui reúne vários backups em um arquivo novo. Restaure esse arquivo para ter tudo em cada aparelho."]],
         ["Por que anotações apagadas voltaram depois de juntar?", ["Elas ainda estavam no outro backup. O LibKit não tem como saber que você as apagou de propósito. Apague de novo ou toque em **{undo}**."]],
         ["Posso trazer de volta anotações que apaguei?", ["Sim, se você tiver um backup mais antigo que ainda as tenha. Abra o backup atual, vá em **{merge}** e adicione o mais antigo."]],
     ["Como compartilho algumas das minhas anotações?", ["1. Em **{notes}**, selecione as anotações. Os filtros ajudam a encontrá-las por categoria ou data.", "2. Toque em **{more}**, depois em **{shareNotes}**, e envie o arquivo.", "3. A outra pessoa abre aqui o próprio backup, vai a **{merge}** e adiciona seu arquivo com **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Se algo der errado", "c": [], "qa": [
         ["O arquivo não abre", ["- Verifique se o nome termina em .jwlibrary e se o arquivo foi baixado por completo.", "- Faça o backup de novo no JW Library e tente o novo arquivo.", "- Se a mensagem disser que o backup é de uma versão mais nova, o LibKit ainda não é compatível com essa versão."]],
+    ["Não consigo escolher meu arquivo no Google Drive ou em outra nuvem", ["Primeiro baixe o arquivo no aparelho. Depois escolha-o aqui nos downloads."]],
+    ["O JW Library não restaura o arquivo novo", ["- Atualize o JW Library nesse aparelho.", "- Abra **{repair}**, corrija o que for encontrado e exporte de novo.", "- Se ainda não funcionar, restaure o backup recente que você fez no JW Library."]],
         ["O backup está danificado ou tem erros", ["Abra **{repair}**. O LibKit mostra o que encontrou e não muda nada até você escolher."]],
         ["A aba fechou antes de eu exportar", ["Abra o LibKit de novo no mesmo navegador. Se um rascunho foi guardado, toque em **{continue}** na tela inicial. Backups abertos com senha não têm rascunho."]],
         ["Está lento ou fica sem memória", ["Backups com muitos vídeos precisam de muita memória. Feche outras abas ou use um computador."]]

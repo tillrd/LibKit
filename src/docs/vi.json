@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Nhiều thiết bị", "c": [], "qa": [
         ["Làm sao gộp ghi chú từ hai thiết bị?", ["1. Tạo bản sao lưu trên mỗi thiết bị.", "2. Mở một trong hai bản ở đây.", "3. Vào **{merge}**, bấm **{addBackups}** và chọn bản còn lại.", "4. Kiểm tra những gì sẽ được đưa vào rồi gộp.", "5. Xuất tệp mới và khôi phục trên cả hai thiết bị."]],
+    ["Gộp và khôi phục khác nhau thế nào?", ["Khôi phục trong JW Library thay mọi thứ trên thiết bị bằng nội dung của tệp. Gộp ở đây kết hợp nhiều bản sao lưu thành một tệp mới. Hãy khôi phục tệp đó để có mọi thứ trên từng thiết bị."]],
         ["Vì sao ghi chú đã xóa lại xuất hiện sau khi gộp?", ["Chúng vẫn còn trong bản sao lưu kia. LibKit không thể biết bạn đã cố ý xóa. Hãy xóa lại hoặc bấm **{undo}**."]],
         ["Tôi có thể lấy lại ghi chú đã xóa không?", ["Được, nếu bạn có bản sao lưu cũ hơn vẫn còn các ghi chú đó. Mở bản sao lưu hiện tại, vào **{merge}** và thêm bản cũ."]],
     ["Làm sao chia sẻ một phần ghi chú của tôi?", ["1. Trong **{notes}**, chọn các ghi chú. Bộ lọc giúp tìm theo thẻ hoặc ngày.", "2. Nhấn **{more}**, rồi **{shareNotes}**, và gửi tệp.", "3. Người kia mở bản sao lưu của họ tại đây, vào **{merge}** và thêm tệp của bạn bằng **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Khi gặp trục trặc", "c": [], "qa": [
         ["Tệp không mở được", ["- Kiểm tra xem tên tệp có kết thúc bằng .jwlibrary và tệp đã tải xuống đầy đủ chưa.", "- Tạo lại bản sao lưu trong JW Library và thử tệp mới.", "- Nếu thông báo cho biết bản sao lưu thuộc phiên bản mới hơn thì LibKit chưa hỗ trợ phiên bản đó."]],
+    ["Tôi không chọn được tệp trong Google Drive hoặc đám mây khác", ["Trước tiên hãy tải tệp về thiết bị. Sau đó chọn tệp ở đây từ mục tải xuống."]],
+    ["JW Library không khôi phục tệp mới", ["- Cập nhật JW Library trên thiết bị đó.", "- Mở **{repair}**, sửa những gì tìm thấy rồi xuất lại.", "- Nếu vẫn không được, hãy khôi phục bản sao lưu mới mà bạn đã tạo trong JW Library."]],
         ["Bản sao lưu bị hỏng hoặc có lỗi", ["Mở **{repair}**. LibKit hiển thị những gì tìm thấy và không thay đổi gì cho đến khi bạn chọn."]],
         ["Thẻ trình duyệt bị đóng trước khi tôi xuất", ["Mở lại LibKit trong cùng trình duyệt. Nếu bản nháp còn được giữ, bấm **{continue}** ở màn hình bắt đầu. Bản sao lưu mở bằng mật khẩu không có bản nháp."]],
         ["Chạy chậm hoặc hết bộ nhớ", ["Bản sao lưu có nhiều video cần nhiều bộ nhớ. Hãy đóng các thẻ khác hoặc dùng máy tính."]]

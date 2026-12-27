@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Více zařízení", "c": [], "qa": [
         ["Jak spojím poznámky ze dvou zařízení?", ["1. Na každém zařízení vytvořte zálohu.", "2. Jednu z nich otevřete tady.", "3. Přejděte na **{merge}**, klepněte na **{addBackups}** a vyberte druhou.", "4. Zkontrolujte, co se přidá, a slučte.", "5. Exportujte nový soubor a obnovte ho v obou zařízeních."]],
+    ["Jaký je rozdíl mezi sloučením a obnovením?", ["Obnovení v JW Library nahradí vše v zařízení obsahem souboru. Sloučení zde spojí několik záloh do jednoho nového souboru. Obnovte tento soubor a budete mít vše na každém zařízení."]],
         ["Proč se po sloučení vrátily smazané poznámky?", ["Byly stále v druhé záloze. LibKit nemůže vědět, že jste je smazali záměrně. Smažte je znovu nebo klepněte na **{undo}**."]],
         ["Mohu vrátit smazané poznámky?", ["Ano, pokud máte starší zálohu, ve které ještě jsou. Otevřete aktuální zálohu, přejděte na **{merge}** a přidejte tu starší."]],
     ["Jak nasdílím část svých poznámek?", ["1. V části **{notes}** vyberte poznámky. Filtry je pomohou najít podle štítku nebo data.", "2. Stiskněte **{more}**, pak **{shareNotes}** a pošlete soubor.", "3. Druhý člověk zde otevře vlastní zálohu, přejde do části **{merge}** a přidá váš soubor tlačítkem **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Když se něco pokazí", "c": [], "qa": [
         ["Soubor se neotevře", ["- Zkontrolujte, že název končí na .jwlibrary a že se soubor stáhl celý.", "- Vytvořte v JW Library zálohu znovu a zkuste nový soubor.", "- Pokud zpráva říká, že záloha je z novější verze, LibKit tuto verzi zatím nepodporuje."]],
+    ["Nemohu vybrat soubor na Disku Google nebo v jiném cloudu", ["Nejprve soubor stáhněte do zařízení. Potom ho zde vyberte ze stažených souborů."]],
+    ["JW Library nový soubor neobnoví", ["- Aktualizujte JW Library na tomto zařízení.", "- Otevřete **{repair}**, opravte nalezené chyby a exportujte znovu.", "- Pokud to stále nefunguje, obnovte čerstvou zálohu, kterou jste vytvořili v JW Library."]],
         ["Záloha je poškozená nebo obsahuje chyby", ["Otevřete **{repair}**. LibKit ukáže, co našel, a nic nezmění, dokud si nevyberete."]],
         ["Karta se zavřela ještě před exportem", ["Otevřete LibKit znovu ve stejném prohlížeči. Pokud se koncept uložil, klepněte na úvodní obrazovce na **{continue}**. Zálohy otevřené s heslem koncept nemají."]],
         ["Běží pomalu nebo dochází paměť", ["Zálohy s mnoha videi potřebují hodně paměti. Zavřete ostatní karty nebo použijte počítač."]]

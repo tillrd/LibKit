@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Beberapa perangkat", "c": [], "qa": [
         ["Bagaimana menggabungkan catatan dari dua perangkat?", ["1. Buat cadangan di masing-masing perangkat.", "2. Buka salah satunya di sini.", "3. Buka **{merge}**, tekan **{addBackups}**, dan pilih yang lain.", "4. Periksa apa yang akan dimasukkan lalu gabungkan.", "5. Ekspor file baru dan pulihkan di kedua perangkat."]],
+    ["Apa bedanya menggabungkan dan memulihkan?", ["Memulihkan di JW Library mengganti semua yang ada di perangkat dengan isi file. Menggabungkan di sini menyatukan beberapa cadangan menjadi satu file baru. Pulihkan file itu agar semuanya ada di setiap perangkat."]],
         ["Mengapa catatan yang sudah dihapus muncul lagi setelah digabungkan?", ["Catatan itu masih ada di cadangan yang lain. LibKit tidak bisa tahu bahwa Anda sengaja menghapusnya. Hapus lagi atau tekan **{undo}**."]],
         ["Bisakah saya mengembalikan catatan yang sudah saya hapus?", ["Bisa, jika Anda punya cadangan lama yang masih memuatnya. Buka cadangan Anda yang sekarang, buka **{merge}**, dan tambahkan cadangan yang lama."]],
     ["Bagaimana membagikan sebagian catatan saya?", ["1. Di **{notes}**, pilih catatannya. Filter membantu mencarinya menurut label atau tanggal.", "2. Tekan **{more}**, lalu **{shareNotes}**, dan kirim filenya.", "3. Orang lain membuka cadangannya sendiri di sini, masuk ke **{merge}**, lalu menambahkan file Anda dengan **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Jika ada masalah", "c": [], "qa": [
         ["File tidak bisa dibuka", ["- Pastikan namanya berakhiran .jwlibrary dan file sudah terunduh lengkap.", "- Buat lagi cadangan di JW Library dan coba file baru.", "- Jika pesannya menyatakan cadangan berasal dari versi yang lebih baru, LibKit belum mendukung versi itu."]],
+    ["Saya tidak bisa memilih file di Google Drive atau cloud lain", ["Unduh dulu file itu ke perangkat Anda. Lalu pilih di sini dari unduhan."]],
+    ["JW Library tidak memulihkan file baru", ["- Perbarui JW Library di perangkat itu.", "- Buka **{repair}**, perbaiki yang ditemukan, lalu ekspor lagi.", "- Jika masih tidak berhasil, pulihkan cadangan terbaru yang Anda buat di JW Library."]],
         ["Cadangan rusak atau berisi kesalahan", ["Buka **{repair}**. LibKit menampilkan apa yang ditemukan dan tidak mengubah apa pun sampai Anda memilih."]],
         ["Tab tertutup sebelum saya mengekspor", ["Buka LibKit lagi di browser yang sama. Jika draf tersimpan, tekan **{continue}** di layar awal. Cadangan yang dibuka dengan kata sandi tidak punya draf."]],
         ["Lambat atau kehabisan memori", ["Cadangan dengan banyak video memerlukan banyak memori. Tutup tab lain atau gunakan komputer."]]

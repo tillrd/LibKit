@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Plusieurs appareils", "c": [], "qa": [
         ["Comment réunir les notes de deux appareils ?", ["1. Faites une sauvegarde sur chaque appareil.", "2. Ouvrez l’une d’elles ici.", "3. Allez dans **{merge}**, touchez **{addBackups}** et choisissez l’autre.", "4. Vérifiez ce qui sera ajouté, puis fusionnez.", "5. Exportez le nouveau fichier et restaurez-le sur les deux appareils."]],
+    ["Quelle est la différence entre fusionner et restaurer ?", ["Restaurer dans JW Library remplace tout ce qui est sur l’appareil par le contenu du fichier. Fusionner ici réunit plusieurs sauvegardes dans un nouveau fichier. Restaurez ce fichier pour tout avoir sur chaque appareil."]],
         ["Pourquoi des notes supprimées sont-elles revenues après la fusion ?", ["Elles étaient encore dans l’autre sauvegarde. LibKit ne peut pas savoir que vous les aviez supprimées exprès. Supprimez-les de nouveau ou touchez **{undo}**."]],
         ["Puis-je récupérer des notes que j’ai supprimées ?", ["Oui, si vous avez une sauvegarde plus ancienne qui les contient encore. Ouvrez votre sauvegarde actuelle, allez dans **{merge}** et ajoutez l’ancienne."]],
     ["Comment partager une partie de mes notes ?", ["1. Dans **{notes}**, sélectionnez les notes. Les filtres aident à les trouver par catégorie ou par date.", "2. Appuyez sur **{more}**, puis sur **{shareNotes}**, et envoyez le fichier.", "3. L’autre personne ouvre ici sa propre sauvegarde, va dans **{merge}** et ajoute votre fichier avec **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "En cas de problème", "c": [], "qa": [
         ["Le fichier ne s’ouvre pas", ["- Vérifiez que le nom se termine par .jwlibrary et que le fichier a été téléchargé en entier.", "- Refaites la sauvegarde dans JW Library et essayez le nouveau fichier.", "- Si le message indique que la sauvegarde vient d’une version plus récente, LibKit ne prend pas encore en charge cette version."]],
+    ["Je ne peux pas choisir mon fichier dans Google Drive ou un autre cloud", ["Téléchargez d’abord le fichier sur votre appareil. Choisissez-le ensuite ici dans les téléchargements."]],
+    ["JW Library ne restaure pas le nouveau fichier", ["- Mettez à jour JW Library sur cet appareil.", "- Ouvrez **{repair}**, corrigez ce qui est trouvé et exportez à nouveau.", "- Si cela ne marche toujours pas, restaurez la sauvegarde récente que vous avez faite dans JW Library."]],
         ["La sauvegarde est endommagée ou contient des erreurs", ["Ouvrez **{repair}**. LibKit montre ce qu’il a trouvé et ne change rien tant que vous n’avez pas choisi."]],
         ["L’onglet s’est fermé avant l’export", ["Rouvrez LibKit dans le même navigateur. Si un brouillon a été gardé, touchez **{continue}** sur l’écran d’accueil. Les sauvegardes ouvertes avec un mot de passe n’ont pas de brouillon."]],
         ["C’est lent ou la mémoire manque", ["Les sauvegardes avec beaucoup de vidéos demandent beaucoup de mémoire. Fermez les autres onglets ou utilisez un ordinateur."]]

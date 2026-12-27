@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Several devices", "c": [], "qa": [
         ["How do I join notes from two devices?", ["1. Make a backup on each device.", "2. Open one of them here.", "3. Go to **{merge}**, press **{addBackups}** and choose the other.", "4. Check what will be brought in and merge.", "5. Export the new file and restore it on both devices."]],
+    ["What is the difference between merging and restoring?", ["Restoring in JW Library replaces everything on the device with what is in the file. Merging here joins several backups into one new file. Restore that file to have everything on every device."]],
         ["Why did deleted notes come back after merging?", ["They were still in the other backup. LibKit can’t know that you deleted them on purpose. Delete them again or press **{undo}**."]],
         ["Can I bring back notes that I deleted?", ["Yes, if you have an older backup that still has them. Open your current backup, go to **{merge}** and add the older one."]],
     ["How do I share some of my notes?", ["1. In **{notes}**, select the notes. The filters help you find them by tag or date.", "2. Press **{more}**, then **{shareNotes}**, and send the file.", "3. The other person opens their own backup here, goes to **{merge}** and adds your file with **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "If something goes wrong", "c": [], "qa": [
         ["The file does not open", ["- Check that the name ends in .jwlibrary and that the file was downloaded completely.", "- Make the backup again in JW Library and try the new file.", "- If the message says that the backup is from a newer version, LibKit does not support that version yet."]],
+    ["I can’t choose my file in Google Drive or another cloud", ["First download the file to your device. Then choose it here from the downloads."]],
+    ["JW Library does not restore the new file", ["- Update JW Library on that device.", "- Open **{repair}**, fix what it finds and export again.", "- If it still does not work, restore the fresh backup that you made in JW Library."]],
         ["The backup is damaged or has mistakes", ["Open **{repair}**. LibKit shows what it found and changes nothing until you choose."]],
         ["The tab closed before I exported", ["Open LibKit again in the same browser. If a draft was kept, press **{continue}** on the start screen. Backups opened with a password have no draft."]],
         ["It is slow or runs out of memory", ["Backups with many videos need a lot of memory. Close other tabs or use a computer."]]

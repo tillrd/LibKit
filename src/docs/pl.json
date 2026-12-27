@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Kilka urządzeń", "c": [], "qa": [
         ["Jak połączyć notatki z dwóch urządzeń?", ["1. Zrób kopię zapasową na każdym urządzeniu.", "2. Otwórz jedną z nich tutaj.", "3. Przejdź do **{merge}**, naciśnij **{addBackups}** i wybierz drugą.", "4. Sprawdź, co zostanie dodane, i połącz.", "5. Wyeksportuj nowy plik i przywróć go na obu urządzeniach."]],
+    ["Czym różni się łączenie od przywracania?", ["Przywracanie w JW Library zastępuje wszystko na urządzeniu zawartością pliku. Łączenie tutaj zbiera kilka kopii w jeden nowy plik. Przywróć ten plik, aby mieć wszystko na każdym urządzeniu."]],
         ["Dlaczego usunięte notatki wróciły po połączeniu?", ["Nadal były w drugiej kopii. LibKit nie może wiedzieć, że usunięto je celowo. Usuń je ponownie lub naciśnij **{undo}**."]],
         ["Czy mogę odzyskać usunięte notatki?", ["Tak, jeśli masz starszą kopię, która je jeszcze zawiera. Otwórz obecną kopię, przejdź do **{merge}** i dodaj tę starszą."]],
     ["Jak udostępnić część notatek?", ["1. W sekcji **{notes}** zaznacz notatki. Filtry pomogą znaleźć je według etykiety lub daty.", "2. Naciśnij **{more}**, potem **{shareNotes}** i wyślij plik.", "3. Druga osoba otwiera tutaj własną kopię, przechodzi do **{merge}** i dodaje Twój plik przyciskiem **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Gdy coś pójdzie nie tak", "c": [], "qa": [
         ["Plik się nie otwiera", ["- Sprawdź, czy nazwa kończy się na .jwlibrary i czy plik został pobrany w całości.", "- Zrób ponownie kopię w JW Library i spróbuj z nowym plikiem.", "- Jeśli komunikat mówi, że kopia pochodzi z nowszej wersji, LibKit jeszcze nie obsługuje tej wersji."]],
+    ["Nie mogę wybrać pliku z Dysku Google lub innej chmury", ["Najpierw pobierz plik na urządzenie. Potem wybierz go tutaj z pobranych."]],
+    ["JW Library nie przywraca nowego pliku", ["- Zaktualizuj JW Library na tym urządzeniu.", "- Otwórz **{repair}**, napraw to, co zostanie znalezione, i wyeksportuj ponownie.", "- Jeśli nadal nie działa, przywróć świeżą kopię zrobioną w JW Library."]],
         ["Kopia jest uszkodzona lub ma błędy", ["Otwórz **{repair}**. LibKit pokazuje, co znalazł, i niczego nie zmienia, dopóki nie dokonasz wyboru."]],
         ["Karta zamknęła się przed eksportem", ["Otwórz LibKit ponownie w tej samej przeglądarce. Jeśli wersja robocza została zachowana, naciśnij **{continue}** na ekranie startowym. Kopie otwarte hasłem nie mają wersji roboczej."]],
         ["Działa wolno lub brakuje pamięci", ["Kopie z wieloma filmami wymagają dużo pamięci. Zamknij inne karty lub użyj komputera."]]

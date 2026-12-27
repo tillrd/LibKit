@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Birden fazla cihaz", "c": [], "qa": [
         ["İki cihazdaki notları nasıl birleştiririm?", ["1. Her cihazda bir yedek alın.", "2. Birini burada açın.", "3. **{merge}** bölümüne gidin, **{addBackups}** düğmesine basın ve diğerini seçin.", "4. Neyin aktarılacağını kontrol edin ve birleştirin.", "5. Yeni dosyayı dışa aktarın ve iki cihaza da geri yükleyin."]],
+    ["Birleştirme ile geri yükleme arasındaki fark nedir?", ["JW Library’de geri yükleme, cihazdaki her şeyi dosyadakilerle değiştirir. Buradaki birleştirme, birkaç yedeği yeni bir dosyada toplar. Her cihazda her şeyin olması için o dosyayı geri yükleyin."]],
         ["Birleştirdikten sonra silinen notlar neden geri geldi?", ["Notlar diğer yedekte hâlâ duruyordu. LibKit onları bilerek sildiğinizi bilemez. Yeniden silin ya da **{undo}** düğmesine basın."]],
         ["Sildiğim notları geri getirebilir miyim?", ["Evet, onları hâlâ içeren daha eski bir yedeğiniz varsa. Şimdiki yedeğinizi açın, **{merge}** bölümüne gidin ve eski yedeği ekleyin."]],
     ["Notlarımın bir kısmını nasıl paylaşırım?", ["1. **{notes}** bölümünde notları seçin. Filtreler, notları etikete veya tarihe göre bulmanıza yardım eder.", "2. **{more}**, ardından **{shareNotes}** düğmesine basın ve dosyayı gönderin.", "3. Diğer kişi burada kendi yedeğini açar, **{merge}** bölümüne gider ve dosyanızı **{addBackups}** düğmesiyle ekler.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Bir sorun olursa", "c": [], "qa": [
         ["Dosya açılmıyor", ["- Adın .jwlibrary ile bittiğini ve dosyanın tamamen indirildiğini kontrol edin.", "- JW Library’de yeniden yedek alın ve yeni dosyayı deneyin.", "- İleti yedeğin daha yeni bir sürümden olduğunu söylüyorsa LibKit o sürümü henüz desteklemiyor demektir."]],
+    ["Google Drive’daki veya başka bir buluttaki dosyamı seçemiyorum", ["Önce dosyayı cihazınıza indirin. Sonra burada indirilenlerden seçin."]],
+    ["JW Library yeni dosyayı geri yüklemiyor", ["- O cihazda JW Library’yi güncelleyin.", "- **{repair}** bölümünü açın, bulunanları düzeltin ve yeniden dışa aktarın.", "- Hâlâ olmuyorsa JW Library’de aldığınız güncel yedeği geri yükleyin."]],
         ["Yedek hasarlı veya hatalı", ["**{repair}** bölümünü açın. LibKit bulduklarını gösterir ve siz seçim yapana kadar hiçbir şeyi değiştirmez."]],
         ["Dışa aktarmadan önce sekme kapandı", ["LibKit’i aynı tarayıcıda yeniden açın. Taslak saklandıysa başlangıç ekranında **{continue}** düğmesine basın. Parolayla açılan yedeklerin taslağı olmaz."]],
         ["Yavaş çalışıyor veya bellek yetmiyor", ["Çok sayıda video içeren yedekler çok bellek ister. Diğer sekmeleri kapatın ya da bilgisayar kullanın."]]

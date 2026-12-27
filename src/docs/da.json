@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Flere enheder", "c": [], "qa": [
         ["Hvordan samler jeg noter fra to enheder?", ["1. Lav en sikkerhedskopi på hver enhed.", "2. Åbn den ene her.", "3. Gå til **{merge}**, tryk på **{addBackups}**, og vælg den anden.", "4. Kontrollér, hvad der hentes ind, og flet.", "5. Eksportér den nye fil, og gendan den på begge enheder."]],
+    ["Hvad er forskellen på at flette og gendanne?", ["Gendannelse i JW Library erstatter alt på enheden med det, der er i filen. Fletning her samler flere kopier i én ny fil. Gendan den fil for at have alt på alle enheder."]],
         ["Hvorfor kom slettede noter tilbage efter fletningen?", ["De var stadig i den anden sikkerhedskopi. LibKit kan ikke vide, at du slettede dem med vilje. Slet dem igen, eller tryk på **{undo}**."]],
         ["Kan jeg få slettede noter tilbage?", ["Ja, hvis du har en ældre sikkerhedskopi, hvor de stadig findes. Åbn din nuværende sikkerhedskopi, gå til **{merge}**, og tilføj den ældre."]],
     ["Hvordan deler jeg nogle af mine noter?", ["1. Vælg noterne under **{notes}**. Filtrene hjælper dig med at finde dem efter etiket eller dato.", "2. Tryk på **{more}** og derefter på **{shareNotes}**, og send filen.", "3. Den anden person åbner sin egen sikkerhedskopi her, går til **{merge}** og tilføjer din fil med **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Hvis noget går galt", "c": [], "qa": [
         ["Filen kan ikke åbnes", ["- Tjek, at navnet ender på .jwlibrary, og at filen er hentet helt.", "- Lav sikkerhedskopien igen i JW Library, og prøv den nye fil.", "- Hvis meddelelsen siger, at sikkerhedskopien er fra en nyere version, understøtter LibKit ikke den version endnu."]],
+    ["Jeg kan ikke vælge min fil i Google Drev eller en anden sky", ["Hent først filen til enheden. Vælg den derefter her blandt de hentede filer."]],
+    ["JW Library gendanner ikke den nye fil", ["- Opdater JW Library på den enhed.", "- Åbn **{repair}**, ret det, der findes, og eksportér igen.", "- Hvis det stadig ikke virker, så gendan den nye sikkerhedskopi, du lavede i JW Library."]],
         ["Sikkerhedskopien er beskadiget eller har fejl", ["Åbn **{repair}**. LibKit viser, hvad det har fundet, og ændrer intet, før du vælger."]],
         ["Fanen blev lukket, før jeg eksporterede", ["Åbn LibKit igen i samme browser. Hvis der blev beholdt en kladde, så tryk på **{continue}** på startskærmen. Sikkerhedskopier, der er åbnet med adgangskode, har ingen kladde."]],
         ["Det er langsomt eller løber tør for hukommelse", ["Sikkerhedskopier med mange videoer kræver meget hukommelse. Luk andre faner, eller brug en computer."]]

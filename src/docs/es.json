@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Varios dispositivos", "c": [], "qa": [
         ["¿Cómo junto las notas de dos dispositivos?", ["1. Haga una copia de seguridad en cada dispositivo.", "2. Abra una de ellas aquí.", "3. Vaya a **{merge}**, pulse **{addBackups}** y elija la otra.", "4. Revise lo que se va a incorporar y combine.", "5. Exporte el archivo nuevo y restáurelo en los dos dispositivos."]],
+    ["¿Qué diferencia hay entre unir y restaurar?", ["Restaurar en JW Library reemplaza todo lo que hay en el dispositivo por lo que hay en el archivo. Unir aquí junta varias copias en un archivo nuevo. Restaure ese archivo para tenerlo todo en cada dispositivo."]],
         ["¿Por qué han vuelto notas borradas después de combinar?", ["Seguían en la otra copia. LibKit no puede saber que usted las borró a propósito. Bórrelas de nuevo o pulse **{undo}**."]],
         ["¿Puedo recuperar notas que borré?", ["Sí, si tiene una copia más antigua que todavía las contenga. Abra su copia actual, vaya a **{merge}** y añada la más antigua."]],
     ["¿Cómo comparto algunas de mis notas?", ["1. En **{notes}**, seleccione las notas. Los filtros ayudan a encontrarlas por etiqueta o fecha.", "2. Pulse **{more}**, luego **{shareNotes}**, y envíe el archivo.", "3. La otra persona abre aquí su propia copia, va a **{merge}** y añade su archivo con **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Si algo va mal", "c": [], "qa": [
         ["El archivo no se abre", ["- Compruebe que el nombre termina en .jwlibrary y que el archivo se descargó por completo.", "- Vuelva a hacer la copia de seguridad en JW Library y pruebe con el archivo nuevo.", "- Si el mensaje dice que la copia es de una versión más reciente, LibKit todavía no admite esa versión."]],
+    ["No puedo elegir mi archivo en Google Drive u otra nube", ["Primero descargue el archivo en su dispositivo. Luego elíjalo aquí desde las descargas."]],
+    ["JW Library no restaura el archivo nuevo", ["- Actualice JW Library en ese dispositivo.", "- Abra **{repair}**, corrija lo que encuentre y exporte de nuevo.", "- Si aún no funciona, restaure la copia reciente que hizo en JW Library."]],
         ["La copia está dañada o tiene errores", ["Abra **{repair}**. LibKit muestra lo que ha encontrado y no cambia nada hasta que usted elija."]],
         ["La pestaña se cerró antes de exportar", ["Vuelva a abrir LibKit en el mismo navegador. Si se guardó un borrador, pulse **{continue}** en la pantalla de inicio. Las copias abiertas con contraseña no tienen borrador."]],
         ["Va lento o se queda sin memoria", ["Las copias con muchos videos necesitan mucha memoria. Cierre otras pestañas o use un ordenador."]]

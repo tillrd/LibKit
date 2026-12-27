@@ -84,6 +84,7 @@
       ] },
       { "id": "devices", "h": "Več naprav", "c": [], "qa": [
         ["Kako združim zapiske iz dveh naprav?", ["1. Na vsaki napravi naredite varnostno kopijo.", "2. Eno od njih odprite tukaj.", "3. Pojdite na **{merge}**, pritisnite **{addBackups}** in izberite drugo.", "4. Preverite, kaj bo dodano, in združite.", "5. Izvozite novo datoteko in jo obnovite v obeh napravah."]],
+    ["Kakšna je razlika med združevanjem in obnovitvijo?", ["Obnovitev v JW Library zamenja vse v napravi z vsebino datoteke. Združevanje tukaj zbere več kopij v eno novo datoteko. Obnovite to datoteko in vse boste imeli v vsaki napravi."]],
         ["Zakaj so se po združitvi vrnili izbrisani zapiski?", ["Še vedno so bili v drugi kopiji. LibKit ne more vedeti, da ste jih izbrisali namenoma. Izbrišite jih znova ali pritisnite **{undo}**."]],
         ["Ali lahko vrnem izbrisane zapiske?", ["Da, če imate starejšo kopijo, v kateri so še. Odprite trenutno kopijo, pojdite na **{merge}** in dodajte starejšo."]],
     ["Kako delim del svojih zapiskov?", ["1. V razdelku **{notes}** izberite zapiske. Filtri jih pomagajo najti po oznaki ali datumu.", "2. Pritisnite **{more}**, nato **{shareNotes}** in pošljite datoteko.", "3. Druga oseba tukaj odpre svojo kopijo, gre v **{merge}** in doda vašo datoteko z gumbom **{addBackups}**.", "{shareWarn}"]]
@@ -96,6 +97,8 @@
       ] },
       { "id": "problems", "h": "Če gre kaj narobe", "c": [], "qa": [
         ["Datoteka se ne odpre", ["- Preverite, ali se ime konča z .jwlibrary in ali je bila datoteka prenesena v celoti.", "- V JW Library znova naredite varnostno kopijo in poskusite z novo datoteko.", "- Če sporočilo pravi, da je kopija iz novejše različice, LibKit te različice še ne podpira."]],
+    ["Ne morem izbrati datoteke v storitvi Google Drive ali drugem oblaku", ["Datoteko najprej prenesite v napravo. Nato jo tukaj izberite med prenosi."]],
+    ["JW Library ne obnovi nove datoteke", ["- Posodobite JW Library v tej napravi.", "- Odprite **{repair}**, popravite najdeno in znova izvozite.", "- Če še vedno ne deluje, obnovite svežo kopijo, ki ste jo naredili v JW Library."]],
         ["Varnostna kopija je poškodovana ali ima napake", ["Odprite **{repair}**. LibKit pokaže, kaj je našel, in ničesar ne spremeni, dokler ne izberete."]],
         ["Zavihek se je zaprl pred izvozom", ["Znova odprite LibKit v istem brskalniku. Če je osnutek ohranjen, na začetnem zaslonu pritisnite **{continue}**. Kopije, odprte z geslom, nimajo osnutka."]],
         ["Deluje počasi ali zmanjkuje pomnilnika", ["Kopije z veliko videi potrebujejo veliko pomnilnika. Zaprite druge zavihke ali uporabite računalnik."]]
