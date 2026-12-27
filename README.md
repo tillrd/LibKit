@@ -7,7 +7,7 @@
 **See, edit, merge and repair everything inside a JW Library backup.**<br>
 Your file is processed on your device and is never uploaded.
 
-[![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/license-PolyForm%20Shield%201.0.0-blue.svg)](LICENSE)
+[![License: GPL v3 or later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 ![Node.js 24](https://img.shields.io/badge/node-24-339933.svg)
 ![41 languages](https://img.shields.io/badge/languages-41-8a63d2.svg)
 
@@ -256,15 +256,17 @@ Fork the repository, make your change and open a pull request. [CONTRIBUTING.md]
 
 ## License
 
-LibKit is source-available under the [PolyForm Shield License 1.0.0](LICENSE). © 2026 [@tillrd](https://github.com/tillrd).
+Copyright © 2026 [@tillrd](https://github.com/tillrd).
 
-| You may | You may not |
+LibKit is open source. You can redistribute it and/or modify it under the terms of the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes without any warranty.
+
+| You may | If you share a copy or a changed version, you must |
 | --- | --- |
-| Use LibKit for free | Publish a copy of LibKit as your own app or site |
-| Read and study the code | Offer a product that competes with LibKit, even free of charge |
-| Change it for yourself and suggest improvements | Remove the license and the required notices from copies |
+| Use LibKit for any purpose | Keep the license and the copyright notices |
+| Read, study and change the code | Make its source code available under the same license |
+| Share or sell copies and changed versions | Say that you changed it, and when |
 
-This table is only a summary. The [license](LICENSE) is what counts. If you would like to do something that it does not allow, please ask.
+This table is only a summary. The [license](LICENSE) is what counts. If you need other terms, please ask.
 
 The license covers the code of LibKit. Libraries keep [their own licenses](THIRD_PARTY_NOTICES.md). It gives no rights to the names JW Library and JW.ORG or to any publications.
 

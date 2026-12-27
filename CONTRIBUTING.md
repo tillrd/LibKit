@@ -28,7 +28,7 @@ LibKit works only with a person's own backup. Changes are not accepted if they:
 
 ## License of your contribution
 
-LibKit is available under the [PolyForm Shield License 1.0.0](LICENSE). You may fork and change it to prepare a contribution. You may not use it to offer a competing app.
+LibKit is open source under the [GNU General Public License](LICENSE), version 3 or any later version. You may fork, change and share it under the terms of that license.
 
 By sending a contribution, you confirm that:
 

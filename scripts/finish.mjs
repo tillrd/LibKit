@@ -6,6 +6,8 @@ import { gzipSync } from 'node:zlib';
 if (existsSync('out/_next')) rmSync('out/_next', { recursive: true });
 // The licenses of the bundled libraries ask that their texts go with every copy, and minifying removes them from the code.
 copyFileSync('THIRD_PARTY_NOTICES.md', 'out/third-party-notices.txt');
+// The GPL asks that its text goes with every copy of LibKit too.
+copyFileSync('LICENSE', 'out/license.txt');
 const pages = readdirSync('out', { recursive: true }).filter((f) => f.endsWith('.html')).sort();
 for (const f of pages) if (readFileSync('out/' + f, 'utf8').includes('/_next/')) throw new Error(f + ' refers to the removed _next folder');
 // For search engines. The map needs full addresses, so it is written only when Vercel tells the address of the site.
