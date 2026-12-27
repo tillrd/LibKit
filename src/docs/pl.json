@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Kilka urządzeń", "c": [], "qa": [
         ["Jak połączyć notatki z dwóch urządzeń?", ["1. Zrób kopię zapasową na każdym urządzeniu.", "2. Otwórz jedną z nich tutaj.", "3. Przejdź do **{merge}**, naciśnij **{addBackups}** i wybierz drugą.", "4. Sprawdź, co zostanie dodane, i połącz.", "5. Wyeksportuj nowy plik i przywróć go na obu urządzeniach."]],
         ["Dlaczego usunięte notatki wróciły po połączeniu?", ["Nadal były w drugiej kopii. LibKit nie może wiedzieć, że usunięto je celowo. Usuń je ponownie lub naciśnij **{undo}**."]],
-        ["Czy mogę odzyskać usunięte notatki?", ["Tak, jeśli masz starszą kopię, która je jeszcze zawiera. Otwórz obecną kopię, przejdź do **{merge}** i dodaj tę starszą."]]
+        ["Czy mogę odzyskać usunięte notatki?", ["Tak, jeśli masz starszą kopię, która je jeszcze zawiera. Otwórz obecną kopię, przejdź do **{merge}** i dodaj tę starszą."]],
+    ["Jak udostępnić część notatek?", ["1. W sekcji **{notes}** zaznacz notatki. Filtry pomogą znaleźć je według etykiety lub daty.", "2. Naciśnij **{more}**, potem **{shareNotes}** i wyślij plik.", "3. Druga osoba otwiera tutaj własną kopię, przechodzi do **{merge}** i dodaje Twój plik przyciskiem **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Edycja", "c": [], "qa": [
         ["Dlaczego nie widzę zakreślonego tekstu?", ["JW Library zapisuje tylko miejsce i kolor zakreślenia. Tekst jest w publikacji, dlatego podajemy link do strony."]],

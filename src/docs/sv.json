@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Flera enheter", "c": [], "qa": [
         ["Hur sätter jag ihop anteckningar från två enheter?", ["1. Gör en säkerhetskopia på varje enhet.", "2. Öppna en av dem här.", "3. Gå till **{merge}**, tryck på **{addBackups}** och välj den andra.", "4. Kontrollera vad som tas in och slå ihop.", "5. Exportera den nya filen och återställ den på båda enheterna."]],
         ["Varför kom raderade anteckningar tillbaka efter sammanslagningen?", ["De fanns kvar i den andra säkerhetskopian. LibKit kan inte veta att du raderade dem med flit. Radera dem igen eller tryck på **{undo}**."]],
-        ["Kan jag få tillbaka anteckningar som jag har raderat?", ["Ja, om du har en äldre säkerhetskopia där de finns kvar. Öppna din nuvarande säkerhetskopia, gå till **{merge}** och lägg till den äldre."]]
+        ["Kan jag få tillbaka anteckningar som jag har raderat?", ["Ja, om du har en äldre säkerhetskopia där de finns kvar. Öppna din nuvarande säkerhetskopia, gå till **{merge}** och lägg till den äldre."]],
+    ["Hur delar jag några av mina anteckningar?", ["1. Välj anteckningarna under **{notes}**. Filtren hjälper dig att hitta dem efter etikett eller datum.", "2. Tryck på **{more}**, sedan på **{shareNotes}**, och skicka filen.", "3. Den andra personen öppnar sin egen säkerhetskopia här, går till **{merge}** och lägger till din fil med **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Redigering", "c": [], "qa": [
         ["Varför ser jag inte den markerade texten?", ["JW Library sparar bara plats och färg för en markering. Texten finns i publikationen, därför finns en länk till webbplatsen."]],

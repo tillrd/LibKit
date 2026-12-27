@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Varios dispositivos", "c": [], "qa": [
         ["¿Cómo junto las notas de dos dispositivos?", ["1. Haga una copia de seguridad en cada dispositivo.", "2. Abra una de ellas aquí.", "3. Vaya a **{merge}**, pulse **{addBackups}** y elija la otra.", "4. Revise lo que se va a incorporar y combine.", "5. Exporte el archivo nuevo y restáurelo en los dos dispositivos."]],
         ["¿Por qué han vuelto notas borradas después de combinar?", ["Seguían en la otra copia. LibKit no puede saber que usted las borró a propósito. Bórrelas de nuevo o pulse **{undo}**."]],
-        ["¿Puedo recuperar notas que borré?", ["Sí, si tiene una copia más antigua que todavía las contenga. Abra su copia actual, vaya a **{merge}** y añada la más antigua."]]
+        ["¿Puedo recuperar notas que borré?", ["Sí, si tiene una copia más antigua que todavía las contenga. Abra su copia actual, vaya a **{merge}** y añada la más antigua."]],
+    ["¿Cómo comparto algunas de mis notas?", ["1. En **{notes}**, seleccione las notas. Los filtros ayudan a encontrarlas por etiqueta o fecha.", "2. Pulse **{more}**, luego **{shareNotes}**, y envíe el archivo.", "3. La otra persona abre aquí su propia copia, va a **{merge}** y añade su archivo con **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Edición", "c": [], "qa": [
         ["¿Por qué no veo el texto subrayado?", ["JW Library guarda solo el lugar y el color de un subrayado. El texto está en la publicación, por eso hay un enlace al sitio."]],

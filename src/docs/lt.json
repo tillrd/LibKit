@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Keli įrenginiai", "c": [], "qa": [
         ["Kaip sujungti dviejų įrenginių užrašus?", ["1. Sukurkite atsarginę kopiją kiekviename įrenginyje.", "2. Vieną iš jų atverkite čia.", "3. Eikite į **{merge}**, paspauskite **{addBackups}** ir pasirinkite kitą.", "4. Patikrinkite, kas bus perkelta, ir sujunkite.", "5. Eksportuokite naują failą ir atkurkite jį abiejuose įrenginiuose."]],
         ["Kodėl po sujungimo sugrįžo ištrinti užrašai?", ["Jie tebebuvo kitoje atsarginėje kopijoje. LibKit negali žinoti, kad juos ištrynėte tyčia. Ištrinkite juos dar kartą arba paspauskite **{undo}**."]],
-        ["Ar galiu susigrąžinti ištrintus užrašus?", ["Taip, jei turite senesnę atsarginę kopiją, kurioje jie dar yra. Atverkite dabartinę kopiją, eikite į **{merge}** ir pridėkite senesniąją."]]
+        ["Ar galiu susigrąžinti ištrintus užrašus?", ["Taip, jei turite senesnę atsarginę kopiją, kurioje jie dar yra. Atverkite dabartinę kopiją, eikite į **{merge}** ir pridėkite senesniąją."]],
+    ["Kaip pasidalyti dalimi užrašų?", ["1. Skiltyje **{notes}** pasirinkite užrašus. Filtrai padeda juos rasti pagal gairę arba datą.", "2. Paspauskite **{more}**, tada **{shareNotes}** ir išsiųskite failą.", "3. Kitas žmogus čia atidaro savo kopiją, eina į **{merge}** ir prideda jūsų failą mygtuku **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Redagavimas", "c": [], "qa": [
         ["Kodėl nematau paryškinto teksto?", ["JW Library išsaugo tik paryškinimo vietą ir spalvą. Tekstas yra leidinyje, todėl pateikta nuoroda į svetainę."]],

@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Meerdere apparaten", "c": [], "qa": [
         ["Hoe voeg ik notities van twee apparaten samen?", ["1. Maak op elk apparaat een back-up.", "2. Open er één hier.", "3. Ga naar **{merge}**, tik op **{addBackups}** en kies de andere.", "4. Controleer wat wordt overgenomen en voeg samen.", "5. Exporteer het nieuwe bestand en herstel het op beide apparaten."]],
         ["Waarom kwamen verwijderde notities terug na het samenvoegen?", ["Ze stonden nog in de andere back-up. LibKit kan niet weten dat je ze met opzet hebt verwijderd. Verwijder ze opnieuw of tik op **{undo}**."]],
-        ["Kan ik verwijderde notities terughalen?", ["Ja, als je een oudere back-up hebt waarin ze nog staan. Open je huidige back-up, ga naar **{merge}** en voeg de oudere toe."]]
+        ["Kan ik verwijderde notities terughalen?", ["Ja, als je een oudere back-up hebt waarin ze nog staan. Open je huidige back-up, ga naar **{merge}** en voeg de oudere toe."]],
+    ["Hoe deel ik een deel van mijn notities?", ["1. Selecteer de notities in **{notes}**. Met de filters vind je ze op label of datum.", "2. Druk op **{more}**, dan op **{shareNotes}**, en verstuur het bestand.", "3. De ander opent hier de eigen back-up, gaat naar **{merge}** en voegt je bestand toe met **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Bewerken", "c": [], "qa": [
         ["Waarom zie ik de gemarkeerde tekst niet?", ["JW Library bewaart alleen de plaats en kleur van een markering. De tekst staat in de publicatie, daarom is er een link naar de site."]],

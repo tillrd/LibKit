@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Several devices", "c": [], "qa": [
         ["How do I join notes from two devices?", ["1. Make a backup on each device.", "2. Open one of them here.", "3. Go to **{merge}**, press **{addBackups}** and choose the other.", "4. Check what will be brought in and merge.", "5. Export the new file and restore it on both devices."]],
         ["Why did deleted notes come back after merging?", ["They were still in the other backup. LibKit can’t know that you deleted them on purpose. Delete them again or press **{undo}**."]],
-        ["Can I bring back notes that I deleted?", ["Yes, if you have an older backup that still has them. Open your current backup, go to **{merge}** and add the older one."]]
+        ["Can I bring back notes that I deleted?", ["Yes, if you have an older backup that still has them. Open your current backup, go to **{merge}** and add the older one."]],
+    ["How do I share some of my notes?", ["1. In **{notes}**, select the notes. The filters help you find them by tag or date.", "2. Press **{more}**, then **{shareNotes}**, and send the file.", "3. The other person opens their own backup here, goes to **{merge}** and adds your file with **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Editing", "c": [], "qa": [
         ["Why don’t I see the highlighted text?", ["JW Library saves only the place and color of a highlight. The text is in the publication, so there is a link to the site."]],

@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Vários aparelhos", "c": [], "qa": [
         ["Como junto as anotações de dois aparelhos?", ["1. Faça um backup em cada aparelho.", "2. Abra um deles aqui.", "3. Vá em **{merge}**, toque em **{addBackups}** e escolha o outro.", "4. Confira o que será trazido e junte.", "5. Exporte o novo arquivo e restaure nos dois aparelhos."]],
         ["Por que anotações apagadas voltaram depois de juntar?", ["Elas ainda estavam no outro backup. O LibKit não tem como saber que você as apagou de propósito. Apague de novo ou toque em **{undo}**."]],
-        ["Posso trazer de volta anotações que apaguei?", ["Sim, se você tiver um backup mais antigo que ainda as tenha. Abra o backup atual, vá em **{merge}** e adicione o mais antigo."]]
+        ["Posso trazer de volta anotações que apaguei?", ["Sim, se você tiver um backup mais antigo que ainda as tenha. Abra o backup atual, vá em **{merge}** e adicione o mais antigo."]],
+    ["Como compartilho algumas das minhas anotações?", ["1. Em **{notes}**, selecione as anotações. Os filtros ajudam a encontrá-las por categoria ou data.", "2. Toque em **{more}**, depois em **{shareNotes}**, e envie o arquivo.", "3. A outra pessoa abre aqui o próprio backup, vai a **{merge}** e adiciona seu arquivo com **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Edição", "c": [], "qa": [
         ["Por que não vejo o texto destacado?", ["O JW Library guarda só o lugar e a cor do destaque. O texto está na publicação, por isso há um link para o site."]],

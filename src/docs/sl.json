@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Več naprav", "c": [], "qa": [
         ["Kako združim zapiske iz dveh naprav?", ["1. Na vsaki napravi naredite varnostno kopijo.", "2. Eno od njih odprite tukaj.", "3. Pojdite na **{merge}**, pritisnite **{addBackups}** in izberite drugo.", "4. Preverite, kaj bo dodano, in združite.", "5. Izvozite novo datoteko in jo obnovite v obeh napravah."]],
         ["Zakaj so se po združitvi vrnili izbrisani zapiski?", ["Še vedno so bili v drugi kopiji. LibKit ne more vedeti, da ste jih izbrisali namenoma. Izbrišite jih znova ali pritisnite **{undo}**."]],
-        ["Ali lahko vrnem izbrisane zapiske?", ["Da, če imate starejšo kopijo, v kateri so še. Odprite trenutno kopijo, pojdite na **{merge}** in dodajte starejšo."]]
+        ["Ali lahko vrnem izbrisane zapiske?", ["Da, če imate starejšo kopijo, v kateri so še. Odprite trenutno kopijo, pojdite na **{merge}** in dodajte starejšo."]],
+    ["Kako delim del svojih zapiskov?", ["1. V razdelku **{notes}** izberite zapiske. Filtri jih pomagajo najti po oznaki ali datumu.", "2. Pritisnite **{more}**, nato **{shareNotes}** in pošljite datoteko.", "3. Druga oseba tukaj odpre svojo kopijo, gre v **{merge}** in doda vašo datoteko z gumbom **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Urejanje", "c": [], "qa": [
         ["Zakaj ne vidim označenega besedila?", ["JW Library shrani le mesto in barvo označbe. Besedilo je v publikaciji, zato je dodana povezava na spletno mesto."]],

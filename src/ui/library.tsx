@@ -6,8 +6,10 @@ import type { Filter } from '../core/query';
 import { act, books, call, date, go, keep, leaveItem, local, num, S, setFlush, t, toast, useCall, pref } from './state';
 import { ask, Back, Btn, close, colorName, confirm, Dialog, Dot, Empty, Icon, List, none, open, pickedCount, Select, Swatches, Text, toSel, useDebounced, type Picked } from './bits';
 import { calm, leave, phone, play, side } from './motion';
-import { ExportDialog } from './tools';
+import { ExportDialog, ShareDialog } from './tools';
 
+/** A chosen day such as 2024-03-09, noon keeps it the same in every time zone. */
+const day = (v: string) => date(v + 'T12:00:00');
 export type LibKind = 'notes' | 'marks' | 'bookmarks' | 'fields';
 export const langName = (id: number | null) => { const l = id == null ? null : languages()[id]; return l ? l.name : id == null ? '' : '#' + id; };
 /** Grows when another screen sets a filter, so that an open list starts again with it. */
@@ -36,7 +38,7 @@ export function Library({ kind, id }: { kind: LibKind; id?: number }) {
   const noteTags = ((tags && tags.rows) || []).filter((x: any) => x.type === 1);
   const count = pickedCount(picked, total), args = { kind, filter: whole(f) }, sel = () => toSel(picked, whole(f));
   const active = Object.keys(f).filter((k) => k !== 'q' && k !== 'sort' && (f as any)[k] != null).length;
-  const label: { [k: string]: (v: any) => string } = { tag: (v) => tagNames[v] || '', color: colorName, pub: String, lang: langName, book: (v) => books[v - 1], year: String, only: (v) => t('only_' + v) };
+  const label: { [k: string]: (v: any) => string } = { tag: (v) => tagNames[v] || '', color: colorName, pub: String, lang: langName, book: (v) => books[v - 1], year: String, only: (v) => t('only_' + v), since: (v) => t('since') + ' ' + day(v), until: (v) => t('until') + ' ' + day(v) };
   const chosen = Object.keys(label).filter((k) => (f as any)[k] != null).map((k) => [k, label[k]((f as any)[k])]).filter((x) => x[1]);
   const isOn = (i: number) => (picked.all ? !picked.ids[i] : !!picked.ids[i]);
   const toggle = (i: number) => { const ids = { ...picked.ids }; if (ids[i]) delete ids[i]; else ids[i] = true; setPicked({ all: picked.all, ids }); setPicking(true); };
@@ -88,7 +90,7 @@ export function Library({ kind, id }: { kind: LibKind; id?: number }) {
         {picking && <button type="button" class="text" onClick={stop}>{t('done')}</button>}
       </div>
       <List op="page" args={args} height={(dense ? DENSE : HEIGHT)[kind]} label={t(kind)} row={row} onTotal={setTotal} empty={<Empty text={active || f.q ? t('nothingFound') : t('none_' + kind)}>{(active > 0 || !!f.q) && <Btn onClick={() => { setQ(''); setF({}); }}>{t('clearFilters')}</Btn>}</Empty>} />
-      {count > 0 && <Bulk kind={kind} count={count} sel={sel} tags={noteTags} done={stop} />}
+      {count > 0 && <Bulk kind={kind} count={count} sel={sel} tags={noteTags} tag={f.tag} done={stop} />}
     </section>
     <section class="right" aria-label={t('details')}>{id ? <Detail kind={kind} id={id} tags={noteTags} tagNames={tagNames} key={kind + id} /> : <div class="hint"><Icon n={{ notes: 'note', marks: 'mark', bookmarks: 'bookmark', fields: 'field' }[kind]} /><p>{t('pickItem')}</p></div>}</section>
   </div>;
@@ -130,11 +132,12 @@ function Filters({ kind, f, setF, tags, onSave }: { kind: LibKind; f: Filter; se
     {x.books.length > 0 && <Select label={t('book')} value={v('book')} onChange={put('book')} options={opt(x.books, (b) => books[b - 1])} />}
     {kind !== 'bookmarks' && <Select label={t('show')} value={v('only')} onChange={put('only', false)} options={([['', t('everything')]] as any).concat((kind === 'notes' ? ['untagged', 'untitled', 'empty', 'attached', 'free'] : kind === 'marks' ? ['withNote'] : ['empty']).map((o) => [o, t('only_' + o)]))} />}
     {kind === 'notes' && <Select label={t('sort')} value={f.sort || (f.when ? 'created' : 'new')} onChange={put('sort', false)} options={['new', 'old', 'created', 'place', 'title'].map((o) => [o, t('sort_' + o)]) as any} />}
+    {kind === 'notes' && (['since', 'until'] as const).map((k) => <Text key={k} type="date" name={k} label={t(k)} value={v(k)} min="1990-01-01" max="2100-12-31" onInput={(d) => { if (!d || /^(19|20)\d\d-\d\d-\d\d$/.test(d)) put(k, false)(d); }} />)}
     <div class="row-end">{onSave && <Btn onClick={onSave}>{t('saveFilter')}</Btn>}<Btn onClick={() => setF({ q: f.q })}>{t('clearFilters')}</Btn></div>
   </div>;
 }
 
-function Bulk({ kind, count, sel, tags, done }: { kind: LibKind; count: number; sel: () => any; tags: any[]; done: () => void }) {
+function Bulk({ kind, count, sel, tags, tag, done }: { kind: LibKind; count: number; sel: () => any; tags: any[]; tag?: number; done: () => void }) {
   const run = async (op: string, extra: any, text: string) => { const r = await act(op, { ...sel(), ...extra }, text); if (r !== undefined) done(); };
   const color = () => open(() => <Dialog title={t('changeColor')}><p>{t(kind === 'notes' ? 'colorNotesHint' : 'chosen', { n: count })}</p><Swatches onPick={(c) => { close(); run(kind === 'notes' ? 'notesColor' : 'marksColor', { color: c }, t('changed')); }} /></Dialog>);
   const del = { notes: 'notesDelete', marks: 'marksDelete', bookmarks: 'bookmarksDelete', fields: 'fieldsDelete' }[kind];
@@ -142,7 +145,7 @@ function Bulk({ kind, count, sel, tags, done }: { kind: LibKind; count: number; 
   const more: [string, string, () => void][] = [['edit', 'replace', () => open(() => <ReplaceDialog sel={sel()} done={done} />)]];
   if (count > 1) more.push(['merge', 'mergeNotes', () => confirm(t('mergeNotes'), t('mergeNotesHint', { n: count }), t('mergeNotes'), async () => { const r = await act('notesMerge', sel(), t('changed')); if (r) { done(); go('notes', r); } })]);
   const save = () => open(() => <ExportDialog kind={kind} sel={sel()} />);
-  more.push(['out', 'saveAs', save]);
+  more.push(['out', 'saveAs', save], ['send', 'shareNotes', () => open(() => <ShareDialog sel={sel()} tag={tag} />)]);
   const showMore = () => open(() => <Dialog title={t('selected', { n: count })}><ul class="rows links">{more.map(([icon, name, run]) => <li key={name}><button type="button" class="hit" onClick={() => { close(); run(); }}><Icon n={icon} /><span><b>{t(name)}</b></span></button></li>)}</ul></Dialog>);
   return <div class="bulk" role="toolbar" aria-label={t('selected', { n: count })}>
     {kind === 'notes' && <Btn icon="tag" onClick={() => open(() => <TagDialog tags={tags} count={count} run={(a) => run('notesTag', a, t('changed'))} />)}>{t('tags')}</Btn>}

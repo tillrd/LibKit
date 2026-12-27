@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Plusieurs appareils", "c": [], "qa": [
         ["Comment réunir les notes de deux appareils ?", ["1. Faites une sauvegarde sur chaque appareil.", "2. Ouvrez l’une d’elles ici.", "3. Allez dans **{merge}**, touchez **{addBackups}** et choisissez l’autre.", "4. Vérifiez ce qui sera ajouté, puis fusionnez.", "5. Exportez le nouveau fichier et restaurez-le sur les deux appareils."]],
         ["Pourquoi des notes supprimées sont-elles revenues après la fusion ?", ["Elles étaient encore dans l’autre sauvegarde. LibKit ne peut pas savoir que vous les aviez supprimées exprès. Supprimez-les de nouveau ou touchez **{undo}**."]],
-        ["Puis-je récupérer des notes que j’ai supprimées ?", ["Oui, si vous avez une sauvegarde plus ancienne qui les contient encore. Ouvrez votre sauvegarde actuelle, allez dans **{merge}** et ajoutez l’ancienne."]]
+        ["Puis-je récupérer des notes que j’ai supprimées ?", ["Oui, si vous avez une sauvegarde plus ancienne qui les contient encore. Ouvrez votre sauvegarde actuelle, allez dans **{merge}** et ajoutez l’ancienne."]],
+    ["Comment partager une partie de mes notes ?", ["1. Dans **{notes}**, sélectionnez les notes. Les filtres aident à les trouver par catégorie ou par date.", "2. Appuyez sur **{more}**, puis sur **{shareNotes}**, et envoyez le fichier.", "3. L’autre personne ouvre ici sa propre sauvegarde, va dans **{merge}** et ajoute votre fichier avec **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Modification", "c": [], "qa": [
         ["Pourquoi le texte surligné n’apparaît-il pas ?", ["JW Library enregistre seulement l’emplacement et la couleur d’un surlignage. Le texte est dans la publication, d’où le lien vers le site."]],

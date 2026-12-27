@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Diversos dispositius", "c": [], "qa": [
         ["Com ajunto les notes de dos dispositius?", ["1. Feu una còpia de seguretat a cada dispositiu.", "2. Obriu-ne una aquí.", "3. Aneu a **{merge}**, premeu **{addBackups}** i trieu l’altra.", "4. Reviseu el que s’incorporarà i combineu.", "5. Exporteu el fitxer nou i restaureu-lo als dos dispositius."]],
         ["Per què han tornat notes suprimides després de combinar?", ["Encara eren a l’altra còpia. LibKit no pot saber que les vau suprimir expressament. Suprimiu-les de nou o premeu **{undo}**."]],
-        ["Puc recuperar notes que vaig suprimir?", ["Sí, si teniu una còpia més antiga que encara les contingui. Obriu la còpia actual, aneu a **{merge}** i afegiu la més antiga."]]
+        ["Puc recuperar notes que vaig suprimir?", ["Sí, si teniu una còpia més antiga que encara les contingui. Obriu la còpia actual, aneu a **{merge}** i afegiu la més antiga."]],
+    ["Com comparteixo algunes de les meves notes?", ["1. A **{notes}**, seleccioneu les notes. Els filtres ajuden a trobar-les per etiqueta o data.", "2. Premeu **{more}**, després **{shareNotes}**, i envieu el fitxer.", "3. L’altra persona obre aquí la seva pròpia còpia, va a **{merge}** i afegeix el vostre fitxer amb **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Edició", "c": [], "qa": [
         ["Per què no veig el text subratllat?", ["JW Library desa només el lloc i el color d’un subratllat. El text és a la publicació, per això hi ha un enllaç al web."]],

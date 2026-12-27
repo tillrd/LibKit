@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Više uređaja", "c": [], "qa": [
         ["Kako spojiti bilješke s dva uređaja?", ["1. Napravite sigurnosnu kopiju na svakom uređaju.", "2. Jednu od njih otvorite ovdje.", "3. Idite na **{merge}**, pritisnite **{addBackups}** i odaberite drugu.", "4. Provjerite što će biti dodano i spojite.", "5. Izvezite novu datoteku i vratite je na oba uređaja."]],
         ["Zašto su se izbrisane bilješke vratile nakon spajanja?", ["Još su bile u drugoj kopiji. LibKit ne može znati da su namjerno izbrisane. Izbrišite ih ponovno ili pritisnite **{undo}**."]],
-        ["Mogu li vratiti izbrisane bilješke?", ["Da, ako imate stariju kopiju u kojoj ih još ima. Otvorite trenutačnu kopiju, idite na **{merge}** i dodajte stariju."]]
+        ["Mogu li vratiti izbrisane bilješke?", ["Da, ako imate stariju kopiju u kojoj ih još ima. Otvorite trenutačnu kopiju, idite na **{merge}** i dodajte stariju."]],
+    ["Kako podijeliti dio svojih bilješki?", ["1. U odjeljku **{notes}** odaberite bilješke. Filtri pomažu pronaći ih po oznaci ili datumu.", "2. Pritisnite **{more}**, zatim **{shareNotes}** i pošaljite datoteku.", "3. Druga osoba ovdje otvara vlastitu kopiju, ide na **{merge}** i dodaje vašu datoteku gumbom **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Uređivanje", "c": [], "qa": [
         ["Zašto ne vidim istaknuti tekst?", ["JW Library sprema samo mjesto i boju isticanja. Tekst je u publikaciji, pa je zato tu poveznica na web-stranicu."]],

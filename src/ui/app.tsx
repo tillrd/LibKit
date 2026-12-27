@@ -9,7 +9,7 @@ import { LangButton } from './lang';
 import { mailing } from './mail';
 import { bookGone, bookOpen, bookRead, calm, fadeTheme, phone, play, side } from './motion';
 import { Media, Playlists, Tags } from './lists';
-import { addBad, addHere, addOther, askSwitch, Changes, clearBad, CopyLine, Expert, ExportDialog, Import, Merge, Overview, Private, Repair, SaveDialog, Scripts, Similar, switchTo, Translate, Triage } from './tools';
+import { addBad, addHere, addOther, askSwitch, Changes, clearBad, CopyLine, Expert, ExportDialog, Import, Merge, Overview, PartDialog, Private, Repair, SaveDialog, Scripts, Similar, switchTo, Translate, Triage } from './tools';
 
 const MAIN: [string, string][] = [['notes', 'note'], ['marks', 'mark'], ['bookmarks', 'bookmark'], ['tags', 'tag'], ['fields', 'field'], ['playlists', 'play'], ['media', 'media']];
 const TABS = ['notes', 'marks', 'bookmarks', 'tags'];
@@ -19,13 +19,15 @@ const LAST: [string, string][] = [['settings', 'gear'], ['help', 'help']], ABOUT
 
 async function start(op: string, args: any) {
   bookRead(BOOK, RIBBON);
-  try { const info: Info = await call(op, args), first = pref().first; begin(info, FIRST.indexOf(first) < 0 ? FIRST[0] : first); bookOpen(); return true; } catch (e: any) {
+  try { const info: Info = await call(op, args), first = pref().first; begin(info, FIRST.indexOf(first) < 0 ? FIRST[0] : first); bookOpen(); if (info.part) open(() => <PartDialog />); return true; } catch (e: any) {
     bookGone();
     if (e.code === 'locked' || e.code === 'badPassword') { ask(t('lockedFile'), e.code === 'badPassword' ? t('err_badPassword') : t('password'), '', t('open'), (password) => start(op, { ...args, password }), 'password'); return false; }
     toast(errorText(e), { error: true }); return false;
   }
 }
 export async function openFile(f: File) {
+  // Shared notes wait for a backup to go into, so there is nothing to ask.
+  if (S.info && S.info.part) return addOther([f]);
   if (S.info) {
     open(() => <Dialog title={f.name} actions={<><Btn onClick={close}>{t('cancel')}</Btn><Btn onClick={() => { close(); replaceWith(f); }}>{t('openInstead')}</Btn><Btn kind="main" onClick={() => { close(); addOther([f], true); }}>{t('compare')}</Btn></>}><p>{t('openSecond')}</p></Dialog>);
     return;

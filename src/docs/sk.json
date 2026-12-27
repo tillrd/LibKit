@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Viac zariadení", "c": [], "qa": [
         ["Ako spojím poznámky z dvoch zariadení?", ["1. Na každom zariadení vytvorte zálohu.", "2. Jednu z nich otvorte tu.", "3. Prejdite na **{merge}**, ťuknite na **{addBackups}** a vyberte druhú.", "4. Skontrolujte, čo sa pridá, a zlúčte.", "5. Exportujte nový súbor a obnovte ho v oboch zariadeniach."]],
         ["Prečo sa po zlúčení vrátili vymazané poznámky?", ["Boli stále v druhej zálohe. LibKit nemôže vedieť, že ste ich vymazali zámerne. Vymažte ich znova alebo ťuknite na **{undo}**."]],
-        ["Môžem vrátiť vymazané poznámky?", ["Áno, ak máte staršiu zálohu, v ktorej ešte sú. Otvorte aktuálnu zálohu, prejdite na **{merge}** a pridajte tú staršiu."]]
+        ["Môžem vrátiť vymazané poznámky?", ["Áno, ak máte staršiu zálohu, v ktorej ešte sú. Otvorte aktuálnu zálohu, prejdite na **{merge}** a pridajte tú staršiu."]],
+    ["Ako nazdieľam časť svojich poznámok?", ["1. V časti **{notes}** vyberte poznámky. Filtre ich pomôžu nájsť podľa štítka alebo dátumu.", "2. Stlačte **{more}**, potom **{shareNotes}** a pošlite súbor.", "3. Druhý človek tu otvorí vlastnú zálohu, prejde do časti **{merge}** a pridá váš súbor tlačidlom **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Úpravy", "c": [], "qa": [
         ["Prečo nevidím zvýraznený text?", ["JW Library ukladá len miesto a farbu zvýraznenia. Text je v publikácii, preto je tu odkaz na web."]],

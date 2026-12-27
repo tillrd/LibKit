@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Più dispositivi", "c": [], "qa": [
         ["Come unisco le note di due dispositivi?", ["1. Fai un backup su ogni dispositivo.", "2. Aprine uno qui.", "3. Vai in **{merge}**, premi **{addBackups}** e scegli l’altro.", "4. Controlla cosa verrà aggiunto e unisci.", "5. Esporta il nuovo file e ripristinalo su entrambi i dispositivi."]],
         ["Perché dopo l’unione sono ricomparse note eliminate?", ["Erano ancora nell’altro backup. LibKit non può sapere che le avevi eliminate di proposito. Eliminale di nuovo o premi **{undo}**."]],
-        ["Posso recuperare note che ho eliminato?", ["Sì, se hai un backup più vecchio che le contiene ancora. Apri il backup attuale, vai in **{merge}** e aggiungi quello più vecchio."]]
+        ["Posso recuperare note che ho eliminato?", ["Sì, se hai un backup più vecchio che le contiene ancora. Apri il backup attuale, vai in **{merge}** e aggiungi quello più vecchio."]],
+    ["Come condivido alcune delle mie note?", ["1. In **{notes}** seleziona le note. I filtri aiutano a trovarle per etichetta o data.", "2. Premi **{more}**, poi **{shareNotes}**, e invia il file.", "3. L’altra persona apre qui il proprio backup, va in **{merge}** e aggiunge il tuo file con **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Modifica", "c": [], "qa": [
         ["Perché non vedo il testo evidenziato?", ["JW Library salva solo la posizione e il colore di un’evidenziazione. Il testo è nella pubblicazione, per questo c’è un link al sito."]],

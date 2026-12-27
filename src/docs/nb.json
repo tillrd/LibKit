@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Flere enheter", "c": [], "qa": [
         ["Hvordan slår jeg sammen notater fra to enheter?", ["1. Lag en sikkerhetskopi på hver enhet.", "2. Åpne den ene her.", "3. Gå til **{merge}**, trykk på **{addBackups}** og velg den andre.", "4. Kontroller hva som hentes inn, og slå sammen.", "5. Eksporter den nye filen og gjenopprett den på begge enhetene."]],
         ["Hvorfor kom slettede notater tilbake etter sammenslåingen?", ["De lå fortsatt i den andre sikkerhetskopien. LibKit kan ikke vite at du slettet dem med vilje. Slett dem igjen eller trykk på **{undo}**."]],
-        ["Kan jeg få tilbake notater jeg har slettet?", ["Ja, hvis du har en eldre sikkerhetskopi der de fortsatt finnes. Åpne den nåværende sikkerhetskopien, gå til **{merge}** og legg til den eldre."]]
+        ["Kan jeg få tilbake notater jeg har slettet?", ["Ja, hvis du har en eldre sikkerhetskopi der de fortsatt finnes. Åpne den nåværende sikkerhetskopien, gå til **{merge}** og legg til den eldre."]],
+    ["Hvordan deler jeg noen av notatene mine?", ["1. Velg notatene under **{notes}**. Filtrene hjelper deg å finne dem etter etikett eller dato.", "2. Trykk på **{more}** og så på **{shareNotes}**, og send filen.", "3. Den andre personen åpner sin egen sikkerhetskopi her, går til **{merge}** og legger til filen din med **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Redigering", "c": [], "qa": [
         ["Hvorfor ser jeg ikke den markerte teksten?", ["JW Library lagrer bare sted og farge for en markering. Teksten står i publikasjonen, derfor finnes det en lenke til nettstedet."]],

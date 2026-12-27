@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Több eszköz", "c": [], "qa": [
         ["Hogyan egyesíthetem két eszköz jegyzeteit?", ["1. Készíts biztonsági mentést mindkét eszközön.", "2. Nyisd meg az egyiket itt.", "3. Menj ide: **{merge}**, koppints erre: **{addBackups}**, és válaszd ki a másikat.", "4. Ellenőrizd, mi kerül át, és egyesítsd.", "5. Exportáld az új fájlt, és állítsd vissza mindkét eszközön."]],
         ["Miért jöttek vissza a törölt jegyzetek az egyesítés után?", ["Még benne voltak a másik biztonsági mentésben. A LibKit nem tudhatja, hogy szándékosan törölted őket. Töröld őket újra, vagy koppints erre: **{undo}**."]],
-        ["Visszahozhatom a törölt jegyzeteket?", ["Igen, ha van egy régebbi biztonsági mentésed, amelyben még megvannak. Nyisd meg a mostani mentésedet, menj ide: **{merge}**, és add hozzá a régebbit."]]
+        ["Visszahozhatom a törölt jegyzeteket?", ["Igen, ha van egy régebbi biztonsági mentésed, amelyben még megvannak. Nyisd meg a mostani mentésedet, menj ide: **{merge}**, és add hozzá a régebbit."]],
+    ["Hogyan oszthatom meg néhány jegyzetemet?", ["1. A **{notes}** részben jelöld ki a jegyzeteket. A szűrőkkel címke vagy dátum alapján is megtalálod őket.", "2. Nyomd meg a **{more}**, majd a **{shareNotes}** gombot, és küldd el a fájlt.", "3. A másik személy itt megnyitja a saját mentését, a **{merge}** részhez lép, és az **{addBackups}** gombbal hozzáadja a fájlodat.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Szerkesztés", "c": [], "qa": [
         ["Miért nem látom a kiemelt szöveget?", ["A JW Library a kiemelésnek csak a helyét és színét menti. A szöveg a kiadványban van, ezért van hivatkozás az oldalra."]],

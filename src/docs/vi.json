@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Nhiều thiết bị", "c": [], "qa": [
         ["Làm sao gộp ghi chú từ hai thiết bị?", ["1. Tạo bản sao lưu trên mỗi thiết bị.", "2. Mở một trong hai bản ở đây.", "3. Vào **{merge}**, bấm **{addBackups}** và chọn bản còn lại.", "4. Kiểm tra những gì sẽ được đưa vào rồi gộp.", "5. Xuất tệp mới và khôi phục trên cả hai thiết bị."]],
         ["Vì sao ghi chú đã xóa lại xuất hiện sau khi gộp?", ["Chúng vẫn còn trong bản sao lưu kia. LibKit không thể biết bạn đã cố ý xóa. Hãy xóa lại hoặc bấm **{undo}**."]],
-        ["Tôi có thể lấy lại ghi chú đã xóa không?", ["Được, nếu bạn có bản sao lưu cũ hơn vẫn còn các ghi chú đó. Mở bản sao lưu hiện tại, vào **{merge}** và thêm bản cũ."]]
+        ["Tôi có thể lấy lại ghi chú đã xóa không?", ["Được, nếu bạn có bản sao lưu cũ hơn vẫn còn các ghi chú đó. Mở bản sao lưu hiện tại, vào **{merge}** và thêm bản cũ."]],
+    ["Làm sao chia sẻ một phần ghi chú của tôi?", ["1. Trong **{notes}**, chọn các ghi chú. Bộ lọc giúp tìm theo thẻ hoặc ngày.", "2. Nhấn **{more}**, rồi **{shareNotes}**, và gửi tệp.", "3. Người kia mở bản sao lưu của họ tại đây, vào **{merge}** và thêm tệp của bạn bằng **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Chỉnh sửa", "c": [], "qa": [
         ["Sao tôi không thấy đoạn chữ đã tô sáng?", ["JW Library chỉ lưu vị trí và màu tô sáng. Chữ nằm trong ấn phẩm, vì vậy có liên kết đến trang web."]],

@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Beberapa perangkat", "c": [], "qa": [
         ["Bagaimana menggabungkan catatan dari dua perangkat?", ["1. Buat cadangan di masing-masing perangkat.", "2. Buka salah satunya di sini.", "3. Buka **{merge}**, tekan **{addBackups}**, dan pilih yang lain.", "4. Periksa apa yang akan dimasukkan lalu gabungkan.", "5. Ekspor file baru dan pulihkan di kedua perangkat."]],
         ["Mengapa catatan yang sudah dihapus muncul lagi setelah digabungkan?", ["Catatan itu masih ada di cadangan yang lain. LibKit tidak bisa tahu bahwa Anda sengaja menghapusnya. Hapus lagi atau tekan **{undo}**."]],
-        ["Bisakah saya mengembalikan catatan yang sudah saya hapus?", ["Bisa, jika Anda punya cadangan lama yang masih memuatnya. Buka cadangan Anda yang sekarang, buka **{merge}**, dan tambahkan cadangan yang lama."]]
+        ["Bisakah saya mengembalikan catatan yang sudah saya hapus?", ["Bisa, jika Anda punya cadangan lama yang masih memuatnya. Buka cadangan Anda yang sekarang, buka **{merge}**, dan tambahkan cadangan yang lama."]],
+    ["Bagaimana membagikan sebagian catatan saya?", ["1. Di **{notes}**, pilih catatannya. Filter membantu mencarinya menurut label atau tanggal.", "2. Tekan **{more}**, lalu **{shareNotes}**, dan kirim filenya.", "3. Orang lain membuka cadangannya sendiri di sini, masuk ke **{merge}**, lalu menambahkan file Anda dengan **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Mengedit", "c": [], "qa": [
         ["Mengapa teks yang distabilo tidak terlihat?", ["JW Library hanya menyimpan tempat dan warna stabilo. Teksnya ada di publikasi, jadi tersedia tautan ke situs."]],

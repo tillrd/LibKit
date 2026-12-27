@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { isDoc, type Docs } from './doc';
 import { fadeLang } from './motion';
 
-export interface Info { name: string; device: string; date: number; schema: number; size: number; counts: { [k: string]: number } }
+export interface Info { name: string; /** Only notes that someone shared. */ part?: boolean; device: string; date: number; schema: number; size: number; counts: { [k: string]: number } }
 /** steps: edits of the open backup, lost: those that are in no file, rest: the same for the other added backups. */
 export interface Step { rev: number; undo: string | null; redo: string | null; steps: number; lost: number; rest: number }
 export interface Toast { text: string; error?: boolean; undo?: boolean; id: number }

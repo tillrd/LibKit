@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Vários dispositivos", "c": [], "qa": [
         ["Como junto as notas de dois dispositivos?", ["1. Faça uma cópia de segurança em cada dispositivo.", "2. Abra uma delas aqui.", "3. Vá a **{merge}**, toque em **{addBackups}** e escolha a outra.", "4. Verifique o que vai ser acrescentado e junte.", "5. Exporte o novo ficheiro e restaure-o nos dois dispositivos."]],
         ["Porque é que notas apagadas voltaram depois de juntar?", ["Ainda estavam na outra cópia. O LibKit não pode saber que as apagou de propósito. Apague-as outra vez ou toque em **{undo}**."]],
-        ["Posso recuperar notas que apaguei?", ["Sim, se tiver uma cópia mais antiga que ainda as contenha. Abra a cópia atual, vá a **{merge}** e adicione a mais antiga."]]
+        ["Posso recuperar notas que apaguei?", ["Sim, se tiver uma cópia mais antiga que ainda as contenha. Abra a cópia atual, vá a **{merge}** e adicione a mais antiga."]],
+    ["Como partilho algumas das minhas notas?", ["1. Em **{notes}**, selecione as notas. Os filtros ajudam a encontrá-las por etiqueta ou data.", "2. Prima **{more}**, depois **{shareNotes}**, e envie o ficheiro.", "3. A outra pessoa abre aqui a sua própria cópia, vai a **{merge}** e adiciona o seu ficheiro com **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Edição", "c": [], "qa": [
         ["Porque não vejo o texto destacado?", ["O JW Library guarda apenas o local e a cor do destaque. O texto está na publicação, por isso há uma ligação para o site."]],

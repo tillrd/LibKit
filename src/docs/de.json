@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Mehrere Geräte", "c": [], "qa": [
         ["Wie vereine ich Notizen von zwei Geräten?", ["1. Erstellen Sie auf jedem Gerät eine Sicherung.", "2. Öffnen Sie eine davon hier.", "3. Gehen Sie zu **{merge}**, tippen Sie auf **{addBackups}** und wählen Sie die andere.", "4. Prüfen Sie, was übernommen wird, und vereinen Sie.", "5. Exportieren Sie die neue Datei und stellen Sie sie auf beiden Geräten wieder her."]],
         ["Warum sind gelöschte Notizen nach dem Vereinen wieder da?", ["Sie waren noch in der anderen Sicherung. LibKit kann nicht wissen, dass Sie sie absichtlich gelöscht haben. Löschen Sie sie erneut oder tippen Sie auf **{undo}**."]],
-        ["Kann ich gelöschte Notizen zurückholen?", ["Ja, wenn Sie eine ältere Sicherung haben, die sie noch enthält. Öffnen Sie Ihre aktuelle Sicherung, gehen Sie zu **{merge}** und fügen Sie die ältere hinzu."]]
+        ["Kann ich gelöschte Notizen zurückholen?", ["Ja, wenn Sie eine ältere Sicherung haben, die sie noch enthält. Öffnen Sie Ihre aktuelle Sicherung, gehen Sie zu **{merge}** und fügen Sie die ältere hinzu."]],
+    ["Wie teile ich einige meiner Notizen?", ["1. Wählen Sie unter **{notes}** die Notizen aus. Mit den Filtern finden Sie sie nach Kategorie oder Datum.", "2. Tippen Sie auf **{more}**, dann auf **{shareNotes}**, und senden Sie die Datei.", "3. Die andere Person öffnet hier ihre eigene Sicherung, geht zu **{merge}** und fügt Ihre Datei mit **{addBackups}** hinzu.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Bearbeiten", "c": [], "qa": [
         ["Warum sehe ich den markierten Text nicht?", ["JW Library speichert nur Stelle und Farbe einer Markierung. Der Text steht in der Publikation, deshalb gibt es einen Link zur Website."]],

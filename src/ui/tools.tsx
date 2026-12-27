@@ -44,13 +44,41 @@ export function SaveDialog({ then }: { then?: () => void }) {
   const save = () => { download(r.blob, r.name); done(); };
   return <Dialog title={t('saveBackup')} actions={saved ? <Btn kind="main" onClick={() => { close(); if (then) then(); }}>{t('done')}</Btn> : <>{n > 0 && <Btn onClick={() => { close(); go('changes'); }}>{t('reviewChanges')}</Btn>}<span class="grow" />{r && canShare(file!) && <Btn icon="out" onClick={share}>{t('share')}</Btn>}<Btn kind="main" data-focus disabled={!r} onClick={save}>{r || bad ? t('saveFile') : t('checking') + '…'}</Btn></>}>
     {bad ? <><p class="error" role="alert">{errorText(bad)}</p>{bad.code === 'brokenLinks' && <Btn onClick={() => { close(); go('repair'); }}>{t('repair')}</Btn>}</> : <>
-      <Warn>{t('restoreWarn')} {t('restoreLost')}</Warn>
+      <Warn>{s.info && s.info.part ? t('partWarn') : t('restoreWarn') + ' ' + t('restoreLost')}</Warn>
       <p>{n ? t('changesCount', { n }) : t('noChanges')}</p>
       {r && <p class="fileline"><Icon n="file" /><span>{r.name}</span><small>{size(r.blob.size)}</small></p>}
       {r && <p class="ok"><Icon n="check" />{t('fileChecked')}</p>}
       <h3>{t('restoreTitle')}</h3><ol class="steps"><li>{t('restore1')}</li><li>{t('restore2')}</li><li>{t('restore3')}</li></ol></>}
   </Dialog>;
 }
+
+/** A file with the chosen notes for another person. tag is the one the list was filtered by: only its name goes along unless more are chosen. */
+export function ShareDialog({ sel, tag }: { sel: any; tag?: number }) {
+  const [x, setX] = useState<any>(null), [on, setOn] = useState<{ [id: number]: boolean }>(tag ? { [tag]: true } : {}), [pass, setPass] = useState(''), [busy, setBusy] = useState(false), [r, setR] = useState<any>(null);
+  useEffect(() => { let live = true; flush().then(() => call('shareInfo', sel)).then((i) => live && setX(i), (e) => { close(); toast(errorText(e), { error: true }); }); return () => { live = false; }; }, []);
+  const make = async () => {
+    setBusy(true);
+    try { setR(await call('share', { ...sel, tags: x.tags.filter((i: any) => on[i.id]).map((i: any) => i.id), name: t('shareFile'), password: pass || undefined })); } catch (e) { toast(errorText(e), { error: true }); }
+    setBusy(false);
+  };
+  if (r) {
+    const file = new File([r.blob], r.name, { type: 'application/octet-stream' }), text = t('shareMessage', { site: location.host });
+    const send = async () => { try { await (navigator as any).share({ files: [file], text }); close(); } catch { /* closed by the person */ } };
+    return <Dialog key="ready" title={t('shareNotes')} actions={<><Btn icon="twin" onClick={() => copy(text)}>{t('copyMessage')}</Btn><span class="grow" />{canShare(file) && <Btn icon="out" onClick={send}>{t('share')}</Btn>}<Btn kind="main" data-focus onClick={() => { give(r.blob, r.name); }}>{t('saveFile')}</Btn></>}>
+      <p class="fileline"><Icon n="file" /><span>{r.name}</span><small>{size(r.blob.size)}</small></p>
+      <p class="ok"><Icon n="check" />{t('fileChecked')}</p>
+      <Warn>{t('shareWarn')}</Warn><p class="quote" dir="auto" lang={S.lang}>{text}</p>
+    </Dialog>;
+  }
+  return <Dialog title={t('shareNotes')} actions={<><Btn onClick={close}>{t('cancel')}</Btn><Btn kind="main" disabled={!x || busy || (!!pass && pass.length < 8)} onClick={make}>{busy ? t('working') + '…' : t('shareMake')}</Btn></>}>
+    <p>{t('shareIntro')}</p><p role="status"><b>{x ? t('chosen', { n: x.notes }) : t('working') + '…'}</b></p>
+    {x && x.tags.length > 0 && <fieldset class="field"><legend>{t('shareTags')}</legend>{x.tags.map((i: any) => <Check key={i.id} label={<span dir="auto">{i.name} ({num(i.count)})</span>} checked={!!on[i.id]} onChange={(v) => setOn({ ...on, [i.id]: v })} />)}<small>{t('shareTagsHint')}</small></fieldset>}
+    <Text type="password" autocomplete="new-password" name="password" label={t('sharePassword')} value={pass} onInput={setPass} hint={t('passwordHint')} />
+  </Dialog>;
+}
+
+/** Someone opened a file with shared notes first: it needs a backup of their own to go into. */
+export const PartDialog = () => <Dialog title={t('partTitle')} actions={<><Btn onClick={close}>{t('partLook')}</Btn><Pick kind="main" icon="open" label={t('partOwn')} onFiles={(f) => { close(); addOther(f); }} /></>}><p>{t('partIntro')}</p><Warn>{t('partWarn')}</Warn></Dialog>;
 
 // Overview
 export function Overview() {
@@ -165,7 +193,7 @@ export function clearBad() { bad = []; }
 export function addBad(file: File, e: any) { bad = bad.filter((x) => x.file !== file).concat([{ file, locked: e.code === 'locked' || e.code === 'badPassword', text: errorText(e) }]); ring(); }
 function unlock(file: File, show?: boolean, wrong?: boolean) {
   ask(file.name, wrong ? t('err_badPassword') : t('password'), '', t('open'), async (password) => {
-    try { const id = await call('otherOpen', { file, name: file.name, password }); drop(file); if (show) go('merge', id); } catch (e: any) { addBad(file, e); if (e.code === 'badPassword') unlock(file, show, true); }
+    try { const id = await call('otherOpen', { file, name: file.name, password }); drop(file); if (show) go('merge', id); else await ownMain(); } catch (e: any) { addBad(file, e); if (e.code === 'badPassword') unlock(file, show, true); }
   }, 'password');
 }
 /** Adds backups to the merge screen. With show a single file is opened for comparison at once. */
@@ -173,13 +201,19 @@ export async function addOther(files: File[], show = false) {
   for (const f of files) {
     try { const id = await call('otherOpen', { file: f, name: f.name }); drop(f); if (show) { go('merge', id); return; } } catch (e: any) { addBad(f, e); if (show && e.code === 'locked') { go('merge'); unlock(f, true); return; } }
   }
-  go('merge');
+  await ownMain(); go('merge');
+}
+/** A file with shared notes gives the first place to a whole backup, as long as nothing in it was edited. */
+async function ownMain() {
+  if (!S.info || !S.info.part || (S.step && S.step.steps)) return;
+  const best = await call('main', {}).catch(() => null);
+  if (best && !best.part) { stopDraft(); begin(best, 'merge'); }
 }
 /** Adds backups without leaving the screen. False when one of them needs a password or could not be opened: the merge screen tells more. */
 export async function addHere(files: File[]) {
   let ok = true;
   for (const f of files) try { await call('otherOpen', { file: f, name: f.name }); drop(f); } catch (e) { addBad(f, e); ok = false; }
-  ring(); return ok;
+  await ownMain(); ring(); return ok;
 }
 /** Another added backup becomes the open one. Its own edits and undo steps come back with it. */
 export async function switchTo(id: number) {
@@ -219,6 +253,7 @@ export function Merge({ id }: { id?: number }) {
   return <Page title={t('merge')} intro={t('mergeIntro')}>
     <Pick kind={x && x.list.length ? undefined : 'main'} multiple label={t('addBackups')} onFiles={(f) => addOther(f)} />
     <ul class="rows">{x && line(x.current, true)}{x && x.list.map((o: any) => line(o))}</ul>
+    {x && x.current.part && <Warn>{t('partWarn')}</Warn>}
     {bad.length > 0 && <section class="panel" role="alert"><h2>{t('notOpened')}</h2><ul class="rows">{bad.map((b) => <li key={b.file.name}><div class="hit grow"><b dir="auto">{b.file.name}</b><small>{b.text}</small></div>{b.locked && <Btn onClick={() => unlock(b.file)}>{t('password')}</Btn>}<Btn icon="x" kind="ghost" label={t('remove') + ': ' + b.file.name} onClick={() => drop(b.file)} /></li>)}</ul></section>}
     {x && x.list.length > 0 && <section class="panel"><h2>{t('beforeMerge')}</h2><ul class="points"><li>{t('warnSafe')}</li><li>{t('warnMain')}</li><li>{t('warnDeleted')}</li></ul><Btn kind="main" icon="merge" disabled={busy} onClick={start}>{busy ? t('working') + '…' : t('mergeAll')}</Btn></section>}
   </Page>;

@@ -84,7 +84,8 @@
       { "id": "devices", "h": "Beberapa peranti", "c": [], "qa": [
         ["Bagaimana gabungkan nota daripada dua peranti?", ["1. Buat sandaran pada setiap peranti.", "2. Buka salah satu daripadanya di sini.", "3. Pergi ke **{merge}**, tekan **{addBackups}** dan pilih yang satu lagi.", "4. Semak apa yang akan dibawa masuk dan gabungkan.", "5. Eksport fail baharu dan pulihkannya pada kedua-dua peranti."]],
         ["Mengapa nota yang dipadam muncul semula selepas digabungkan?", ["Nota itu masih ada dalam sandaran yang satu lagi. LibKit tidak dapat tahu bahawa anda sengaja memadamnya. Padamnya sekali lagi atau tekan **{undo}**."]],
-        ["Bolehkah saya dapatkan semula nota yang telah saya padam?", ["Boleh, jika anda mempunyai sandaran lama yang masih mengandunginya. Buka sandaran semasa anda, pergi ke **{merge}** dan tambah sandaran lama itu."]]
+        ["Bolehkah saya dapatkan semula nota yang telah saya padam?", ["Boleh, jika anda mempunyai sandaran lama yang masih mengandunginya. Buka sandaran semasa anda, pergi ke **{merge}** dan tambah sandaran lama itu."]],
+    ["Bagaimana saya kongsi sebahagian nota saya?", ["1. Dalam **{notes}**, pilih nota. Penapis membantu mencarinya mengikut tag atau tarikh.", "2. Tekan **{more}**, kemudian **{shareNotes}**, dan hantar fail itu.", "3. Orang itu membuka sandarannya sendiri di sini, pergi ke **{merge}** dan menambah fail anda dengan **{addBackups}**.", "{shareWarn}"]]
       ] },
       { "id": "editing", "h": "Menyunting", "c": [], "qa": [
         ["Mengapa saya tidak nampak teks yang diserlahkan?", ["JW Library hanya menyimpan tempat dan warna serlahan. Teksnya ada dalam penerbitan, jadi ada pautan ke laman itu."]],
