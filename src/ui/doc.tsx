@@ -3,7 +3,7 @@
 export const DOCS = ['about', 'privacy', 'terms', 'cookies', 'help'];
 export const isDoc = (name: string) => DOCS.indexOf(name) >= 0;
 /** Pages for people who come from a search. They are plain HTML without the app and exist only in the languages of src/guides. */
-export const GUIDES = ['open-jwlibrary-file', 'merge-jw-library-backups', 'restore-deleted-notes', 'export-notes'];
+export const GUIDES = ['open-jwlibrary-file', 'merge-jw-library-backups', 'restore-deleted-notes', 'export-notes', 'share-notes'];
 export const isGuide = (name: string) => GUIDES.indexOf(name) >= 0;
 /** The title for the browser tab and for search results, which cut titles after about 65 characters. The plain pages and the app show the same one. */
 export function pageTitle(name: string, say: (key: string) => string, guide?: string) {

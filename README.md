@@ -43,6 +43,7 @@ JW Library can save your notes, highlights, bookmarks, tags and playlists to a `
 | **Clean up** | Sort notes one by one, join similar notes, find and replace |
 | **Import** | CSV, Markdown, plain text and JSON |
 | **Save for reading** | Word, PDF through the print window, Markdown, Obsidian, CSV, JSON and plain text |
+| **Share notes** | A small file with only the chosen notes, by tag or date, that another person adds to their own backup |
 | **Private copies** | A copy with a password, or a copy without your words for asking for help |
 | **Move to another language** | Bible notes and bookmarks. The text of notes is not translated |
 | **Automate** | Saved actions, SQL in expert mode and a [command line tool](#command-line) |
@@ -95,6 +96,14 @@ If an item is in both backups and differs, you decide what happens:
 | Keep both | `both` | Different notes are added as copies |
 
 Something you deleted on one device can come back if it is still in the other backup.
+
+### Share some of your notes
+
+1. In **Notes**, select the notes. The filters find them by tag or date.
+2. Press **More**, then **Share notes**, choose which tags go along and send the file.
+3. The other person opens **their own** backup in LibKit and adds your file in **Compare & merge**.
+
+The file must not be restored in JW Library: it holds only the shared notes and would replace everything on the device.
 
 ### Bring back deleted notes
 

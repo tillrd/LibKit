@@ -101,5 +101,29 @@
     "O JW Library guarda apenas o lugar e a cor de um destaque, não as palavras. É por isso que o texto destacado não está na cópia."
    ] }
   ]
+ },
+ "share-notes": {
+  "title": "Como partilhar algumas notas do JW Library",
+  "description": "Envie a um amigo ou à família só as notas do JW Library que escolher, por etiqueta ou data, sem entregar o resto da sua cópia.",
+  "lead": "Pode enviar a outra pessoa só as notas que escolher. O LibKit cria um pequeno ficheiro com elas, e a outra pessoa adiciona-o às próprias notas sem perder nada.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Crie o ficheiro", "c": [
+    "1. Faça uma cópia no JW Library e abra-a no LibKit com **{openBackup}**.",
+    "2. Em **{notes}**, selecione as notas. Os filtros ajudam a encontrá-las por etiqueta ou data de criação.",
+    "3. Prima **{more}** e depois **{shareNotes}**.",
+    "4. Escolha que etiquetas incluir, defina uma palavra-passe se quiser e envie o ficheiro."
+   ] },
+   { "id": "other", "h": "O que faz a outra pessoa", "c": [
+    "1. Faz uma cópia no JW Library no próprio dispositivo e abre-a no LibKit.",
+    "2. Em **{merge}**, prime **{addBackups}**, escolhe o seu ficheiro e traz as notas.",
+    "3. Prime **{export}** e restaura o novo ficheiro no JW Library.",
+    "**Importante:** {shareWarn}"
+   ] },
+   { "id": "inside", "h": "O que há no ficheiro", "c": [
+    "- **Incluído:** as notas selecionadas, os seus locais nas publicações, as datas, os destaques a que pertencem e as etiquetas escolhidas.",
+    "- **Não incluído:** outras notas, marcadores, respostas, playlists, ficheiros multimédia e o nome do seu dispositivo."
+   ] }
+  ]
  }
 }

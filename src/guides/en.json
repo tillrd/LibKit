@@ -101,5 +101,29 @@
     "JW Library saves only the place and color of a highlight, not its words. That is why the highlighted text itself is not in the backup."
    ] }
   ]
+ },
+ "share-notes": {
+  "title": "How to share some of your JW Library notes",
+  "description": "Send a friend or your family only the JW Library notes you choose, by tag or date, without giving away the rest of your backup.",
+  "lead": "You can send another person only the notes you choose. LibKit makes a small file with them, and the other person adds it to their own notes without losing anything.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Make the file", "c": [
+    "1. Make a backup in JW Library and open it in LibKit with **{openBackup}**.",
+    "2. In **{notes}**, select the notes. The filters help you find them by tag or by the date they were created.",
+    "3. Press **{more}**, then **{shareNotes}**.",
+    "4. Choose which tags go along, add a password if you like, and send the file."
+   ] },
+   { "id": "other", "h": "What the other person does", "c": [
+    "1. They make a backup in JW Library on their own device and open it in LibKit.",
+    "2. In **{merge}** they press **{addBackups}**, choose your file and bring in the notes.",
+    "3. They press **{export}** and restore the new file in JW Library.",
+    "**Important:** {shareWarn}"
+   ] },
+   { "id": "inside", "h": "What is in the file", "c": [
+    "- **Included:** the selected notes, their places in publications, their dates, the highlights they belong to and the tags you chose.",
+    "- **Not included:** other notes, bookmarks, form answers, playlists, media files and the name of your device."
+   ] }
+  ]
  }
 }

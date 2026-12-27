@@ -101,5 +101,29 @@
     "O JW Library guarda só o lugar e a cor de um destaque, não as palavras. Por isso o texto destacado não está no backup."
    ] }
   ]
+ },
+ "share-notes": {
+  "title": "Como compartilhar algumas anotações do JW Library",
+  "description": "Envie a um amigo ou à família só as anotações do JW Library que você escolher, sem entregar o resto do seu backup.",
+  "lead": "Você pode enviar a outra pessoa só as anotações que escolher. O LibKit cria um pequeno arquivo com elas, e a outra pessoa o adiciona às próprias anotações sem perder nada.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Crie o arquivo", "c": [
+    "1. Faça um backup no JW Library e abra-o no LibKit com **{openBackup}**.",
+    "2. Em **{notes}**, selecione as anotações. Os filtros ajudam a encontrá-las por categoria ou data de criação.",
+    "3. Toque em **{more}** e depois em **{shareNotes}**.",
+    "4. Escolha quais categorias incluir, coloque uma senha se quiser e envie o arquivo."
+   ] },
+   { "id": "other", "h": "O que a outra pessoa faz", "c": [
+    "1. Faz um backup no JW Library no próprio aparelho e o abre no LibKit.",
+    "2. Em **{merge}**, toca em **{addBackups}**, escolhe o seu arquivo e traz as anotações.",
+    "3. Toca em **{export}** e restaura o novo arquivo no JW Library.",
+    "**Importante:** {shareWarn}"
+   ] },
+   { "id": "inside", "h": "O que há no arquivo", "c": [
+    "- **Incluído:** as anotações selecionadas, seus lugares nas publicações, as datas, os destaques a que pertencem e as categorias escolhidas.",
+    "- **Não incluído:** outras anotações, favoritos, respostas, playlists, arquivos de mídia e o nome do seu aparelho."
+   ] }
+  ]
  }
 }

@@ -101,5 +101,29 @@
     "JW Library speichert von einer Markierung nur Stelle und Farbe, nicht die Wörter. Deshalb ist der markierte Text selbst nicht in der Sicherung."
    ] }
   ]
+ },
+ "share-notes": {
+  "title": "Einzelne Notizen aus JW Library teilen",
+  "description": "Geben Sie nur ausgewählte Notizen aus JW Library weiter, nach Kategorie oder Datum, ohne den Rest Ihrer Sicherung preiszugeben.",
+  "lead": "Sie können einer anderen Person nur die Notizen schicken, die Sie auswählen. LibKit erstellt daraus eine kleine Datei. Die andere Person fügt sie zu ihren eigenen Notizen hinzu und verliert dabei nichts.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Datei erstellen", "c": [
+    "1. Erstellen Sie in JW Library eine Sicherung und öffnen Sie sie in LibKit mit **{openBackup}**.",
+    "2. Wählen Sie unter **{notes}** die Notizen aus. Mit den Filtern finden Sie sie nach Kategorie oder Erstellungsdatum.",
+    "3. Tippen Sie auf **{more}**, dann auf **{shareNotes}**.",
+    "4. Wählen Sie die Kategorien, die mitgehen, vergeben Sie bei Bedarf ein Passwort und senden Sie die Datei."
+   ] },
+   { "id": "other", "h": "Was die andere Person tut", "c": [
+    "1. Sie erstellt auf dem eigenen Gerät eine Sicherung in JW Library und öffnet sie in LibKit.",
+    "2. Unter **{merge}** tippt sie auf **{addBackups}**, wählt Ihre Datei und übernimmt die Notizen.",
+    "3. Sie tippt auf **{export}** und stellt die neue Datei in JW Library wieder her.",
+    "**Wichtig:** {shareWarn}"
+   ] },
+   { "id": "inside", "h": "Was in der Datei ist", "c": [
+    "- **Enthalten:** die ausgewählten Notizen, ihre Stellen in Publikationen, ihre Daten, die zugehörigen Markierungen und die gewählten Kategorien.",
+    "- **Nicht enthalten:** andere Notizen, Lesezeichen, Antworten, Playlists, Mediendateien und der Name Ihres Geräts."
+   ] }
+  ]
  }
 }

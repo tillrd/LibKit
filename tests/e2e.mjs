@@ -141,7 +141,7 @@ step('start page text and guides', async () => {
   for (const [lang, start, guide] of [['en-US', '/', '/merge-jw-library-backups'], ['ru-RU', '/ru', '/ru/merge-jw-library-backups'], ['de-DE', '/de', '/de/merge-jw-library-backups'], ['fr-FR', '/fr', '/fr/export-notes']]) for (const w of [320, 1280]) {
     const p = await page({ viewport: { width: w, height: 800 }, hasTouch: w < 768, isMobile: w < 768 }, lang), tag = `${lang} ${w}`;
     await p.goto(URL0 + start); await p.waitForSelector('.welcome .links'); await settle(p);
-    assert.match(await p.title(), /^LibKit: ./); assert.equal(await p.locator('.welcome details').count(), 2); assert.equal(await p.locator('.welcome .links a').count(), 4);
+    assert.match(await p.title(), /^LibKit: ./); assert.equal(await p.locator('.welcome details').count(), 2); assert.equal(await p.locator('.welcome .links a').count(), 5);
     assert.doesNotMatch(await p.locator('.welcome').innerText(), /[{}]|undefined/); await audit(p, tag + ' start text', w < 768); if (w > 768) await axe(p, tag + ' start text');
     await p.locator(`.welcome a[href="${guide}"]`).click(); await p.waitForURL('**' + guide); await p.waitForSelector('.doc .steps'); await settle(p);
     assert.equal(await p.locator('script[src="/engine/app.js"]').count(), 0); assert.doesNotMatch(await p.locator('.page').innerText(), /[{}]|undefined/);
@@ -471,6 +471,25 @@ const devices = async () => {
   return out;
 };
 const broken = { name: 'broken.jwlibrary', mimeType: '', buffer: Buffer.from('not a backup') };
+
+step('share notes: by tag and date, the other person adds them, nobody loses anything', async () => {
+  const p = await page(); await demo(p); await p.locator('.bar .btn[aria-expanded]').click(); await p.locator('.filters select').first().selectOption({ label: 'Study (2)' }); await p.waitForFunction(() => document.querySelectorAll('.item').length === 2);
+  const title = await p.locator('.item b').first().innerText(); await p.locator('.count input').check(); await p.locator('.bulk .btn', { hasText: 'More' }).click(); await p.locator('.dialog .hit', { hasText: 'Share notes' }).click();
+  await p.waitForSelector('.dialog fieldset'); assert.equal(await p.locator('.dialog fieldset input:checked').count(), 1); await settle(p); await audit(p, 'share dialog'); await axe(p, 'share dialog'); if (shots) await p.screenshot({ path: `${shots}/share-1.png` });
+  await p.fill('.dialog input[name=password]', 'short'); assert.ok(await p.locator('.dialog .btn.main').isDisabled()); await p.fill('.dialog input[name=password]', '');
+  await p.locator('.dialog .btn.main').click(); await p.waitForSelector('.dialog .quote'); await settle(p); await audit(p, 'share file'); await axe(p, 'share file'); if (shots) await p.screenshot({ path: `${shots}/share-2.png` });
+  assert.match(await p.locator('.dialog .quote').innerText(), /localhost/); const [d] = await Promise.all([p.waitForEvent('download'), p.locator('.dialog .btn.main').click()]); assert.match(d.suggestedFilename(), /^Notes to add, do not restore \d{4}-\d\d-\d\d\.jwlibrary$/);
+  const part = { name: d.suggestedFilename(), mimeType: '', buffer: readFileSync(await d.path()) }; await p.keyboard.press('Escape'); await p.waitForSelector('.dialog', { state: 'detached' });
+  // By date: everything was created before 2022, nothing after it.
+  await p.locator('.row-end .btn').last().click(); await p.fill('.filters input[name=since]', '2022-01-01'); await p.waitForSelector('.empty'); await audit(p, 'date filter'); await p.fill('.filters input[name=since]', ''); await p.fill('.filters input[name=until]', '2022-01-01'); await p.waitForSelector('.item'); assert.match(await p.locator('.chips').first().innerText(), /up to/); await p.context().close();
+  // The other person opens the shared file first.
+  const { open } = await import('./helpers.mjs'), own = { name: 'own.jwlibrary', mimeType: '', buffer: Buffer.from(await (await (await open()).call('save')).blob.arrayBuffer()) };
+  const q = await page({ viewport: { width: 375, height: 812 } }); await q.locator('.drop input[type=file]').setInputFiles(part); await q.waitForSelector('.dialog .alert'); await settle(q); await audit(q, 'shared file opened'); await axe(q, 'shared file opened'); if (shots) await q.screenshot({ path: `${shots}/share-3.png` });
+  await q.locator('.dialog input[type=file]').setInputFiles(own); await q.waitForFunction(() => document.querySelectorAll('.copy').length === 2); await settle(q); assert.match(await q.locator('.copy').first().innerText(), /own/); if (shots) await q.screenshot({ path: `${shots}/share-4.png` });
+  await q.locator('.panel .btn.main').click(); await q.waitForSelector('text=Backups merged'); await goto(q, 'notes'); assert.equal(await q.locator('.item').count(), 6); assert.ok((await q.locator('.item b').allInnerTexts()).includes(title)); await q.context().close();
+  // Only looking: saving warns that the file is not a whole backup.
+  const r = await page(); await r.locator('.drop input[type=file]').setInputFiles(part); await r.waitForSelector('.dialog .alert'); await r.locator('.dialog footer .btn').first().click(); await r.waitForSelector('.dialog', { state: 'detached' }); assert.equal(await r.locator('.item').count(), 2); await r.locator('.top .btn.main').click(); assert.match(await r.locator('.dialog .alert').innerText(), /only shared notes/); await r.context().close();
+});
 
 step('merge everything at once: warnings, choice, undo, export', async () => {
   const p = await page(), l = await devices();

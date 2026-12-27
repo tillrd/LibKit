@@ -101,5 +101,29 @@
     "JW Library salva solo la posizione e il colore di un’evidenziazione, non le parole. Per questo il testo evidenziato non è nel backup."
    ] }
   ]
+ },
+ "share-notes": {
+  "title": "Come condividere alcune note di JW Library",
+  "description": "Invia a un amico o alla famiglia solo le note di JW Library che scegli, per etichetta o data, senza dare il resto del backup.",
+  "lead": "Puoi inviare a un’altra persona solo le note che scegli. LibKit crea un piccolo file e l’altra persona lo aggiunge alle proprie note senza perdere nulla.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Crea il file", "c": [
+    "1. Fai un backup in JW Library e aprilo in LibKit con **{openBackup}**.",
+    "2. In **{notes}** seleziona le note. I filtri aiutano a trovarle per etichetta o per data di creazione.",
+    "3. Premi **{more}**, poi **{shareNotes}**.",
+    "4. Scegli quali etichette includere, aggiungi una password se vuoi e invia il file."
+   ] },
+   { "id": "other", "h": "Cosa fa l’altra persona", "c": [
+    "1. Fa un backup in JW Library sul proprio dispositivo e lo apre in LibKit.",
+    "2. In **{merge}** preme **{addBackups}**, sceglie il tuo file e porta le note nel suo backup.",
+    "3. Preme **{export}** e ripristina il nuovo file in JW Library.",
+    "**Importante:** {shareWarn}"
+   ] },
+   { "id": "inside", "h": "Cosa contiene il file", "c": [
+    "- **Incluso:** le note selezionate, i loro punti nelle pubblicazioni, le date, le evidenziazioni a cui appartengono e le etichette scelte.",
+    "- **Non incluso:** altre note, segnalibri, risposte, playlist, file multimediali e il nome del tuo dispositivo."
+   ] }
+  ]
  }
 }

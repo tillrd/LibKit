@@ -101,5 +101,29 @@
     "JW Library n’enregistre que l’emplacement et la couleur d’un surlignage, pas ses mots. C’est pourquoi le texte surligné n’est pas dans la sauvegarde."
    ] }
   ]
+ },
+ "share-notes": {
+  "title": "Comment partager certaines notes de JW Library",
+  "description": "Envoyez à un ami ou à votre famille seulement les notes de JW Library que vous choisissez, sans donner le reste de votre sauvegarde.",
+  "lead": "Vous pouvez envoyer à une autre personne seulement les notes que vous choisissez. LibKit en fait un petit fichier, que l’autre personne ajoute à ses propres notes sans rien perdre.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Créer le fichier", "c": [
+    "1. Faites une sauvegarde dans JW Library et ouvrez-la dans LibKit avec **{openBackup}**.",
+    "2. Dans **{notes}**, sélectionnez les notes. Les filtres aident à les trouver par catégorie ou par date de création.",
+    "3. Appuyez sur **{more}**, puis sur **{shareNotes}**.",
+    "4. Choisissez les catégories à inclure, ajoutez un mot de passe si vous le souhaitez et envoyez le fichier."
+   ] },
+   { "id": "other", "h": "Ce que fait l’autre personne", "c": [
+    "1. Elle fait une sauvegarde dans JW Library sur son propre appareil et l’ouvre dans LibKit.",
+    "2. Dans **{merge}**, elle appuie sur **{addBackups}**, choisit votre fichier et ajoute les notes.",
+    "3. Elle appuie sur **{export}** et restaure le nouveau fichier dans JW Library.",
+    "**Important :** {shareWarn}"
+   ] },
+   { "id": "inside", "h": "Ce que contient le fichier", "c": [
+    "- **Inclus :** les notes sélectionnées, leurs emplacements dans les publications, leurs dates, les surlignages associés et les catégories choisies.",
+    "- **Non inclus :** les autres notes, les marque-pages, les réponses, les playlists, les fichiers multimédias et le nom de votre appareil."
+   ] }
+  ]
  }
 }
