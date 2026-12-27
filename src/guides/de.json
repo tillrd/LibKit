@@ -1,0 +1,105 @@
+{
+ "ui": { "guides": "Anleitungen", "start": "LibKit öffnen" },
+ "open-jwlibrary-file": {
+  "title": "So öffnen Sie eine .jwlibrary-Datei",
+  "description": "Was eine .jwlibrary-Datei ist, was sie enthält und wie Sie sie am Computer oder Handy öffnen, um Notizen zu lesen, zu durchsuchen und zu bearbeiten.",
+  "lead": "Eine .jwlibrary-Datei ist eine Sicherung aus JW Library. Um den Inhalt zu sehen, ohne sie wiederherzustellen, öffnen Sie sie mit LibKit im Browser. Die Datei bleibt auf Ihrem Gerät.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Datei öffnen", "c": [
+    "1. Speichern Sie die .jwlibrary-Datei auf Computer, Handy oder Tablet.",
+    "2. Öffnen Sie LibKit und tippen Sie auf **{openBackup}**.",
+    "3. Wählen Sie die Datei. Notizen, Markierungen, Lesezeichen, Kategorien und Playlists erscheinen als Listen, die Sie durchsuchen können."
+   ] },
+   { "id": "inside", "h": "Was darin ist", "c": [
+    "Die Datei ist ein ZIP-Archiv mit einer kleinen Datenbank und den Medien, die Sie selbst hinzugefügt haben.",
+    "- **Enthalten:** Notizen, Kategorien, Markierungen, Lesezeichen, Antworten in Formularfeldern und Playlists.",
+    "- **Nicht enthalten:** der Text der Veröffentlichungen. Von einer Markierung speichert die Sicherung nur Stelle und Farbe."
+   ] },
+   { "id": "trouble", "h": "Wenn sie sich nicht öffnen lässt", "c": [
+    "- Prüfen Sie, ob der Name noch auf .jwlibrary endet. Manche Mail- und Chat-Apps benennen Dateien um.",
+    "- Laden Sie die Datei erneut herunter, falls die Übertragung unterbrochen wurde.",
+    "- Ist die Datei beschädigt, öffnen Sie **{repair}** und sehen Sie nach, was sich beheben lässt."
+   ] },
+   { "id": "back", "h": "Zurück in JW Library", "c": [
+    "Um die Sicherung in JW Library selbst zu nutzen, stellen Sie sie dort wieder her. Dabei wird alles ersetzt, was Sie in JW Library auf diesem Gerät haben. Erstellen Sie deshalb vorher eine neue Sicherung. Die Schritte stehen auf der Seite [{help}](help)."
+   ] }
+  ]
+ },
+ "merge-jw-library-backups": {
+  "title": "So vereinen Sie zwei JW Library-Sicherungen",
+  "description": "Notizen, Markierungen und Lesezeichen von Handy, Tablet oder Computer Schritt für Schritt in einer JW Library-Sicherung vereinen.",
+  "lead": "Beim Wiederherstellen einer Sicherung in JW Library wird ersetzt, was auf dem Gerät ist. Um die Notizen beider Geräte zu behalten, vereinen Sie zuerst beide Sicherungen in einer Datei und stellen diese dann auf jedem Gerät wieder her.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Sicherungen vereinen", "c": [
+    "1. Erstellen Sie auf jedem Gerät eine Sicherung in JW Library.",
+    "2. Öffnen Sie LibKit, tippen Sie auf **{openBackup}** und wählen Sie die erste Datei.",
+    "3. Gehen Sie zu **{merge}**, tippen Sie auf **{addBackups}** und wählen Sie die zweite Datei.",
+    "4. Prüfen Sie, was übernommen wird, und vereinen Sie.",
+    "5. Tippen Sie auf **{export}**, um die neue Datei zu speichern.",
+    "6. Stellen Sie die neue Datei auf jedem Gerät in JW Library wieder her."
+   ] },
+   { "id": "differs", "h": "Wenn sich dieselbe Notiz unterscheidet", "c": [
+    "Sie entscheiden, was geschieht, wenn ein Eintrag in beiden Sicherungen vorkommt und sich unterscheidet:",
+    "- **{policy_newest}:** passt für die meisten.",
+    "- **{policy_mine}:** ergänzt nur, was fehlt.",
+    "- **{policy_theirs}:** ersetzt, was sich unterscheidet.",
+    "- **{policy_both}:** abweichende Notizen werden als Kopien hinzugefügt."
+   ] },
+   { "id": "after", "h": "Gut zu wissen", "c": [
+    "- Notizen, die Sie auf einem Gerät gelöscht haben, kommen zurück, wenn die andere Sicherung sie noch enthält.",
+    "- Das Vereinen hält Geräte nicht synchron. Vereinen Sie nach neuen Änderungen auf beiden Geräten erneut.",
+    "- Behalten Sie beide ursprünglichen Sicherungen, bis Sie das Ergebnis geprüft haben."
+   ] }
+  ]
+ },
+ "restore-deleted-notes": {
+  "title": "Gelöschte Notizen in JW Library wiederherstellen",
+  "description": "Gelöschte JW Library-Notizen aus einer älteren Sicherung zurückholen, ohne die seither geschriebenen Notizen zu verlieren.",
+  "lead": "Gelöschte Notizen lassen sich zurückholen, wenn Sie eine ältere Sicherung haben, die sie noch enthält. LibKit fügt sie Ihrer aktuellen Sicherung hinzu, neuere Notizen bleiben also erhalten.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Notizen zurückholen", "c": [
+    "1. Erstellen Sie in JW Library eine neue Sicherung.",
+    "2. Öffnen Sie sie in LibKit mit **{openBackup}**.",
+    "3. Gehen Sie zu **{merge}**, tippen Sie auf **{addBackups}** und wählen Sie die ältere Sicherung.",
+    "4. Wählen Sie die gewünschten Notizen aus und übernehmen Sie sie.",
+    "5. Tippen Sie auf **{export}** und stellen Sie die neue Datei in JW Library wieder her."
+   ] },
+   { "id": "find", "h": "Wo Sie eine ältere Sicherung finden", "c": [
+    "Suchen Sie nach Dateien, die auf .jwlibrary enden:",
+    "- im Download-Ordner und in den Dateien auf Ihrem Handy",
+    "- im Cloud-Speicher",
+    "- in Nachrichten und E-Mails, die Sie sich selbst geschickt haben",
+    "- auf einem alten Handy, Tablet oder Computer. Ist JW Library dort noch installiert, erstellen Sie dort eine Sicherung."
+   ] },
+   { "id": "none", "h": "Wenn es keine ältere Sicherung gibt", "c": [
+    "LibKit kann keine Notizen zurückholen, die in keiner Sicherung stehen. Sind die Notizen noch auf einem anderen Gerät, erstellen Sie dort eine Sicherung, bevor Sie darauf etwas wiederherstellen."
+   ] }
+  ]
+ },
+ "export-notes": {
+  "title": "JW Library-Notizen als Word oder PDF exportieren",
+  "description": "Speichern Sie Ihre JW Library-Notizen als Word, PDF, Markdown, CSV oder reinen Text, oder drucken Sie sie, direkt im Browser.",
+  "lead": "Öffnen Sie eine JW Library-Sicherung in LibKit, um Ihre Notizen als Word-Dokument, PDF, Tabelle oder Text zu speichern. Sie brauchen kein Konto, und die Sicherung wird nicht hochgeladen.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Notizen speichern", "c": [
+    "1. Erstellen Sie in JW Library eine Sicherung und öffnen Sie sie in LibKit mit **{openBackup}**.",
+    "2. Öffnen Sie **{more}** und wählen Sie **{saveAs}**.",
+    "3. Wählen Sie ein Format und speichern Sie die Datei."
+   ] },
+   { "id": "formats", "h": "Welches Format passt", "c": [
+    "- **{fmt_docx}:** ein Dokument zum Lesen und Bearbeiten.",
+    "- **{fmt_print}:** wählen Sie im Druckfenster „Als PDF speichern“.",
+    "- **{fmt_csv}:** für Excel, Numbers und Google Tabellen. Lässt sich wieder importieren.",
+    "- **{fmt_md}** oder **{fmt_obsidian}:** für Notiz-Apps.",
+    "- **{fmt_txt}:** lässt sich überall öffnen."
+   ] },
+   { "id": "highlights", "h": "Und die Markierungen", "c": [
+    "JW Library speichert von einer Markierung nur Stelle und Farbe, nicht die Wörter. Deshalb ist der markierte Text selbst nicht in der Sicherung."
+   ] }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "ui": { "guides": "Guias", "start": "Abrir o LibKit" },
+ "open-jwlibrary-file": {
+  "title": "Como abrir um ficheiro .jwlibrary",
+  "description": "O que é um ficheiro .jwlibrary, o que contém e como abri-lo no computador ou no telemóvel para ler, pesquisar e editar as suas notas.",
+  "lead": "Um ficheiro .jwlibrary é uma cópia de segurança feita pelo JW Library. Para ver o que contém sem a restaurar, abra-a no LibKit, no navegador. O ficheiro não sai do seu dispositivo.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Abrir o ficheiro", "c": [
+    "1. Guarde o ficheiro .jwlibrary no computador, telemóvel ou tablet.",
+    "2. Abra o LibKit e toque em **{openBackup}**.",
+    "3. Escolha o ficheiro. As notas, os destaques, os marcadores, as etiquetas e as listas de reprodução aparecem em listas onde pode pesquisar."
+   ] },
+   { "id": "inside", "h": "O que está lá dentro", "c": [
+    "O ficheiro é um ZIP com uma pequena base de dados e os ficheiros multimédia que adicionou.",
+    "- **Incluído:** notas, etiquetas, destaques, marcadores, respostas em campos de formulário e listas de reprodução.",
+    "- **Não incluído:** o texto das publicações. De cada destaque, a cópia guarda apenas o lugar e a cor."
+   ] },
+   { "id": "trouble", "h": "Se não abrir", "c": [
+    "- Verifique se o nome ainda termina em .jwlibrary. Algumas aplicações de e-mail e de mensagens mudam o nome dos ficheiros.",
+    "- Transfira o ficheiro novamente se a transferência foi interrompida.",
+    "- Se o ficheiro estiver danificado, abra **{repair}** para ver o que pode ser corrigido."
+   ] },
+   { "id": "back", "h": "Voltar a colocá-lo no JW Library", "c": [
+    "Para usar a cópia no próprio JW Library, restaure-a lá. O restauro substitui tudo o que tem no JW Library nesse dispositivo, por isso faça antes uma cópia recente. Os passos estão na página [{help}](help)."
+   ] }
+  ]
+ },
+ "merge-jw-library-backups": {
+  "title": "Como juntar duas cópias de segurança do JW Library",
+  "description": "Junte notas, destaques e marcadores do telemóvel, do tablet ou do computador numa só cópia de segurança do JW Library, passo a passo.",
+  "lead": "Restaurar uma cópia no JW Library substitui o que está no dispositivo. Para manter as notas dos dois dispositivos, junte primeiro as duas cópias num ficheiro e depois restaure esse ficheiro em cada um.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Juntar as cópias", "c": [
+    "1. Faça uma cópia de segurança no JW Library em cada dispositivo.",
+    "2. Abra o LibKit, toque em **{openBackup}** e escolha o primeiro ficheiro.",
+    "3. Vá a **{merge}**, toque em **{addBackups}** e escolha o segundo ficheiro.",
+    "4. Verifique o que vai ser acrescentado e junte.",
+    "5. Toque em **{export}** para guardar o novo ficheiro.",
+    "6. Restaure o novo ficheiro no JW Library em cada dispositivo."
+   ] },
+   { "id": "differs", "h": "Se a mesma nota for diferente", "c": [
+    "É você que decide o que acontece quando um item está nas duas cópias e é diferente:",
+    "- **{policy_newest}:** serve para a maioria das pessoas.",
+    "- **{policy_mine}:** só acrescenta o que falta.",
+    "- **{policy_theirs}:** substitui o que for diferente.",
+    "- **{policy_both}:** as notas diferentes são acrescentadas como cópias."
+   ] },
+   { "id": "after", "h": "Convém saber", "c": [
+    "- As notas que apagou num dispositivo voltam se a outra cópia ainda as tiver.",
+    "- Juntar não mantém os dispositivos sincronizados. Depois de novas alterações nos dois, junte outra vez.",
+    "- Guarde as duas cópias originais até verificar o resultado."
+   ] }
+  ]
+ },
+ "restore-deleted-notes": {
+  "title": "Como recuperar notas apagadas no JW Library",
+  "description": "Recupere notas apagadas do JW Library a partir de uma cópia de segurança mais antiga, sem perder as que fez depois.",
+  "lead": "As notas apagadas podem ser recuperadas se tiver uma cópia de segurança mais antiga que ainda as contenha. O LibKit acrescenta-as à sua cópia atual, e as notas mais recentes mantêm-se.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Recuperar as notas", "c": [
+    "1. Faça uma cópia de segurança recente no JW Library.",
+    "2. Abra-a no LibKit com **{openBackup}**.",
+    "3. Vá a **{merge}**, toque em **{addBackups}** e escolha a cópia mais antiga.",
+    "4. Selecione as notas que quer recuperar e acrescente-as.",
+    "5. Toque em **{export}** e restaure o novo ficheiro no JW Library."
+   ] },
+   { "id": "find", "h": "Onde procurar uma cópia mais antiga", "c": [
+    "Procure ficheiros que terminem em .jwlibrary:",
+    "- na pasta de transferências e nos ficheiros do telemóvel",
+    "- no armazenamento na nuvem",
+    "- em mensagens e e-mails que enviou para si",
+    "- num telemóvel, tablet ou computador antigo. Se o JW Library ainda lá estiver, faça uma cópia nele."
+   ] },
+   { "id": "none", "h": "Se não houver uma cópia mais antiga", "c": [
+    "O LibKit não consegue recuperar notas que não estão em nenhuma cópia. Se ainda estiverem noutro dispositivo, faça lá uma cópia antes de restaurar seja o que for nele."
+   ] }
+  ]
+ },
+ "export-notes": {
+  "title": "Como exportar notas do JW Library para Word ou PDF",
+  "description": "Guarde as suas notas do JW Library em Word, PDF, Markdown, CSV ou texto simples, ou imprima-as, diretamente no navegador.",
+  "lead": "Abra uma cópia de segurança do JW Library no LibKit para guardar as suas notas como documento do Word, PDF, tabela ou texto. Não precisa de conta e a cópia não é enviada para a Internet.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Guardar as notas", "c": [
+    "1. Faça uma cópia de segurança no JW Library e abra-a no LibKit com **{openBackup}**.",
+    "2. Abra **{more}** e escolha **{saveAs}**.",
+    "3. Escolha um formato e guarde o ficheiro."
+   ] },
+   { "id": "formats", "h": "Que formato escolher", "c": [
+    "- **{fmt_docx}:** um documento para ler e editar.",
+    "- **{fmt_print}:** na janela de impressão, escolha guardar como PDF.",
+    "- **{fmt_csv}:** para Excel, Numbers e Folhas de cálculo do Google. Pode voltar a ser importada.",
+    "- **{fmt_md}** ou **{fmt_obsidian}:** para aplicações de notas.",
+    "- **{fmt_txt}:** abre em qualquer lado."
+   ] },
+   { "id": "highlights", "h": "E os destaques", "c": [
+    "O JW Library guarda apenas o lugar e a cor de um destaque, não as palavras. É por isso que o texto destacado não está na cópia."
+   ] }
+  ]
+ }
+}

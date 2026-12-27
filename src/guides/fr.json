@@ -1,0 +1,105 @@
+{
+ "ui": { "guides": "Guides", "start": "Ouvrir LibKit" },
+ "open-jwlibrary-file": {
+  "title": "Comment ouvrir un fichier .jwlibrary",
+  "description": "Ce qu’est un fichier .jwlibrary, ce qu’il contient et comment l’ouvrir sur ordinateur ou téléphone pour lire, chercher et modifier vos notes.",
+  "lead": "Un fichier .jwlibrary est une sauvegarde faite par JW Library. Pour voir ce qu’il contient sans le restaurer, ouvrez-le avec LibKit dans votre navigateur. Le fichier reste sur votre appareil.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Ouvrir le fichier", "c": [
+    "1. Enregistrez le fichier .jwlibrary sur votre ordinateur, téléphone ou tablette.",
+    "2. Ouvrez LibKit et touchez **{openBackup}**.",
+    "3. Choisissez le fichier. Les notes, surlignages, signets, catégories et listes de lecture apparaissent dans des listes où vous pouvez chercher."
+   ] },
+   { "id": "inside", "h": "Ce qu’il contient", "c": [
+    "Le fichier est une archive ZIP avec une petite base de données et les médias que vous avez ajoutés vous-même.",
+    "- **Inclus :** notes, catégories, surlignages, signets, réponses dans les champs de formulaire et listes de lecture.",
+    "- **Non inclus :** le texte des publications. Pour un surlignage, la sauvegarde ne garde que l’emplacement et la couleur."
+   ] },
+   { "id": "trouble", "h": "S’il ne s’ouvre pas", "c": [
+    "- Vérifiez que le nom se termine toujours par .jwlibrary. Certaines applications de messagerie renomment les fichiers.",
+    "- Téléchargez de nouveau le fichier si le transfert a été interrompu.",
+    "- Si le fichier est endommagé, ouvrez **{repair}** pour voir ce qui peut être réparé."
+   ] },
+   { "id": "back", "h": "Le remettre dans JW Library", "c": [
+    "Pour utiliser la sauvegarde dans JW Library, restaurez-la dans l’application. La restauration remplace tout ce que vous avez dans JW Library sur cet appareil : faites donc d’abord une sauvegarde récente. Les étapes se trouvent sur la page [{help}](help)."
+   ] }
+  ]
+ },
+ "merge-jw-library-backups": {
+  "title": "Comment fusionner deux sauvegardes JW Library",
+  "description": "Réunissez les notes, surlignages et signets d’un téléphone, d’une tablette ou d’un ordinateur dans une seule sauvegarde JW Library, étape par étape.",
+  "lead": "Restaurer une sauvegarde dans JW Library remplace ce qui se trouve sur l’appareil. Pour garder les notes des deux appareils, fusionnez d’abord les deux sauvegardes en un fichier, puis restaurez ce fichier sur chaque appareil.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Fusionner les sauvegardes", "c": [
+    "1. Faites une sauvegarde dans JW Library sur chaque appareil.",
+    "2. Ouvrez LibKit, touchez **{openBackup}** et choisissez le premier fichier.",
+    "3. Allez dans **{merge}**, touchez **{addBackups}** et choisissez le second fichier.",
+    "4. Vérifiez ce qui sera ajouté, puis fusionnez.",
+    "5. Touchez **{export}** pour enregistrer le nouveau fichier.",
+    "6. Restaurez le nouveau fichier dans JW Library sur chaque appareil."
+   ] },
+   { "id": "differs", "h": "Si une même note diffère", "c": [
+    "Vous décidez de ce qui se passe quand un élément est dans les deux sauvegardes et diffère :",
+    "- **{policy_newest} :** convient à la plupart des gens.",
+    "- **{policy_mine} :** ajoute seulement ce qui manque.",
+    "- **{policy_theirs} :** remplace ce qui diffère.",
+    "- **{policy_both} :** les notes différentes sont ajoutées en tant que copies."
+   ] },
+   { "id": "after", "h": "Bon à savoir", "c": [
+    "- Les notes supprimées sur un appareil reviennent si l’autre sauvegarde les contient encore.",
+    "- La fusion ne synchronise pas les appareils. Après de nouvelles modifications sur les deux, fusionnez de nouveau.",
+    "- Gardez les deux sauvegardes d’origine jusqu’à ce que vous ayez vérifié le résultat."
+   ] }
+  ]
+ },
+ "restore-deleted-notes": {
+  "title": "Comment récupérer des notes supprimées dans JW Library",
+  "description": "Récupérez des notes JW Library supprimées à partir d’une sauvegarde plus ancienne, sans perdre celles que vous avez écrites depuis.",
+  "lead": "Des notes supprimées peuvent être récupérées si vous avez une sauvegarde plus ancienne qui les contient encore. LibKit les ajoute à votre sauvegarde actuelle : vos notes plus récentes restent en place.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Récupérer les notes", "c": [
+    "1. Faites une sauvegarde récente dans JW Library.",
+    "2. Ouvrez-la dans LibKit avec **{openBackup}**.",
+    "3. Allez dans **{merge}**, touchez **{addBackups}** et choisissez la sauvegarde plus ancienne.",
+    "4. Sélectionnez les notes à récupérer et ajoutez-les.",
+    "5. Touchez **{export}** et restaurez le nouveau fichier dans JW Library."
+   ] },
+   { "id": "find", "h": "Où chercher une sauvegarde plus ancienne", "c": [
+    "Cherchez les fichiers qui se terminent par .jwlibrary :",
+    "- dans le dossier des téléchargements et dans les fichiers de votre téléphone",
+    "- dans votre stockage en ligne",
+    "- dans les messages et e-mails que vous vous êtes envoyés",
+    "- sur un ancien téléphone, une ancienne tablette ou un ancien ordinateur. Si JW Library y est encore, faites-y une sauvegarde."
+   ] },
+   { "id": "none", "h": "S’il n’y a pas de sauvegarde plus ancienne", "c": [
+    "LibKit ne peut pas récupérer des notes qui ne sont dans aucune sauvegarde. Si elles sont encore sur un autre appareil, faites-y une sauvegarde avant d’y restaurer quoi que ce soit."
+   ] }
+  ]
+ },
+ "export-notes": {
+  "title": "Exporter ses notes JW Library vers Word ou PDF",
+  "description": "Enregistrez vos notes JW Library en Word, PDF, Markdown, CSV ou texte brut, ou imprimez-les, directement dans le navigateur.",
+  "lead": "Ouvrez une sauvegarde JW Library dans LibKit pour enregistrer vos notes sous forme de document Word, de PDF, de tableau ou de texte. Aucun compte n’est nécessaire et la sauvegarde n’est pas envoyée en ligne.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Enregistrer les notes", "c": [
+    "1. Faites une sauvegarde dans JW Library et ouvrez-la dans LibKit avec **{openBackup}**.",
+    "2. Ouvrez **{more}** et choisissez **{saveAs}**.",
+    "3. Choisissez un format et enregistrez le fichier."
+   ] },
+   { "id": "formats", "h": "Quel format choisir", "c": [
+    "- **{fmt_docx} :** un document à lire et à modifier.",
+    "- **{fmt_print} :** dans la fenêtre d’impression, choisissez d’enregistrer en PDF.",
+    "- **{fmt_csv} :** pour Excel, Numbers et Google Sheets. Il peut être réimporté.",
+    "- **{fmt_md}** ou **{fmt_obsidian} :** pour les applications de prise de notes.",
+    "- **{fmt_txt} :** s’ouvre partout."
+   ] },
+   { "id": "highlights", "h": "Et les surlignages", "c": [
+    "JW Library n’enregistre que l’emplacement et la couleur d’un surlignage, pas ses mots. C’est pourquoi le texte surligné n’est pas dans la sauvegarde."
+   ] }
+  ]
+ }
+}

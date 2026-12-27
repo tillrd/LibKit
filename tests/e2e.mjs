@@ -126,8 +126,19 @@ step('the logo is on every page', async () => {
     await p.context().close();
   }));
 });
+step('titles and descriptions for search results', async () => {
+  const c = await browser.newContext({ javaScriptEnabled: false }), p = await c.newPage(), seen = {};
+  const langs = await (async () => { await p.goto(URL0 + '/'); return p.locator('link[hreflang]:not([hreflang=x-default])').evaluateAll((l) => l.map((x) => x.hreflang)); })();
+  for (const l of langs) for (const name of ['', 'about', 'privacy', 'terms', 'cookies', 'help']) {
+    const path = '/' + [l === 'en' ? '' : l, name].filter(Boolean).join('/'), html = await (await c.request.get(URL0 + path)).text(), title = /<title[^>]*>([^<]+)/.exec(html)[1], about = /<meta name="description" content="([^"]+)/.exec(html)[1];
+    assert.ok(title.includes('JW Library') && title.length <= 90 && about.length <= 165 && about.length > 20, `${path}: ${title} | ${about}`); assert.ok(!seen[title], `${path} and ${seen[title]}: ${title}`); seen[title] = path;
+  }
+  // The app shows the same title as the plain page
+  const q = await page(); for (const path of ['/', '/help']) { await p.goto(URL0 + path); await q.goto(URL0 + path); await q.waitForSelector('html[data-ready]'); await settle(q); assert.equal(await q.title(), await p.title(), path); }
+  await q.context().close(); await c.close();
+});
 step('start page text and guides', async () => {
-  for (const [lang, start, guide] of [['en-US', '/', '/merge-jw-library-backups'], ['ru-RU', '/ru', '/ru/merge-jw-library-backups']]) for (const w of [320, 1280]) {
+  for (const [lang, start, guide] of [['en-US', '/', '/merge-jw-library-backups'], ['ru-RU', '/ru', '/ru/merge-jw-library-backups'], ['de-DE', '/de', '/de/merge-jw-library-backups'], ['fr-FR', '/fr', '/fr/export-notes']]) for (const w of [320, 1280]) {
     const p = await page({ viewport: { width: w, height: 800 }, hasTouch: w < 768, isMobile: w < 768 }, lang), tag = `${lang} ${w}`;
     await p.goto(URL0 + start); await p.waitForSelector('.welcome .links'); await settle(p);
     assert.match(await p.title(), /^LibKit: ./); assert.equal(await p.locator('.welcome details').count(), 2); assert.equal(await p.locator('.welcome .links a').count(), 4);
@@ -182,7 +193,7 @@ step('pages about the app: own addresses, soft movement, the file stays open', a
     await p.evaluate(() => { window.moves = []; const a = Element.prototype.animate; Element.prototype.animate = function (f, o) { window.moves.push(this.className + ' ' + JSON.stringify(f)); return a.call(this, f, o); }; window.same = true; });
     const moved = async (sign) => { const l = await p.evaluate(() => window.moves.splice(0)); assert.ok(l.some((x) => x.startsWith('scroll') && x.includes(`translateX(${sign}32px)`)), `${w} moves ${sign}: ${l}`); };
     for (const d of ['about', 'privacy', 'terms', 'cookies', 'help']) {
-      await p.locator(`.site a[data-doc=${d}]`).click(); await path(p, '/ru/' + d); await p.waitForSelector('.doc'); await moved(''); await settle(p); assert.equal(await p.locator('h1').count(), 1); assert.match(await p.title(), / – LibKit$/);
+      await p.locator(`.site a[data-doc=${d}]`).click(); await path(p, '/ru/' + d); await p.waitForSelector('.doc'); await moved(''); await settle(p); assert.equal(await p.locator('h1').count(), 1); assert.match(await p.title(), / – LibKit: .*JW Library/);
       await p.locator('.backto').click(); await p.waitForSelector('.hero'); await moved('-'); await settle(p);
     }
     // Contents of a page and the browser's own step back

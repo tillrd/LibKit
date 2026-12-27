@@ -1,0 +1,105 @@
+{
+ "ui": { "guides": "Guide", "start": "Apri LibKit" },
+ "open-jwlibrary-file": {
+  "title": "Come aprire un file .jwlibrary",
+  "description": "Che cos’è un file .jwlibrary, cosa contiene e come aprirlo sul computer o sul telefono per leggere, cercare e modificare le tue note.",
+  "lead": "Un file .jwlibrary è un backup fatto da JW Library. Per vedere cosa contiene senza ripristinarlo, aprilo con LibKit nel browser. Il file resta sul tuo dispositivo.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Apri il file", "c": [
+    "1. Salva il file .jwlibrary sul computer, sul telefono o sul tablet.",
+    "2. Apri LibKit e premi **{openBackup}**.",
+    "3. Scegli il file. Note, evidenziazioni, segnalibri, etichette e playlist appaiono in elenchi in cui puoi cercare."
+   ] },
+   { "id": "inside", "h": "Cosa contiene", "c": [
+    "Il file è un archivio ZIP con un piccolo database e i contenuti multimediali che hai aggiunto tu.",
+    "- **Incluso:** note, etichette, evidenziazioni, segnalibri, risposte nei campi dei moduli e playlist.",
+    "- **Non incluso:** il testo delle pubblicazioni. Di un’evidenziazione il backup conserva solo la posizione e il colore."
+   ] },
+   { "id": "trouble", "h": "Se non si apre", "c": [
+    "- Controlla che il nome finisca ancora con .jwlibrary. Alcune app di posta e di messaggistica rinominano i file.",
+    "- Scarica di nuovo il file se il trasferimento si è interrotto.",
+    "- Se il file è danneggiato, apri **{repair}** per vedere cosa si può sistemare."
+   ] },
+   { "id": "back", "h": "Riportalo in JW Library", "c": [
+    "Per usare il backup in JW Library, ripristinalo lì. Il ripristino sostituisce tutto ciò che hai in JW Library su quel dispositivo, quindi prima fai un backup aggiornato. I passaggi sono nella pagina [{help}](help)."
+   ] }
+  ]
+ },
+ "merge-jw-library-backups": {
+  "title": "Come unire due backup di JW Library",
+  "description": "Unisci note, evidenziazioni e segnalibri di telefono, tablet o computer in un solo backup di JW Library, passo dopo passo.",
+  "lead": "Ripristinare un backup in JW Library sostituisce ciò che c’è sul dispositivo. Per tenere le note di entrambi i dispositivi, unisci prima i due backup in un file, poi ripristina quel file su ciascuno.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Unisci i backup", "c": [
+    "1. Fai un backup in JW Library su ogni dispositivo.",
+    "2. Apri LibKit, premi **{openBackup}** e scegli il primo file.",
+    "3. Vai in **{merge}**, premi **{addBackups}** e scegli il secondo file.",
+    "4. Controlla cosa verrà aggiunto e unisci.",
+    "5. Premi **{export}** per salvare il nuovo file.",
+    "6. Ripristina il nuovo file in JW Library su ogni dispositivo."
+   ] },
+   { "id": "differs", "h": "Se la stessa nota è diversa", "c": [
+    "Decidi tu cosa succede quando un elemento è in entrambi i backup ed è diverso:",
+    "- **{policy_newest}:** va bene per la maggior parte delle persone.",
+    "- **{policy_mine}:** aggiunge solo ciò che manca.",
+    "- **{policy_theirs}:** sostituisce ciò che è diverso.",
+    "- **{policy_both}:** le note diverse vengono aggiunte come copie."
+   ] },
+   { "id": "after", "h": "Buono a sapersi", "c": [
+    "- Le note che hai eliminato su un dispositivo ricompaiono se l’altro backup le contiene ancora.",
+    "- L’unione non tiene sincronizzati i dispositivi. Dopo nuove modifiche su entrambi, unisci di nuovo.",
+    "- Conserva i due backup originali finché non hai controllato il risultato."
+   ] }
+  ]
+ },
+ "restore-deleted-notes": {
+  "title": "Come recuperare note eliminate in JW Library",
+  "description": "Recupera le note di JW Library eliminate da un backup più vecchio, senza perdere quelle che hai scritto dopo.",
+  "lead": "Le note eliminate si possono recuperare se hai un backup più vecchio che le contiene ancora. LibKit le aggiunge al tuo backup attuale, quindi le note più recenti restano.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Recupera le note", "c": [
+    "1. Fai un backup aggiornato in JW Library.",
+    "2. Aprilo in LibKit con **{openBackup}**.",
+    "3. Vai in **{merge}**, premi **{addBackups}** e scegli il backup più vecchio.",
+    "4. Seleziona le note che vuoi recuperare e aggiungile.",
+    "5. Premi **{export}** e ripristina il nuovo file in JW Library."
+   ] },
+   { "id": "find", "h": "Dove cercare un backup più vecchio", "c": [
+    "Cerca i file che finiscono con .jwlibrary:",
+    "- nella cartella dei download e nei file del telefono",
+    "- nello spazio di archiviazione cloud",
+    "- nei messaggi e nelle email che hai inviato a te stesso",
+    "- su un vecchio telefono, tablet o computer. Se c’è ancora JW Library, fai un backup lì."
+   ] },
+   { "id": "none", "h": "Se non c’è un backup più vecchio", "c": [
+    "LibKit non può recuperare note che non sono in nessun backup. Se le note sono ancora su un altro dispositivo, fai lì un backup prima di ripristinarci qualsiasi cosa."
+   ] }
+  ]
+ },
+ "export-notes": {
+  "title": "Come esportare le note di JW Library in Word o PDF",
+  "description": "Salva le tue note di JW Library in Word, PDF, Markdown, CSV o testo semplice, oppure stampale, direttamente nel browser.",
+  "lead": "Apri un backup di JW Library in LibKit per salvare le tue note come documento Word, PDF, tabella o testo. Non serve un account e il backup non viene caricato online.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Salva le note", "c": [
+    "1. Fai un backup in JW Library e aprilo in LibKit con **{openBackup}**.",
+    "2. Apri **{more}** e scegli **{saveAs}**.",
+    "3. Scegli un formato e salva il file."
+   ] },
+   { "id": "formats", "h": "Quale formato scegliere", "c": [
+    "- **{fmt_docx}:** un documento da leggere e modificare.",
+    "- **{fmt_print}:** nella finestra di stampa, scegli di salvare come PDF.",
+    "- **{fmt_csv}:** per Excel, Numbers e Fogli Google. Si può importare di nuovo.",
+    "- **{fmt_md}** o **{fmt_obsidian}:** per le app di note.",
+    "- **{fmt_txt}:** si apre ovunque."
+   ] },
+   { "id": "highlights", "h": "E le evidenziazioni", "c": [
+    "JW Library salva solo la posizione e il colore di un’evidenziazione, non le parole. Per questo il testo evidenziato non è nel backup."
+   ] }
+  ]
+ }
+}

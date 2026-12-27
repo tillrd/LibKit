@@ -1,5 +1,6 @@
 {
  "app": "LibKit",
+ "appKind": "Editor für JW Library-Sicherungen",
  "notes": "Notizen",
  "marks": "Markierungen",
  "bookmarks": "Lesezeichen",

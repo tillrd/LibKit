@@ -1,5 +1,6 @@
 {
  "app": "LibKit",
+ "appKind": "JW Library -varmuuskopioiden muokkain",
  "notes": "Muistiinpanot",
  "marks": "Korostukset",
  "bookmarks": "Kirjanmerkit",

@@ -3,7 +3,7 @@ import { BOOK, Logo, RIBBON } from './logo';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { act, begin, call, date, errorText, FIRST, flush, go, has, jump, keep, LANGS, local, num, pref, PREFS, S, set, setLang, setPref, stopDraft, t, to, toast, undo, url, useCall, useStore, type Info } from './state';
 import { ask, Btn, close, confirm, Dialog, Icon, open, Page, Pick, Radio, Select, useScroll } from './bits';
-import { DocBody, DOCS, Intro, isDoc } from './doc';
+import { DocBody, DOCS, Intro, isDoc, pageTitle } from './doc';
 import { Library, shown, type LibKind } from './library';
 import { LangButton } from './lang';
 import { mailing } from './mail';
@@ -259,7 +259,7 @@ export function App() {
     return () => ev.forEach(([n, f]) => window.removeEventListener(n, f));
   }, []);
   const name = s.route[0];
-  useEffect(() => { document.title = name && has(name) && (s.info || isDoc(name) || name === 'settings') ? t(name) + ' – ' + t('app') : name ? t('app') : t('app') + ': ' + t('heroTitle'); }, [name, s.lang, !!s.info]);
+  useEffect(() => { document.title = !name || isDoc(name) ? pageTitle(name, t) : has(name) && (s.info || name === 'settings') ? t(name) + ' – ' + t('app') : t('app'); }, [name, s.lang, !!s.info]);
   return <>
     {s.busy && <div class="progress" role="progressbar" aria-label={t('working')} />}
     {s.info && name ? <Shell><View key={s.opened} /></Shell> : <Start />}

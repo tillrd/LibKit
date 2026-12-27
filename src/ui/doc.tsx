@@ -5,6 +5,19 @@ export const isDoc = (name: string) => DOCS.indexOf(name) >= 0;
 /** Pages for people who come from a search. They are plain HTML without the app and exist only in the languages of src/guides. */
 export const GUIDES = ['open-jwlibrary-file', 'merge-jw-library-backups', 'restore-deleted-notes', 'export-notes'];
 export const isGuide = (name: string) => GUIDES.indexOf(name) >= 0;
+/** The title for the browser tab and for search results, which cut titles after about 65 characters. The plain pages and the app show the same one. */
+export function pageTitle(name: string, say: (key: string) => string, guide?: string) {
+  const app = say('app'), kind = app + ': ' + say('appKind'), fit = (long: string, short: string) => (long.length > 65 ? short : long);
+  return guide ? fit(guide + ' – ' + app, guide) : name ? say(name) + ' – ' + kind : fit(app + ': ' + say('heroTitle'), kind);
+}
+/** The description for search results, which cut it after about 165 characters: as many whole sentences as fit, or the part before the colon. */
+export function shortText(text: string, max = 165) {
+  if (text.length <= max) return text;
+  let out = '';
+  for (const s of text.split(/([.!?।۔])\s+/).reduce((l: string[], x, i) => { if (i % 2) l[l.length - 1] += x; else l.push(x); return l; }, [])) { if ((out + ' ' + s).length > max) break; out += (out && ' ') + s; }
+  const colon = text.search(/\s?:\s/);
+  return out || (colon > 0 && colon < max ? text.slice(0, colon) + (/[।۔]$/.exec(text) || ['.'])[0] : text.slice(0, text.lastIndexOf(' ', max)));
+}
 /** Changes together with the text of the privacy, terms and cookies pages. */
 export const UPDATED = '2026-12-27';
 const DATED = ['privacy', 'terms', 'cookies'];

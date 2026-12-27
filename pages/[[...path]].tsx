@@ -1,6 +1,6 @@
 import Head from 'next/head';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { DocBody, DOCS, GuideLinks, GUIDES, Intro, isDoc, isGuide, type Docs, type GuideList } from '../src/ui/doc';
+import { DocBody, DOCS, GuideLinks, GUIDES, Intro, isDoc, isGuide, pageTitle, shortText, type Docs, type GuideList } from '../src/ui/doc';
 import { facts } from '../src/facts';
 import { Logo } from '../src/ui/logo';
 
@@ -19,7 +19,7 @@ export const getStaticProps = ({ params }: { params: { path?: string[] } }) => {
   const path = params.path || [], own = (x: string) => isDoc(x) || isGuide(x), name = path.filter(own)[0] || '', lang = path.filter((x) => !own(x))[0] || 'en', d = read(lang), t: Words = {}, docs = read(lang, 'docs');
   const book = withGuides().includes(lang) ? read(lang, 'guides') : null, guides: GuideList | null = book && { h: book.ui.guides, list: GUIDES.map((g) => [g, book[g].title]) }, page = isGuide(name) ? book[name] : docs[name];
   // Only the words that this page shows
-  const keys = ['app', 'heroTitle', 'heroText', 'openBackup', 'dropHere', 'pickMany', 'tryDemo', 'fact1', 'fact2', 'fact3', 'unofficial', 'madeBy', 'back', 'commands', 'export', 'undo', 'redo', 'search', ...DOCS];
+  const keys = ['app', 'appKind', 'heroTitle', 'heroText', 'openBackup', 'dropHere', 'pickMany', 'tryDemo', 'fact1', 'fact2', 'fact3', 'unofficial', 'madeBy', 'back', 'commands', 'export', 'undo', 'redo', 'search', ...DOCS];
   for (const m of JSON.stringify(name ? page : docs.help).matchAll(/\{(\w+)\}/g)) keys.push(m[1]);
   for (const k of keys) t[k] = d[k];
   const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
@@ -27,8 +27,8 @@ export const getStaticProps = ({ params }: { params: { path?: string[] } }) => {
 };
 
 export default function Start({ t, codes: all, lang, name, docs, site, guide }: Props) {
-  const guides = (docs as any).guides as GuideList | undefined, heading = guide ? guide.title : name ? t[name] : t.heroTitle, title = name ? `${heading} – ${t.app}` : `${t.app}: ${heading}`;
-  const about = guide ? guide.description : name ? docs[name].lead : t.heroText, address = site + at(lang, name), say = (k: string) => t[k], url = (x: string) => at(lang, x);
+  const guides = (docs as any).guides as GuideList | undefined, heading = guide ? guide.title : name ? t[name] : t.heroTitle, say = (k: string) => t[k], title = pageTitle(name, say, guide ? guide.title : undefined);
+  const about = shortText(guide ? guide.description : name ? docs[name].lead : t.heroText), address = site + at(lang, name), url = (x: string) => at(lang, x);
   const [before, after] = t.madeBy.split('{name}');
   return (
     <>

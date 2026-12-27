@@ -1,0 +1,105 @@
+{
+ "ui": { "guides": "Guias", "start": "Abrir o LibKit" },
+ "open-jwlibrary-file": {
+  "title": "Como abrir um arquivo .jwlibrary",
+  "description": "O que é um arquivo .jwlibrary, o que ele contém e como abri-lo no computador ou no celular para ler, pesquisar e editar suas anotações.",
+  "lead": "Um arquivo .jwlibrary é um backup feito pelo JW Library. Para ver o que há nele sem restaurar, abra-o no LibKit, no navegador. O arquivo não sai do seu aparelho.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Abrir o arquivo", "c": [
+    "1. Salve o arquivo .jwlibrary no computador, celular ou tablet.",
+    "2. Abra o LibKit e toque em **{openBackup}**.",
+    "3. Escolha o arquivo. Anotações, destaques, marcadores, categorias e listas de reprodução aparecem em listas em que você pode pesquisar."
+   ] },
+   { "id": "inside", "h": "O que há dentro", "c": [
+    "O arquivo é um ZIP com um pequeno banco de dados e as mídias que você mesmo adicionou.",
+    "- **Incluído:** anotações, categorias, destaques, marcadores, respostas em campos de formulário e listas de reprodução.",
+    "- **Não incluído:** o texto das publicações. De cada destaque, o backup guarda só o lugar e a cor."
+   ] },
+   { "id": "trouble", "h": "Se ele não abrir", "c": [
+    "- Veja se o nome ainda termina em .jwlibrary. Alguns aplicativos de e-mail e de mensagens mudam o nome dos arquivos.",
+    "- Baixe o arquivo de novo se a transferência foi interrompida.",
+    "- Se o arquivo estiver danificado, abra **{repair}** para ver o que dá para consertar."
+   ] },
+   { "id": "back", "h": "Colocar de volta no JW Library", "c": [
+    "Para usar o backup no próprio JW Library, restaure-o lá. A restauração substitui tudo o que você tem no JW Library naquele aparelho, por isso faça antes um backup recente. Os passos estão na página [{help}](help)."
+   ] }
+  ]
+ },
+ "merge-jw-library-backups": {
+  "title": "Como juntar dois backups do JW Library",
+  "description": "Junte anotações, destaques e marcadores do celular, do tablet ou do computador em um só backup do JW Library, passo a passo.",
+  "lead": "Restaurar um backup no JW Library substitui o que está no aparelho. Para manter as anotações dos dois aparelhos, primeiro junte os dois backups em um arquivo e depois restaure esse arquivo em cada aparelho.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Juntar os backups", "c": [
+    "1. Faça um backup no JW Library em cada aparelho.",
+    "2. Abra o LibKit, toque em **{openBackup}** e escolha o primeiro arquivo.",
+    "3. Vá em **{merge}**, toque em **{addBackups}** e escolha o segundo arquivo.",
+    "4. Confira o que será trazido e junte.",
+    "5. Toque em **{export}** para salvar o novo arquivo.",
+    "6. Restaure o novo arquivo no JW Library em cada aparelho."
+   ] },
+   { "id": "differs", "h": "Se a mesma anotação for diferente", "c": [
+    "Você decide o que acontece quando um item está nos dois backups e é diferente:",
+    "- **{policy_newest}:** serve para a maioria das pessoas.",
+    "- **{policy_mine}:** só adiciona o que falta.",
+    "- **{policy_theirs}:** substitui o que for diferente.",
+    "- **{policy_both}:** anotações diferentes são adicionadas como cópias."
+   ] },
+   { "id": "after", "h": "Bom saber", "c": [
+    "- Anotações que você apagou em um aparelho voltam se o outro backup ainda as tiver.",
+    "- Juntar não mantém os aparelhos sincronizados. Depois de novas mudanças nos dois, junte de novo.",
+    "- Guarde os dois backups originais até conferir o resultado."
+   ] }
+  ]
+ },
+ "restore-deleted-notes": {
+  "title": "Como recuperar anotações apagadas no JW Library",
+  "description": "Traga de volta anotações apagadas do JW Library a partir de um backup mais antigo, sem perder as que você fez depois.",
+  "lead": "Anotações apagadas podem ser recuperadas se você tiver um backup mais antigo que ainda as contenha. O LibKit as adiciona ao seu backup atual, e as anotações mais novas continuam lá.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Trazer as anotações de volta", "c": [
+    "1. Faça um backup recente no JW Library.",
+    "2. Abra-o no LibKit com **{openBackup}**.",
+    "3. Vá em **{merge}**, toque em **{addBackups}** e escolha o backup mais antigo.",
+    "4. Selecione as anotações que quer de volta e traga-as.",
+    "5. Toque em **{export}** e restaure o novo arquivo no JW Library."
+   ] },
+   { "id": "find", "h": "Onde procurar um backup mais antigo", "c": [
+    "Procure arquivos que terminam em .jwlibrary:",
+    "- na pasta de downloads e nos arquivos do celular",
+    "- no armazenamento em nuvem",
+    "- em mensagens e e-mails que você enviou para si mesmo",
+    "- em um celular, tablet ou computador antigo. Se o JW Library ainda estiver lá, faça um backup nele."
+   ] },
+   { "id": "none", "h": "Se não houver um backup mais antigo", "c": [
+    "O LibKit não consegue recuperar anotações que não estão em nenhum backup. Se elas ainda estiverem em outro aparelho, faça um backup lá antes de restaurar qualquer coisa nele."
+   ] }
+  ]
+ },
+ "export-notes": {
+  "title": "Como exportar anotações do JW Library para Word ou PDF",
+  "description": "Salve suas anotações do JW Library em Word, PDF, Markdown, CSV ou texto simples, ou imprima, direto no navegador.",
+  "lead": "Abra um backup do JW Library no LibKit para salvar suas anotações como documento do Word, PDF, tabela ou texto. Você não precisa de conta, e o backup não é enviado para a internet.",
+  "brief": [],
+  "parts": [
+   { "id": "steps", "h": "Salvar as anotações", "c": [
+    "1. Faça um backup no JW Library e abra-o no LibKit com **{openBackup}**.",
+    "2. Abra **{more}** e escolha **{saveAs}**.",
+    "3. Escolha um formato e salve o arquivo."
+   ] },
+   { "id": "formats", "h": "Qual formato escolher", "c": [
+    "- **{fmt_docx}:** um documento para ler e editar.",
+    "- **{fmt_print}:** na janela de impressão, escolha salvar como PDF.",
+    "- **{fmt_csv}:** para Excel, Numbers e Planilhas Google. Pode ser importada de volta.",
+    "- **{fmt_md}** ou **{fmt_obsidian}:** para aplicativos de anotações.",
+    "- **{fmt_txt}:** abre em qualquer lugar."
+   ] },
+   { "id": "highlights", "h": "E os destaques", "c": [
+    "O JW Library guarda só o lugar e a cor de um destaque, não as palavras. Por isso o texto destacado não está no backup."
+   ] }
+  ]
+ }
+}

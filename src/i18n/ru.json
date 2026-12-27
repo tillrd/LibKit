@@ -1,5 +1,6 @@
 {
  "app": "LibKit",
+ "appKind": "редактор бэкапов JW Library",
  "notes": "Заметки",
  "marks": "Выделения",
  "bookmarks": "Закладки",
