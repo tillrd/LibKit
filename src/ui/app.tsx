@@ -91,7 +91,7 @@ function Welcome() {
   </div><Footer /></div></>;
 }
 /** The author's name is a link, so the sentence around it is split. A new tab keeps an open file safe. */
-function By() { const [a, b] = t('madeBy', { name: '\n' }).split('\n'); return <>{a}<a href="https://github.com/tillrd" target="_blank" rel="noopener noreferrer" dir="ltr" {...({ translate: 'no' } as any)}>@tillrd</a>{b}</>; }
+function By() { const [a, b] = t('madeBy', { name: '\n' }).split('\n'); return <>{a}<a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" dir="ltr" {...({ translate: 'no' } as any)}>@tillrd</a>{b}</>; }
 // pages/[[...path]].tsx holds the same footer as plain HTML.
 const Footer = () => <footer class="site"><div class="in">
   <div class="line"><b {...({ translate: 'no' } as any)}>{t('app')}</b><nav aria-label={t('app')}><ul>{DOCS.map((k) => <li key={k}><a {...to(k)}>{t(k)}</a></li>)}</ul></nav></div>
