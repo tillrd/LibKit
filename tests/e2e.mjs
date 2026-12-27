@@ -203,13 +203,37 @@ step('pages about the app: own addresses, soft movement, the file stays open', a
   const c = await browser.newContext({ javaScriptEnabled: false }), n = await c.newPage(); await n.goto(URL0 + '/ru/terms'); assert.equal(await n.locator('.doc section h2').count(), 12); assert.equal(await n.locator('link[hreflang=de]').getAttribute('href'), '/de/terms'); await c.close();
 });
 
-step('visits: the address without its end, nothing after opting out', async () => {
-  const p = await page(), ask = (queue, type) => p.evaluate(([q, type]) => window[q].filter((x) => x[0] === 'beforeSend')[0][1]({ type, url: 'https://x.test/ru/privacy?a=1#/notes/5' }), [queue, type]);
-  // Web Analytics reads the queue vaq, Speed Insights reads siq. Both must give the same answer.
-  const send = async () => { const visit = await ask('vaq', 'pageview'), speed = await ask('siq', 'vital'); assert.equal(visit && visit.url, speed && speed.url); return visit; };
-  assert.deepEqual(await send(), { type: 'pageview', url: 'https://x.test/ru/privacy' });
-  await p.locator('.site a[data-doc=cookies]').click(); await p.locator('.doc .switch input').check(); assert.equal(await send(), null);
-  await p.reload(); await p.waitForSelector('.doc .switch input:checked'); assert.equal(await send(), null); assert.equal((await p.context().cookies()).length, 0); await p.context().close();
+step('visits: nothing before a yes, the plain address after it, nothing after a change of mind', async () => {
+  // Only the production site asks, so the mark that it carries is added here. The scripts of Vercel are replaced by empty ones.
+  const site = async (opts = {}, signal = false) => {
+    const c = await browser.newContext({ locale: 'en-US', serviceWorkers: 'block', ...opts }), p = await c.newPage(), loaded = []; p.setDefaultTimeout(8000);
+    if (signal) await c.addInitScript(() => Object.defineProperty(Navigator.prototype, 'globalPrivacyControl', { get: () => true }));
+    await c.route((u) => !/\.\w+$/.test(u.pathname), async (r) => { const x = await r.fetch(); await r.fulfill({ response: x, body: (await x.text()).replace('<html ', '<html data-count="" ') }); });
+    await c.route('**/_vercel/**', (r) => { loaded.push(new URL(r.request().url()).pathname); return r.fulfill({ contentType: 'text/javascript', body: '' }); });
+    return { c, p, loaded, line: p.locator('#ask'), send: (q) => p.evaluate((q) => window[q].filter((x) => x[0] === 'beforeSend')[0][1]({ type: 'x', url: 'https://x.test/ru/privacy?a=1#/notes/5' }), q) };
+  };
+  const both = ['/_vercel/insights/script.js', '/_vercel/speed-insights/script.js'];
+  const { c, p, loaded, line, send } = await site(); await p.goto(URL0); await p.waitForSelector('html[data-ready]');
+  assert.ok(await line.isVisible()); assert.deepEqual(loaded, []); assert.equal(await send('vaq'), null); assert.equal(await send('siq'), null);
+  await p.locator('.site a[data-doc=cookies]').click(); const off = p.locator('.doc .switch input'); assert.ok(await off.isChecked());
+  await line.locator('[data-yes]').click(); await line.waitFor({ state: 'hidden' }); await p.waitForFunction(() => !document.querySelector('.doc .switch input').checked);
+  for (const q of ['vaq', 'siq']) assert.deepEqual(await send(q), { type: 'x', url: 'https://x.test/ru/privacy' });
+  await p.reload(); await p.waitForSelector('.doc .switch input'); assert.ok(!(await line.isVisible())); assert.deepEqual(loaded.sort(), [...both, ...both].sort());
+  await off.check(); assert.equal(await send('vaq'), null); assert.equal(await send('siq'), null); loaded.length = 0;
+  await p.reload(); await p.waitForSelector('.doc .switch input:checked'); assert.deepEqual(loaded, []); assert.ok(!(await line.isVisible())); assert.equal((await c.cookies()).length, 0);
+  // Erasing everything erases the choice too
+  await p.locator('.doc .btn.danger').click(); await p.locator('.dialog .btn.danger').click(); await line.waitFor(); assert.deepEqual(loaded, []); await c.close();
+  // A guide has no app, and a no is remembered there too
+  const g = await site(); await g.p.goto(URL0 + '/ru/export-notes'); assert.equal(await g.p.getAttribute('#ask a', 'href'), '/ru/privacy'); await g.line.locator('button').first().click(); await g.line.waitFor({ state: 'hidden' }); await g.p.reload(); assert.ok(!(await g.line.isVisible())); assert.deepEqual(g.loaded, []); await g.c.close();
+  const s = await site({}, true); await s.p.goto(URL0); await s.p.waitForSelector('html[data-ready]'); assert.ok(!(await s.line.isVisible())); assert.deepEqual(s.loaded, []); await s.c.close();
+  // Thin in every language, with nothing cut or covered
+  const n = await site({ viewport: { width: 360, height: 740 }, hasTouch: true, isMobile: true });
+  for (const l of readdirSync('src/i18n').map((f) => f.slice(0, -5))) {
+    await n.p.goto(`${URL0}/${l === 'en' ? '' : l}`); await n.p.waitForSelector('html[data-ready]'); await audit(n.p, l + ' question', true);
+    const m = await n.p.evaluate(() => { const r = document.querySelector('#ask').getBoundingClientRect(), a = document.querySelector('#app').getBoundingClientRect(); return { high: r.height, end: r.bottom, gap: r.top - a.bottom }; });
+    if (m.high > 44 || Math.abs(m.end - 740) > 1 || Math.abs(m.gap) > 1) problems.push(`${l}: question ${JSON.stringify(m)}`);
+  }
+  await n.p.goto(URL0); await n.p.waitForSelector('html[data-ready]'); await axe(n.p, 'question'); await n.c.close();
 });
 
 const LANGS = readdirSync('src/i18n').map((f) => f.slice(0, -5));

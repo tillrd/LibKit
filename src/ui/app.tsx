@@ -181,10 +181,11 @@ function Settings() {
     <h3>{t('eraseTitle')}</h3><p>{t('eraseHint')}</p><EraseButton />
   </Page>;
 }
-/** public/theme.js reads the choice before a visit is counted. */
+/** Nobody is counted without a yes, so the switch is on until then. public/theme.js acts on the choice and hides the question. */
 function CountSwitch() {
-  const [off, setOff] = useState(local.get('nocount', false));
-  return <label class="check switch"><input type="checkbox" checked={off} onChange={(e) => { const v = e.currentTarget.checked; setOff(v); local.set('nocount', v); }} /><span>{t('noCount')}<small>{t('noCountHint')}</small></span></label>;
+  const [off, setOff] = useState(local.get('nocount', true));
+  useEffect(() => { const f = () => setOff(local.get('nocount', true)); window.addEventListener('visits', f); return () => window.removeEventListener('visits', f); }, []);
+  return <label class="check switch"><input type="checkbox" checked={off} onChange={(e) => { local.set('nocount', e.currentTarget.checked); window.dispatchEvent(new Event('visits')); }} /><span>{t('noCount')}<small>{t('noCountHint')}</small></span></label>;
 }
 /** In the settings and on the cookies page, which is open to people without a file too. */
 const EraseButton = () => <Btn kind="danger" onClick={() => confirm(t('eraseTitle'), t('eraseHint'), t('erase'), erase)}>{t('erase')}</Btn>;

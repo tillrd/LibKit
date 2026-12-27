@@ -169,7 +169,7 @@ node cli/libkit.mjs anonymous phone.jwlibrary -o anonymous.jwlibrary
 
 **Visits**
 
-- When hosted on Vercel, the site can count page views with Vercel Web Analytics and measure loading speed with Vercel Speed Insights, without cookies and without anything from your backup. Visitors can turn both off with one switch. Local builds contain neither.
+- When hosted on Vercel, the site can count page views with Vercel Web Analytics and measure loading speed with Vercel Speed Insights, without cookies and without anything from your backup. Both start only after a visitor allows it in the thin line at the bottom, and Global Privacy Control and Do Not Track count as a no. Local builds contain neither.
 
 You can check this yourself: load the app, turn off the internet, and open, edit and export a backup.
 
@@ -232,7 +232,7 @@ Import the repository. No settings are needed: `vercel.json` holds the security 
 
 The install and build commands in `vercel.json` remove one variable that Vercel sets and npm does not know, so that the build log has no warnings. `allowScripts` in `package.json` allows the install script of one exact esbuild version: after an esbuild update run `npm install-scripts approve esbuild`.
 
-To count visits, turn on Web Analytics once in the project's Analytics tab and deploy again. Only the production site counts, preview deployments and the page for wrong addresses do not. After the first deployment check that `/_vercel/insights/script.js` loads. If the Analytics tab shows another address for the script, change it in `pages/_document.tsx`, and also exclude it in `scripts/sw.js` like `/_vercel/`.
+To count visits, turn on Web Analytics once in the project's Analytics tab and deploy again. Only the production site counts, preview deployments and the page for wrong addresses do not. After the first deployment check that `/_vercel/insights/script.js` loads. If the Analytics tab shows another address for the script, change it in `public/theme.js`, and also exclude it in `scripts/sw.js` like `/_vercel/`.
 
 To measure speed, turn on Speed Insights in the project's Speed Insights tab and deploy again. The same rules apply, and its script is `/_vercel/speed-insights/script.js`. The package `@vercel/speed-insights` is not needed: its component runs in the Next.js client, and the built pages do not load that client.
 

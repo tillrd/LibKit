@@ -44,13 +44,36 @@
     if (want !== 'en') ask('lang/' + want);
     if (location.hash.slice(0, 2) !== '#/') ask('docs/' + want); // The long texts of the start page and the pages about the app
   })();
-  // Visit counting and speed measurement get the plain page address only, without the part after #, and nothing at all when the person has turned it off.
+  // Statistics start only after a yes. Until then nothing of Vercel is loaded or sent. pages/_document.tsx marks the production site with data-count.
+  // A privacy signal of the browser counts as a no, unless the person has said yes here.
+  function choice() {
+    var v = null;
+    try { v = localStorage.getItem('bs.nocount'); } catch (e) { return 'no'; }
+    if (v === 'false') return 'yes';
+    return v === 'true' || navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' ? 'no' : '';
+  }
+  // Both services get the plain page address only, without the part after ? or #, and nothing at all after a change of mind.
+  function plain(e) { return choice() === 'yes' ? { type: e.type, url: e.url.split(/[?#]/)[0] } : null; }
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-  function plain(e) {
-    try { if (localStorage.getItem('bs.nocount') === 'true') return null; } catch (x) {}
-    return { type: e.type, url: e.url.split(/[?#]/)[0] };
-  }
   window.va('beforeSend', plain);
   window.si('beforeSend', plain);
+  var started = false;
+  function visits() {
+    if (!d.hasAttribute('data-count')) return;
+    var c = choice();
+    // Set before the first paint, so the line at the bottom never pushes the page.
+    if (c) d.removeAttribute('data-ask'); else d.setAttribute('data-ask', '');
+    if (c !== 'yes' || started) return;
+    started = true;
+    ['insights', 'speed-insights'].forEach(function (name) { var e = document.createElement('script'); e.src = '/_vercel/' + name + '/script.js'; e.defer = true; document.head.appendChild(e); });
+  }
+  visits();
+  window.addEventListener('visits', visits);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('#ask button');
+    if (!b) return;
+    try { localStorage.setItem('bs.nocount', b.hasAttribute('data-yes') ? 'false' : 'true'); } catch (x) {}
+    window.dispatchEvent(new Event('visits'));
+  });
 })();

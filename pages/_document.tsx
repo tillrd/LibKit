@@ -21,11 +21,11 @@ export default class Doc extends Document<{ lang: string; missing: boolean; guid
     return { ...p, lang: path.filter((x) => !isDoc(x) && !isGuide(x))[0] || '', missing: ctx.pathname === '/404', guide: path.some(isGuide) };
   }
   render() {
-    const l = this.props.lang, missing = this.props.missing, plain = missing || this.props.guide;
+    const l = this.props.lang, t = JSON.parse(readFileSync(`src/i18n/${l || 'en'}.json`, 'utf8')), missing = this.props.missing, plain = missing || this.props.guide;
     // The development <Head> hides the page until the Next.js client starts, and these pages do not use that client.
     const dev = process.env.NODE_ENV === 'development', Top = dev ? 'head' : Head;
     return (
-      <Html lang={l || 'en'} dir={/^(ar|he|ur)/.test(l) ? 'rtl' : 'ltr'} data-page={l} data-plain={plain ? '' : undefined}>
+      <Html lang={l || 'en'} dir={/^(ar|he|ur)/.test(l) ? 'rtl' : 'ltr'} data-page={l} data-plain={plain ? '' : undefined} data-count={process.env.VERCEL_ENV === 'production' && !missing ? '' : undefined}>
         <Top>
           {dev ? this.props.head : null}
           <meta name="theme-color" content="#f6f7f9" />
@@ -42,13 +42,13 @@ export default class Doc extends Document<{ lang: string; missing: boolean; guid
         </Top>
         <body>
           <Main />
+          {/* The question about statistics. public/theme.js shows it on the production site and loads the scripts of Vercel only after a yes.
+              They are plain scripts, because the components of @vercel/analytics and @vercel/speed-insights need the Next.js client, which these pages do not load. */}
+          {missing ? null : <section id="ask" aria-labelledby="ask-text"><a id="ask-text" href={(l && l !== 'en' ? '/' + l : '') + '/privacy'} data-doc="privacy" data-t="askCount">{t.askCount}</a><button type="button" data-t="refuse">{t.refuse}</button><button type="button" data-yes="" data-t="allow">{t.allow}</button></section>}
           <div id="print" />
           {/* The page for wrong addresses is plain text with a link: no editor, and wrong addresses are not counted. The guides need no editor either. */}
           {plain ? null : <script defer src="/engine/app.js" />}
           {dev ? <script dangerouslySetInnerHTML={{ __html: reload() }} /> : null}
-          {process.env.VERCEL_ENV === 'production' && !missing ? <script defer src="/_vercel/insights/script.js" /> : null}
-          {/* Speed Insights as a plain script: the component of @vercel/speed-insights needs the Next.js client, which these pages do not load. */}
-          {process.env.VERCEL_ENV === 'production' && !missing ? <script defer src="/_vercel/speed-insights/script.js" /> : null}
         </body>
       </Html>
     );

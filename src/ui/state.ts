@@ -87,6 +87,8 @@ export async function setLang(l: string, save = true, after = 0) {
     document.title = t('app');
     if (save) local.set('lang', l);
     set(docs ? { lang: l, docs } : { lang: l });
+    // The question about statistics is outside the app, see pages/_document.tsx
+    document.querySelectorAll('#ask [data-t]').forEach((e) => { e.textContent = t(e.getAttribute('data-t')!); if (e.tagName === 'A') e.setAttribute('href', url('privacy')); });
     if (save && isDoc(here())) history.replaceState(history.state, '', url(here()) + location.hash);
   };
   if (me !== asked) return;
