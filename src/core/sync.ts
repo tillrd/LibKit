@@ -93,9 +93,29 @@ export function filterItems(items: Item[], f: ItemFilter): Item[] {
 
 export interface TakeResult { added: number; updated: number; removed: number; skipped: number }
 
-export function take(here: Backup, ops: Ops, other: Backup, items: Item[], policy: Policy, own: { [i: number]: Policy } = {}, label = 'merge'): TakeResult {
+/** What a joint merge wants to know about each file. */
+export interface TakeLog { notes: number[] }
+
+/** Added notes that say the same at the same place as another note go into it, with their tags. Such twins come from notes that were made or imported on each device. */
+export function joinTwins(db: Db, ops: Ops, added: number[]): number {
+  if (!added.length) return 0;
+  const fresh = new Set(added), first = new Map<string, Row>(), gone: number[] = [];
+  for (const r of db.all("SELECT NoteId id,ifnull(Title,'') t,ifnull(Content,'') c,LocationId l,BlockType k,BlockIdentifier b,UserMarkId um FROM main.Note ORDER BY NoteId")) {
+    if (!(r.t + r.c).trim()) continue;
+    const key = [r.l, r.k, r.b, r.t.length, r.t, r.c].join('|'), twin = first.get(key);
+    if (!twin) { first.set(key, r); continue; }
+    if (!fresh.has(r.id)) continue;
+    for (const t of db.col('SELECT TagId FROM main.TagMap WHERE NoteId=? ORDER BY TagId', [r.id])) ops.tagOn(t, 'NoteId', twin.id);
+    if (twin.um == null && r.um != null) { twin.um = r.um; db.run('UPDATE main.Note SET UserMarkId=? WHERE NoteId=?', [r.um, twin.id]); }
+    gone.push(r.id);
+  }
+  return gone.length ? ops.notesDelete({ ids: gone }) : 0;
+}
+
+export function take(here: Backup, ops: Ops, other: Backup, items: Item[], policy: Policy, own: { [i: number]: Policy } = {}, label = 'merge', log?: TakeLog): TakeResult {
   const db = here.db, res: TakeResult = { added: 0, updated: 0, removed: 0, skipped: 0 };
   if (!items.length) return res;
+  const added: number[] = [];
   return db.attached(other.db, () => db.tx(label, () => {
     const cols = (t: string) => { const o = db.columns(t, 'src'); return db.columns(t).filter((c) => o.indexOf(c) >= 0); };
     const cache: { [t: string]: string[] } = {};
@@ -203,7 +223,11 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
         if (mine && p !== 'both') {
           db.run('UPDATE main.Note SET Title=?,Content=?,LastModified=?,Created=?,LocationId=?,UserMarkId=?,BlockType=?,BlockIdentifier=? WHERE NoteId=?', [r.Title, r.Content, r.LastModified, r.Created, set.LocationId, um == null && p !== 'restore' ? mine.um : um, r.BlockType, r.BlockIdentifier, mine.id]);
           tags(x.b!, mine.id, p === 'restore'); res.updated++;
-        } else { if (mine) set.Guid = uuid(); tags(x.b!, copy('Note', r, set, 'NoteId'), false); res.added++; }
+        } else {
+          if (mine) set.Guid = uuid();
+          const id = copy('Note', r, set, 'NoteId'); tags(x.b!, id, false); res.added++;
+          if (!mine && p !== 'restore') added.push(id);
+        }
         continue;
       }
       if (x.kind === 'field') {
@@ -240,6 +264,7 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
       }
       ops.tagOn(ops.tagId(2, x.there!), 'PlaylistItemId', id); res.added++;
     }
+    if (log) added.forEach((n) => { log.notes.push(n); }); else { const n = joinTwins(db, ops, added); res.added -= n; res.skipped += n; }
     if (label === 'merge' && policy !== 'restore') db.run('UPDATE main.LastModified SET LastModified=?', [nowIso()]);
     return res;
   }));

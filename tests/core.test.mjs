@@ -322,3 +322,20 @@ test('joint merge: an item that stands in a playlist twice comes over twice', as
   await addAll(s, [file]); await s.call('mergeAll'); assert.deepEqual(s.b.db.col(q), db.col(q)); assert.equal(s.b.db.col(q).length, 3);
   await s.call('mergeAll'); assert.equal(s.b.db.col(q).length, 3); await reopen(await s.call('save'));
 });
+
+test('joint merge: the same note made on each device is there once, with the tags of both', async () => {
+  const saved = await (await open()).call('save'), d = await reopen(saved), s = await reopen(saved), n = s.q.counts().notes, start = dump(s);
+  d.b.db.raw.exec("UPDATE Note SET Guid='X'||Guid"); const id = (await ids(d))[0]; await d.call('notesTag', { ids: [id], create: 'Only there' });
+  await addAll(s, [await d.call('save')]); const r = await s.call('mergeAll');
+  assert.equal(s.q.counts().notes, n); assert.equal(r.skipped >= n, true); assert.equal(s.b.db.val("SELECT count(*) FROM TagMap JOIN Tag USING(TagId) WHERE Name='Only there'"), 1);
+  assert.equal((await s.call('check')).checks.some((c) => c.id === 'dupNotes'), false); await s.call('mergeUndo'); assert.equal(dump(s), start);
+  // The comparison of one file follows the same rule.
+  const o = (await s.call('others')).list[0].id; await s.call('take', { id: o, policy: 'newest', filter: {} }); assert.equal(s.q.counts().notes, n); await reopen(await s.call('save'));
+});
+
+test('joint merge: a twin keeps its text when the other note gets a newer one', async () => {
+  const saved = await (await open()).call('save'), s = await reopen(saved), id = (await ids(s))[0], g = s.b.db.val('SELECT Guid FROM Note WHERE NoteId=?', [id]), n = s.q.counts().notes;
+  const a = await reopen(saved); a.b.db.run("UPDATE Note SET Guid='TWIN' WHERE NoteId=?", [id]); const b = await reopen(saved); b.b.db.run("UPDATE Note SET Content='newer',LastModified='2050-01-01T00:00:00Z' WHERE NoteId=?", [id]);
+  await addAll(s, [await a.call('save'), await b.call('save')]); await s.call('mergeAll');
+  assert.equal(s.q.counts().notes, n + 1); assert.equal(s.b.db.val('SELECT Content FROM Note WHERE Guid=?', [g]), 'newer'); assert.notEqual(s.b.db.val("SELECT Content FROM Note WHERE Guid='TWIN'"), 'newer');
+});

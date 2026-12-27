@@ -6,7 +6,7 @@ import type { Db, Row } from './db';
 import { Ops, type Replace } from './ops';
 import { Query, type Filter, type Kind, type Sel } from './query';
 import { Repair, similar } from './repair';
-import { compare, filterItems, take, type Item, type ItemFilter, type Policy } from './sync';
+import { compare, filterItems, joinTwins, take, type TakeLog, type Item, type ItemFilter, type Policy } from './sync';
 import { exportData, importNotes, parseNotes, type ExportArgs, type NewNote } from './convert';
 import { anonymous, isLocked, lock, unlock } from './secret';
 import { share, sharedTags } from './share';
@@ -180,14 +180,17 @@ export class Studio {
     const by: { [k: string]: Clash } = Object.create(null), from = (n: string, x: Backup) => x.device || n;
     // Newest first: what has no date is taken from the most recent backup.
     const list = this.others.slice().sort((x, y) => y.b.date - x.b.date);
+    const fresh: number[] = [];
     db.group('merge', r.id, () => {
       for (const o of list) {
         const items = this.items(o).filter((x) => x.state !== 'here');
         let again = 0; // an item that two backups update is counted once
         for (const x of items) if (x.state === 'diff' && (x.kind === 'note' || x.kind === 'field') && this.clash(by, x, o.b.db, from(b.fileName, b), from(o.name, o.b))) again++;
-        const t = take(b, this.ops, o.b, items, 'newest');
+        const log: TakeLog = { notes: fresh }, t = take(b, this.ops, o.b, items, 'newest', {}, 'merge', log);
         r.added += t.added; r.updated += t.updated - again; r.skipped += t.skipped; r.files++;
       }
+      // Only after the last file: a note may still get a newer text, and then it is no twin.
+      const n = db.tx('merge', () => joinTwins(db, this.ops, fresh)); r.added -= n; r.skipped += n;
     });
     r.clashes = Object.keys(by).map((k) => by[k]).filter((c) => c.versions.length > 1);
     r.edits = db.after(r.id) >= 0;
