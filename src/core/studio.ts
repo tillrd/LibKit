@@ -21,10 +21,12 @@ export type Step =
   | { type: 'repair' } | { type: 'replace'; find: string; with: string } | { type: 'renameTag'; from: string; to: string }
   | { type: 'deleteTag'; name: string } | { type: 'recolor'; from: number; to: number } | { type: 'tagWhere'; text: string; tag: string } | { type: 'deleteEmpty' };
 /** A text that differed between backups. The first version is the one the merge kept. */
-interface Version { title: string; text: string; date: string; from: string }
+interface Version { title: string; text: string; date: string; from: string; file: string }
 interface Clash { kind: 'notes' | 'fields'; id: number; versions: Version[]; won?: boolean }
 interface Report { id: number; added: number; updated: number; skipped: number; files: number; clashes: Clash[]; edits: boolean }
 interface Pick { filter?: ItemFilter; pick?: number[]; except?: number[] }
+
+interface Source { from: string; file: string; date: number }
 
 const OPS = ['noteSave', 'noteCreate', 'notesDelete', 'notesTag', 'notesColor', 'notesMerge', 'replacePreview', 'replace', 'marksColor', 'marksDelete', 'bookmarkSave', 'bookmarksDelete', 'fieldSave', 'fieldsDelete',
   'tagCreate', 'tagRename', 'tagsMerge', 'tagsDelete', 'playlist', 'itemSave', 'itemMove', 'itemDelete', 'itemAdd', 'itemMedia', 'translate', 'sql'];
@@ -177,15 +179,15 @@ export class Studio {
   /** Brings everything from all added backups into the main one as a single undo step. */
   do_mergeAll() {
     const b = this.cur, db = b.db, r: Report = { id: this.nextId++, added: 0, updated: 0, skipped: 0, files: 0, clashes: [], edits: false };
-    const by: { [k: string]: Clash } = Object.create(null), from = (n: string, x: Backup) => x.device || n;
+    const by: { [k: string]: Clash } = Object.create(null), from = (n: string, x: Backup) => ({ from: x.device || n, file: n, date: x.made });
     // Newest first: what has no date is taken from the most recent backup.
     const list = this.others.slice().sort((x, y) => y.b.date - x.b.date);
-    const fresh: number[] = [];
+    const fresh: number[] = [], main = from(b.fileName, b);
     db.group('merge', r.id, () => {
       for (const o of list) {
         const items = this.items(o).filter((x) => x.state !== 'here');
         let again = 0; // an item that two backups update is counted once
-        for (const x of items) if (x.state === 'diff' && (x.kind === 'note' || x.kind === 'field') && this.clash(by, x, o.b.db, from(b.fileName, b), from(o.name, o.b))) again++;
+        for (const x of items) if (x.state === 'diff' && (x.kind === 'note' || x.kind === 'field') && this.clash(by, x, o.b.db, main, from(o.name, o.b))) again++;
         const log: TakeLog = { notes: fresh }, t = take(b, this.ops, o.b, items, 'newest', {}, 'merge', log);
         r.added += t.added; r.updated += t.updated - again; r.skipped += t.skipped; r.files++;
       }
@@ -198,11 +200,11 @@ export class Studio {
     return this.do_mergeReport({ limit: 1 });
   }
   /** Notes the texts of an item before the merge picks one of them. */
-  private clash(by: { [k: string]: Clash }, x: Item, other: Db, here: string, there: string): boolean {
+  private clash(by: { [k: string]: Clash }, x: Item, other: Db, here: Source, there: Source): boolean {
     const note = x.kind === 'note';
-    const read = (db: Db, id: number, name: string): Version => {
+    const read = (db: Db, id: number, s: Source): Version => {
       const v = db.one(note ? "SELECT ifnull(Title,'') title,ifnull(Content,'') text,LastModified date FROM Note WHERE NoteId=?" : "SELECT '' title,Value text,'' date FROM InputField WHERE rowid=?", [id])!;
-      return { title: v.title, text: v.text, date: v.date, from: name };
+      return { title: v.title, text: v.text, date: v.date, from: s.from, file: s.file };
     };
     const blank = (v: Version) => !(v.title + v.text).trim(), same = (v: Version, w: Version) => v.title === w.title && v.text === w.text;
     const k = x.kind + x.a, mine = read(this.cur.db, x.a!, here), his = read(other, x.b!, there), old = by[k];

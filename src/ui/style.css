@@ -316,6 +316,7 @@ audio.preview { width: 100%; }
 .version.on { border-color: var(--ink); }
 .version .pre { overflow-wrap: anywhere; margin: 6px 0 12px; }
 .clash h3 { margin-top: 0; }
+.version .muted, .who { overflow-wrap: anywhere; }
 .note { padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); font-size: .9375rem; }
 .steps { padding-inline-start: 22px; }
 .steps li { padding: 4px 0; }

@@ -160,7 +160,7 @@ function Bars({ title, rows }: { title: string; rows: { name: string; n: number;
 
 // Differences: shared by merging, history and the review of own changes
 const KINDS = ['note', 'mark', 'bookmark', 'field', 'tag', 'playlist'];
-function Diff({ op, base, own, foot }: { op: string; base: any; own?: boolean; foot: (sel: { filter: any; pick?: number[]; except?: number[] }, count: number, clear: () => void) => any }) {
+function Diff({ op, base, own, foot, names }: { /** Whose backups are compared: the open one and the other. */ names?: [string, string]; op: string; base: any; own?: boolean; foot: (sel: { filter: any; pick?: number[]; except?: number[] }, count: number, clear: () => void) => any }) {
   const [state, setState] = useState(own ? '' : 'there'), [kind, setKind] = useState(''), [q, setQ] = useState(''), dq = useDebounced(q, 200), [total, setTotal] = useState(0), [p, setP] = useState<Picked>({ all: !own, ids: {} });
   const filter: any = {}; if (state) filter.state = state; if (kind) filter.kind = kind; if (dq) filter.q = dq;
   const args = { ...base, filter }, [sum] = useCall<any>(op, { ...base, filter: {}, limit: 1 });
@@ -168,7 +168,7 @@ function Diff({ op, base, own, foot }: { op: string; base: any; own?: boolean; f
   const count = pickedCount(p, total), ids = Object.keys(p.ids).map(Number), isOn = (i: number) => (p.all ? !p.ids[i] : !!p.ids[i]);
   const flip = (i: number) => { const n = { ...p.ids }; if (n[i]) delete n[i]; else n[i] = true; setP({ all: p.all, ids: n }); };
   const word = (s: string) => t((own ? 'own_' : 'diff_') + s);
-  const show = (r: any) => open(() => <Dialog wide title={t(r.kind)}>{r.loc && <PlaceLine r={r.loc} />}<div class="cols sides">{(r.state !== 'there' || own) && r.state !== 'there' && <Side title={t(own ? 'now' : 'inThis')} r={r} text={r.here} color={r.color} />}{r.state !== 'here' && <Side title={t(own ? 'before' : 'inOther')} r={r} text={r.there} color={r.state === 'diff' ? r.colorThere : r.color} />}</div></Dialog>);
+  const show = (r: any) => open(() => <Dialog wide title={t(r.kind)}>{r.loc && <PlaceLine r={r.loc} />}<div class="cols sides">{(r.state !== 'there' || own) && r.state !== 'there' && <Side title={t(own ? 'now' : 'inThis')} name={names && names[0]} r={r} text={r.here} color={r.color} />}{r.state !== 'here' && <Side title={t(own ? 'before' : 'inOther')} name={names && names[1]} r={r} text={r.there} color={r.state === 'diff' ? r.colorThere : r.color} />}</div></Dialog>);
   if (sum && !sum.all) return <Empty text={t(own ? 'noChanges' : 'sameContent')} />;
   return <>
     <div class="bar wrap"><div class="seg" role="group" aria-label={t('show')}>{(own ? ['', 'here', 'diff', 'there'] : ['there', 'diff', 'here', '']).map((s) => <button type="button" key={s} aria-pressed={state === s} onClick={() => setState(s)}>{s ? word(s) : t('everything')}{sum && <small> {num(s ? sum.states[s] : sum.all)}</small>}</button>)}</div>
@@ -180,7 +180,7 @@ function Diff({ op, base, own, foot }: { op: string; base: any; own?: boolean; f
     <div class="foot">{foot(p.all ? { filter, except: ids } : { filter, pick: ids }, count, () => setP(none))}</div>
   </>;
 }
-const Side = ({ title, r, text, color }: { title: string; r: any; text?: string; color?: number }) => <section><h3>{title}</h3>{color != null && <p><Dot c={color} /> {colorName(color)}</p>}{r.title && <p dir="auto"><b>{r.title}</b></p>}<p dir="auto" class="pre">{text || '—'}</p></section>;
+const Side = ({ title, name, r, text, color }: { name?: string; title: string; r: any; text?: string; color?: number }) => <section><h3>{title}</h3>{name && <p class="muted who" dir="auto">{name}</p>}{color != null && <p><Dot c={color} /> {colorName(color)}</p>}{r.title && <p dir="auto"><b>{r.title}</b></p>}<p dir="auto" class="pre">{text || '—'}</p></section>;
 
 export function Changes() {
   return <div class="full-page"><Back /><h1>{t('changes')}</h1><p class="intro">{t('changesIntro')}</p><Diff own op="changes" base={{}} foot={(sel, n, clear) => <Btn kind="main" icon="undo" disabled={!n} onClick={async () => { await act('revert', sel, t('reverted', { n })); clear(); }}>{t('revert')}{n ? ` (${num(n)})` : ''}</Btn>} /></div>;
@@ -241,7 +241,7 @@ export function Merge({ id }: { id?: number }) {
   const cur = id && x && x.list.filter((o: any) => o.id === id)[0];
   if (cur) {
     const apply = (sel: any, n: number) => open(() => <Policy n={n} start={policy} run={async (p) => { setPolicy(p); await act('take', { id, policy: p, ...sel }, (r) => t('mergeResult', { added: r.added, updated: r.updated, skipped: r.skipped })); }} />);
-    return <div class="full-page"><Back /><h1 dir="auto">{cur.name}</h1><p class="intro">{t('mergeIntro2')}</p><Diff key={id} op="compare" base={{ id }} foot={(sel, n) => <Btn kind="main" icon="merge" disabled={!n} onClick={() => apply(sel, n)}>{t('bringIn')}{n ? ` (${num(n)})` : ''}</Btn>} /></div>;
+    return <div class="full-page"><Back /><h1 dir="auto">{cur.name}</h1><p class="intro">{t('mergeIntro2')}</p><Diff key={id} op="compare" base={{ id }} names={[x.current, cur].map((o: any) => who({ from: o.device, file: o.name, date: o.made })) as [string, string]} foot={(sel, n) => <Btn kind="main" icon="merge" disabled={!n} onClick={() => apply(sel, n)}>{t('bringIn')}{n ? ` (${num(n)})` : ''}</Btn>} /></div>;
   }
   if (rep && !list && !id) return <Merged more={() => setList(true)} />;
   const run = async () => { setBusy(true); await act('mergeAll', {}); setBusy(false); setList(false); };
@@ -263,6 +263,9 @@ export function Merge({ id }: { id?: number }) {
 }
 
 /** What the joint merge did, the texts that differed and the way back. */
+/** Device, file and day of a backup: two phones can have the same name. */
+const who = (v: { from: string; file: string; date?: any }) => [v.from, v.file !== v.from && v.file, v.date && date(v.date)].filter(Boolean).join(' · ');
+
 function Merged({ more }: { more: () => void }) {
   const [n, setN] = useState(30), [r] = useCall<any>('mergeReport', { limit: n }), top = useRef<HTMLParagraphElement>(null);
   useEffect(() => { if (r && top.current && document.activeElement === document.body) top.current.focus(); }, [!!r]);
@@ -277,7 +280,7 @@ function Merged({ more }: { more: () => void }) {
     <div class="bar wrap"><Btn kind="main" onClick={() => open(() => <SaveDialog />)}>{t('export')}</Btn><Btn icon="undo" onClick={() => (r.after ? confirm(t('undoMerge'), t('undoMergeWarn', { n: r.after }), t('undoMerge'), back) : back())}>{t('undoMerge')}</Btn><Btn kind="ghost" onClick={more}>{t('addBackups')}</Btn></div>
     {r.clashes > 0 && <><h2>{t('clashTitle', { n: r.clashes })}</h2><p class="muted">{t('clashHint')}</p>
       {r.rows.map((c: any) => <section class="panel clash" key={c.kind + c.id}><h3>{t(c.kind === 'notes' ? 'note' : 'field')}</h3><PlaceLine r={c} /><div class="cols sides">{c.versions.map((v: any, i: number) => <div key={i} class={'version' + (v.on ? ' on' : '')}>
-        <p class="muted">{v.on && <span class="state">{t('kept')}</span>}<span dir="auto">{[v.from, date(v.date, true)].filter(Boolean).join(' · ')}</span></p>{v.title && <p dir="auto"><b>{v.title}</b></p>}<p dir="auto" class="pre">{text(c, v) || (v.title ? '' : t('emptyNote'))}</p>{!v.on && <Btn onClick={() => take(c, v)}>{t('useVersion')}</Btn>}</div>)}</div></section>)}
+        <p class="muted">{v.on && <span class="state">{t('kept')}</span>}<span dir="auto">{[who({ from: v.from, file: v.file }), date(v.date, true)].filter(Boolean).join(' · ')}</span></p>{v.title && <p dir="auto"><b>{v.title}</b></p>}<p dir="auto" class="pre">{text(c, v) || (v.title ? '' : t('emptyNote'))}</p>{!v.on && <Btn onClick={() => take(c, v)}>{t('useVersion')}</Btn>}</div>)}</div></section>)}
       {r.clashes > n && <Btn onClick={() => setN(n + 30)}>{t('showMore')}</Btn>}</>}
   </Page>;
 }
