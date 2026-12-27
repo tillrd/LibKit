@@ -90,7 +90,7 @@ export class Studio {
   do_close() { if (this.b) this.b.db.close(); this.b = null; this.others.forEach((o) => o.b.db.close()); this.others = []; this.own = null; this.base = 0; this.kept = -1; this.incoming = []; this.report = null; this.secret = false; }
   do_info() {
     const b = this.cur;
-    return { name: b.fileName, part: b.part, device: b.device, date: b.date, schema: b.schema, size: b.source ? b.source.size : 0, counts: this.q.counts() };
+    return { name: b.fileName, part: b.part, old: b.old, device: b.device, date: b.date, schema: b.schema, size: b.source ? b.source.size : 0, counts: this.q.counts() };
   }
   do_page(a: { kind: Kind; filter: Filter; offset: number; limit: number }) { return this.q.page(a.kind, a.filter || {}, a.offset || 0, a.limit || 100); }
   do_ids(a: { kind: Kind } & Sel) { return this.q.resolve(a.kind, a); }
@@ -153,7 +153,7 @@ export class Studio {
       // The same database was added twice. An edited copy is no longer the same as its file.
       const e = steps ? null : b.baseDb, k = e ? e.crc + '|' + e.size : '', same = (k && seen[k]) || '';
       if (k && !same && !steps) seen[k] = name;
-      return { id, name, same, lost, part: b.part, device: b.device, date: b.date, made: b.made, schema: b.schema, size: b.source ? b.source.size : 0, counts: new Query(b).counts() };
+      return { id, name, same, lost, part: b.part, old: b.old, device: b.device, date: b.date, made: b.made, schema: b.schema, size: b.source ? b.source.size : 0, counts: new Query(b).counts() };
     };
     const current = one(0, this.cur, this.cur.fileName, now.steps, now.lost);
     return { current, drafts: !this.secret, list: this.others.map((o) => one(o.id, o.b, o.name, this.steps(o), this.lost(o))).sort((x, y) => y.date - x.date) };
@@ -164,7 +164,7 @@ export class Studio {
     if (!a.id && now.steps) throw fail('mainEdited');
     let o: Other | undefined;
     if (a.id) o = this.other(a.id);
-    else for (const x of this.others) { const y = o ? o.b : was; if (x.b.part !== y.part ? y.part : x.b.schema > y.schema || (x.b.schema === y.schema && x.b.date > y.date)) o = x; }
+    else for (const x of this.others) { const y = o ? o.b : was; if (x.b.part !== y.part ? y.part : x.b.format > y.format || (x.b.format === y.format && x.b.date > y.date)) o = x; }
     if (o) {
       const b = o.b;
       b.db.track(); b.db.rev = Math.max(b.db.rev, was.db.rev) + 1;

@@ -2,6 +2,7 @@
 import type { SqlJsStatic } from 'sql.js';
 import { Db } from './db';
 import { entryBytes, makeEntry, readZip, RESERVED, safeName, writeZip, type Entry } from './zip';
+import { known, upgrade, type Old } from './upgrade';
 import { nowIso, sha256, text, time, utf8, type Bytes } from './bytes';
 
 export const fail = (code: string, info = ''): Error => Object.assign(new Error(info ? `${code}: ${info}` : code), { code, info });
@@ -16,6 +17,8 @@ export interface Manifest {
 export const SHARED = 'LibKit notes';
 
 export const MIN_SCHEMA = 13, MAX_SCHEMA = 16;
+/** The oldest format that can be brought to a newer one, and the one it becomes. */
+const OLD_SCHEMA = 5, NEW_SCHEMA = 14;
 const NEED = ['BlockRange', 'Bookmark', 'InputField', 'Location', 'Note', 'Tag', 'TagMap', 'UserMark'];
 
 /** The two kinds of triggers JW Library makes: one keeps the change date, the other protects it. */
@@ -39,6 +42,9 @@ export class Backup {
   extra: string[] = [];
   dropped: { [name: string]: boolean } = Object.create(null);
 
+  /** Set when the file came in an old format and was brought to a newer one. */
+  old: Old | null = null;
+
   constructor(public db: Db, public manifest: Manifest, public fileName: string, public source: Blob | null, public baseDb: Entry | null) {}
 
   static async open(SQL: SqlJsStatic, file: Blob, fileName: string, track = true, replaceDb?: Bytes): Promise<Backup> {
@@ -54,8 +60,23 @@ export class Backup {
     const dbe = byName(dbName) || entries.filter((e) => /\.db$/i.test(e.name))[0];
     if (!dbe || !manifest.userDataBackup) throw fail('notBackup');
     if (entries.some((e) => e !== mf && e !== dbe && (RESERVED.test(e.name) || e.name.toLowerCase() === dbName.toLowerCase()))) throw fail('damagedZip');
-    const bytes = replaceDb || (await entryBytes(dbe));
-    if (text(bytes.subarray(0, 15)) !== 'SQLite format 3') throw fail('badDatabase');
+    let first = await entryBytes(dbe), base = dbe, old: Old | null = null;
+    const sqlite = (d: Bytes) => { if (d.length < 100 || text(d.subarray(0, 15)) !== 'SQLite format 3') throw fail('badDatabase'); };
+    sqlite(first);
+    // The version is a number in the header, so a usual file is not opened twice for it.
+    const v = new DataView(first.buffer, first.byteOffset).getInt32(60);
+    if (v < MIN_SCHEMA) {
+      let was: Db | null = null;
+      try {
+        was = new Db(SQL, first, false);
+        if (v < OLD_SCHEMA || !known(was)) throw fail('oldSchema', String(v));
+        const up = await upgrade(SQL, was, entries, v);
+        first = up.bytes; old = up.old; base = makeEntry(dbName, first);
+        manifest.userDataBackup = { ...manifest.userDataBackup, schemaVersion: NEW_SCHEMA };
+      } catch (e) { throw (e as any).code ? e : fail('badDatabase', String(e)); } finally { if (was) was.close(); }
+    }
+    const bytes = replaceDb || first;
+    sqlite(bytes);
     let db: Db;
     try { db = new Db(SQL, bytes, track); } catch (e) { throw fail('badDatabase', String(e)); }
     try {
@@ -68,7 +89,8 @@ export class Backup {
       disarm(db);
       if (have.indexOf('IndependentMedia') >= 0 && !db.col('SELECT FilePath FROM IndependentMedia').every(safeName)) throw fail('badDatabase', 'FilePath');
     } catch (e) { db.close(); throw (e as any).code ? e : fail('badDatabase', String(e)); }
-    const b = new Backup(db, manifest, fileName, file, dbe);
+    const b = new Backup(db, manifest, fileName, file, base);
+    b.old = old;
     const used: { [n: string]: boolean } = Object.create(null);
     if (b.hasPlaylists()) for (const p of db.col('SELECT FilePath FROM IndependentMedia')) used[p] = true;
     for (const e of entries) {
@@ -82,6 +104,8 @@ export class Backup {
   hasPlaylists() { return this.db.tables().indexOf('IndependentMedia') >= 0; }
   get dbName(): string { return (this.manifest.userDataBackup && this.manifest.userDataBackup.databaseName) || 'userData.db'; }
   get schema(): number { return this.db.val('PRAGMA main.user_version'); }
+  /** The format of the file, before any upgrade. */
+  get format(): number { return this.old ? this.old.from : this.schema; }
   get device(): string { return (this.manifest.userDataBackup && this.manifest.userDataBackup.deviceName) || ''; }
   /** Only notes that someone shared, not a whole backup. */
   get part(): boolean { return this.device === SHARED; }
