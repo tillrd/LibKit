@@ -8,7 +8,7 @@ export const isGuide = (name: string) => GUIDES.indexOf(name) >= 0;
 /** Changes together with the text of the privacy, terms and cookies pages. */
 export const UPDATED = '2026-12-27';
 const DATED = ['privacy', 'terms', 'cookies'];
-const OUT: { [k: string]: string } = { github: 'https://github.com/tillrd/LibKit', license: 'https://www.gnu.org/licenses/gpl-3.0.html', vercel: 'https://vercel.com/legal/privacy-policy', analytics: 'https://vercel.com/docs/analytics/privacy-policy' };
+const OUT: { [k: string]: string } = { github: 'https://github.com/tillrd', license: 'https://www.gnu.org/licenses/gpl-3.0.html', vercel: 'https://vercel.com/legal/privacy-policy', analytics: 'https://vercel.com/docs/analytics/privacy-policy' };
 
 /** Lines starting with "- " and "1. " make lists. Inside a line: **bold**, [link](target) and {name of a button}. The target "mail" makes the button that shows the address (mail.tsx). */
 export interface Part { id: string; h: string; c: string[]; qa?: [string, string[]][]; rows?: string[][]; add?: string }

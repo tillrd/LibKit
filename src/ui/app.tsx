@@ -91,10 +91,10 @@ function Welcome() {
   </div><Footer /></div></>;
 }
 /** The author's name is a link, so the sentence around it is split. A new tab keeps an open file safe. */
-function By() { const [a, b] = t('madeBy', { name: '\n' }).split('\n'); return <>{a}<a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" dir="ltr" {...({ translate: 'no' } as any)}>@tillrd</a>{b}</>; }
+function By() { const [a, b] = t('madeBy', { name: '\n' }).split('\n'); return <>{a}<a href="https://github.com/tillrd" target="_blank" rel="noopener noreferrer" dir="ltr" {...({ translate: 'no' } as any)}>@tillrd</a>{b}</>; }
 // pages/[[...path]].tsx holds the same footer as plain HTML.
 const Footer = () => <footer class="site"><div class="in">
-  <div class="line"><b {...({ translate: 'no' } as any)}>{t('app')}</b><nav aria-label={t('app')}><ul>{DOCS.map((k) => <li key={k}><a {...to(k)}>{t(k)}</a></li>)}</ul></nav></div>
+  <div class="line"><b {...({ translate: 'no' } as any)}>{t('app')}</b><nav aria-label={t('app')}><ul>{DOCS.map((k) => <li key={k}><a {...to(k)}>{t(k)}</a></li>)}<li><a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" {...({ translate: 'no' } as any)}>GitHub</a></li></ul></nav></div>
   <div class="line end"><p>{t('unofficial')}</p><p class="by"><By /></p></div></div></footer>;
 
 const NavLink = ({ k, icon, n }: { k: string; icon: string; n?: number }) => { const s = useStore(), on = (s.route[0] || 'notes') === k; return <a {...to(k)} aria-current={on ? 'page' : undefined} class={on ? 'on' : ''}><Icon n={icon} /><span>{t(k)}</span>{n !== undefined && <small>{num(n)}</small>}</a>; };

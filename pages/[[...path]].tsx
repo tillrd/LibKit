@@ -69,8 +69,8 @@ export default function Start({ t, codes: all, lang, name, docs, site, guide }: 
             <Intro docs={docs} lang={lang} say={say} url={url} />
           </div>
             <footer className="site"><div className="in">
-              <div className="line"><b translate="no">{t.app}</b><nav aria-label={t.app}><ul>{DOCS.map((d) => <li key={d}><a href={at(lang, d)}>{t[d]}</a></li>)}</ul></nav></div>
-              <div className="line end"><p>{t.unofficial}</p><p className="by">{before}<a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" dir="ltr" translate="no">@tillrd</a>{after}</p></div></div></footer>
+              <div className="line"><b translate="no">{t.app}</b><nav aria-label={t.app}><ul>{DOCS.map((d) => <li key={d}><a href={at(lang, d)}>{t[d]}</a></li>)}<li><a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" translate="no">GitHub</a></li></ul></nav></div>
+              <div className="line end"><p>{t.unofficial}</p><p className="by">{before}<a href="https://github.com/tillrd" target="_blank" rel="noopener noreferrer" dir="ltr" translate="no">@tillrd</a>{after}</p></div></div></footer>
           </div>}</main>
         </div>
       </div>
