@@ -8,7 +8,7 @@
 Your file is processed on your device and is never uploaded.
 
 [![License: GPL v3 or later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
-![Node.js 24](https://img.shields.io/badge/node-24-339933.svg)
+![Node.js 26](https://img.shields.io/badge/node-26-339933.svg)
 ![41 languages](https://img.shields.io/badge/languages-41-8a63d2.svg)
 
 [Features](#features) · [Quick start](#quick-start) · [Guides](#guides) · [Command line](#command-line) · [Privacy](#privacy-and-security) · [Development](#development)
@@ -226,7 +226,7 @@ flowchart LR
 
 ### Hosting on Vercel
 
-Import the repository. No settings are needed: `vercel.json` holds the security and cache headers, `engines` in `package.json` picks Node.js 24, and Vercel serves the static files from the location nearest to the visitor.
+Import the repository. No settings are needed: `vercel.json` holds the security and cache headers, `engines` in `package.json` picks Node.js 26, and Vercel serves the static files from the location nearest to the visitor.
 
 `vercel.json` publishes the folder `out` as a plain static site. With the Next.js preset Vercel takes the files right after `next build` and misses those that `scripts/finish.mjs` writes later: `sw.js`, `robots.txt`, `sitemap.xml`, `llms.txt` and the license texts.
 
