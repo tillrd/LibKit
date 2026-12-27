@@ -228,6 +228,8 @@ flowchart LR
 
 Import the repository. No settings are needed: `vercel.json` holds the security and cache headers, `engines` in `package.json` picks Node.js 24, and Vercel serves the static files from the location nearest to the visitor.
 
+`vercel.json` publishes the folder `out` as a plain static site. With the Next.js preset Vercel takes the files right after `next build` and misses those that `scripts/finish.mjs` writes later: `sw.js`, `robots.txt`, `sitemap.xml`, `llms.txt` and the license texts.
+
 The install and build commands in `vercel.json` remove one variable that Vercel sets and npm does not know, so that the build log has no warnings. `allowScripts` in `package.json` allows the install script of one exact esbuild version: after an esbuild update run `npm install-scripts approve esbuild`.
 
 To count visits, turn on Web Analytics once in the project's Analytics tab and deploy again. Only the production site counts, preview deployments and the page for wrong addresses do not. After the first deployment check that `/_vercel/insights/script.js` loads. If the Analytics tab shows another address for the script, change it in `pages/_document.tsx`, and also exclude it in `scripts/sw.js` like `/_vercel/`.
