@@ -1,6 +1,6 @@
 // After next build: writes the service worker, removes unused Next.js files and prints sizes.
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 
 if (existsSync('out/_next')) rmSync('out/_next', { recursive: true });
@@ -8,6 +8,13 @@ if (existsSync('out/_next')) rmSync('out/_next', { recursive: true });
 copyFileSync('THIRD_PARTY_NOTICES.md', 'out/third-party-notices.txt');
 // The GPL asks that its text goes with every copy of LibKit too.
 copyFileSync('LICENSE', 'out/license.txt');
+// The pictures that the browser shows before installing the app. They are those of the README.
+{
+  const { icons, screenshots } = JSON.parse(readFileSync('public/manifest.webmanifest', 'utf8'));
+  mkdirSync('out/images', { recursive: true });
+  for (const { src } of screenshots) copyFileSync('docs' + src, 'out' + src);
+  for (const { src, sizes } of [...icons, ...screenshots]) { const b = readFileSync('out' + src), real = `${b.readUInt32BE(16)}x${b.readUInt32BE(20)}`; if (real !== sizes) throw new Error(`${src} is ${real}, the manifest says ${sizes}`); }
+}
 const pages = readdirSync('out', { recursive: true }).filter((f) => f.endsWith('.html')).sort();
 for (const f of pages) if (readFileSync('out/' + f, 'utf8').includes('/_next/')) throw new Error(f + ' refers to the removed _next folder');
 // For search engines. The map needs full addresses, so it is written only when Vercel tells the address of the site.
