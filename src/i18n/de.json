@@ -524,6 +524,10 @@
  "partIntro": "Um sie zu Ihren hinzuzufügen, wählen Sie eine Sicherung, die Sie in JW Library auf Ihrem Gerät erstellt haben. Von Ihren Daten wird nichts gelöscht.",
  "partWarn": "Diese Datei enthält nur geteilte Notizen. Wenn Sie sie in JW Library wiederherstellen, ersetzen sie alles auf diesem Gerät.",
  "partOwn": "Meine Sicherung wählen",
+ "oldTitle": "Das ist eine alte Sicherung",
+ "oldIntro": "Sicherungen aus alten Versionen von JW Library werden beim Öffnen in ein neueres Format gebracht. Ihre Datei wird nicht verändert. Solche Sicherungen enthalten nicht, wann eine Notiz erstellt wurde. Deshalb wird das Datum der letzten Änderung angezeigt.",
+ "oldSkipped": "Nicht übernommene Einträge: {n}",
+ "oldFormat": "altes Format",
  "partLook": "Nur ansehen",
  "books": [
   "1. Mose",

@@ -524,6 +524,10 @@
  "partIntro": "Ha a sajátjaidhoz szeretnéd adni őket, válassz egy mentést, amelyet a JW Libraryben készítettél az eszközödön. Semmi nem törlődik abból, ami a tiéd.",
  "partWarn": "Ebben a fájlban csak megosztott jegyzetek vannak. Ha visszaállítod a JW Libraryben, mindent lecserélnek azon az eszközön.",
  "partOwn": "Saját mentés választása",
+ "oldTitle": "Ez egy régi mentés",
+ "oldIntro": "A JW Library régi verzióiból származó mentések megnyitáskor újabb formátumra alakulnak. A fájlod nem változik. Az ilyen mentésekben nincs benne, mikor készült egy jegyzet, ezért az utolsó módosítás dátuma látható.",
+ "oldSkipped": "Nem átvihető elemek: {n}",
+ "oldFormat": "régi formátum",
  "partLook": "Csak megnézem",
  "books": [
   "1Mózes",

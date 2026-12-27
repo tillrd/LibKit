@@ -79,7 +79,8 @@
         ["Hvor finder jeg sikkerhedskopien?", ["Åbn Personligt studium i JW Library, derefter menuen og Sikkerhedskopiering og gendannelse, og vælg Opret en sikkerhedskopi. Gem filen, eller send den til dig selv. Navnet ender på .jwlibrary."]],
         ["Hvordan får jeg den nye fil tilbage i JW Library?", ["1. Lav først en ny sikkerhedskopi i JW Library, så du altid kan gå tilbage.", "2. Åbn Personligt studium, derefter menuen og Sikkerhedskopiering og gendannelse.", "3. Vælg Gendan, og vælg den nye fil.", "Gendannelse erstatter alt, hvad du har i JW Library på den enhed."]],
         ["Vil JW Library acceptere den nye fil?", ["Filen beholder samme format og version og tjekkes, før den gemmes. Men JW Library kan ændre sig når som helst, så behold altid en ny sikkerhedskopi lavet af JW Library selv."]],
-        ["Bliver min originalfil ændret?", ["Nej. LibKit læser den kun. Eksport opretter en ny fil."]]
+        ["Bliver min originalfil ændret?", ["Nej. LibKit læser den kun. Eksport opretter en ny fil."]],
+    ["Kan jeg åbne en sikkerhedskopi fra en gammel version af JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Flere enheder", "c": [], "qa": [
         ["Hvordan samler jeg noter fra to enheder?", ["1. Lav en sikkerhedskopi på hver enhed.", "2. Åbn den ene her.", "3. Gå til **{merge}**, tryk på **{addBackups}**, og vælg den anden.", "4. Kontrollér, hvad der hentes ind, og flet.", "5. Eksportér den nye fil, og gendan den på begge enheder."]],

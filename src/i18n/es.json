@@ -524,6 +524,10 @@
  "partIntro": "Para añadirlas a las suyas, elija una copia hecha en JW Library en su dispositivo. No se borrará nada suyo.",
  "partWarn": "Este archivo solo tiene notas compartidas. Si lo restaura en JW Library, reemplazarán todo lo que tiene en ese dispositivo.",
  "partOwn": "Elegir mi copia",
+ "oldTitle": "Esta copia es antigua",
+ "oldIntro": "Las copias de versiones antiguas de JW Library se convierten a un formato más nuevo al abrirlas. Su archivo no cambia. Esas copias no indican cuándo se creó una nota, por eso se muestra la fecha de su último cambio.",
+ "oldSkipped": "Elementos que no se pudieron pasar: {n}",
+ "oldFormat": "formato antiguo",
  "partLook": "Solo mirar",
  "books": [
   "Génesis",

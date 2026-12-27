@@ -79,7 +79,8 @@
         ["Wo finde ich die Sicherungsdatei?", ["Öffnen Sie in JW Library Persönliches Studium, dann das Menü, dann Sichern und Wiederherstellen, und wählen Sie Sicherung erstellen. Speichern Sie die Datei oder senden Sie sie sich selbst. Ihr Name endet auf .jwlibrary."]],
         ["Wie bringe ich die neue Datei zurück in JW Library?", ["1. Erstellen Sie zuerst in JW Library eine neue Sicherung, damit Sie immer zurückkönnen.", "2. Öffnen Sie Persönliches Studium, dann das Menü, dann Sichern und Wiederherstellen.", "3. Wählen Sie Wiederherstellen und dann die neue Datei.", "Beim Wiederherstellen wird alles ersetzt, was Sie in JW Library auf diesem Gerät haben."]],
         ["Nimmt JW Library die neue Datei an?", ["Die Datei behält Format und Version und wird vor dem Speichern geprüft. JW Library kann sich aber jederzeit ändern, behalten Sie daher immer eine aktuelle Sicherung aus JW Library selbst."]],
-        ["Wird meine Originaldatei verändert?", ["Nein. LibKit liest sie nur. Beim Exportieren entsteht eine neue Datei."]]
+        ["Wird meine Originaldatei verändert?", ["Nein. LibKit liest sie nur. Beim Exportieren entsteht eine neue Datei."]],
+    ["Kann ich eine Sicherung aus einer alten Version von JW Library öffnen?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Mehrere Geräte", "c": [], "qa": [
         ["Wie vereine ich Notizen von zwei Geräten?", ["1. Erstellen Sie auf jedem Gerät eine Sicherung.", "2. Öffnen Sie eine davon hier.", "3. Gehen Sie zu **{merge}**, tippen Sie auf **{addBackups}** und wählen Sie die andere.", "4. Prüfen Sie, was übernommen wird, und vereinen Sie.", "5. Exportieren Sie die neue Datei und stellen Sie sie auf beiden Geräten wieder her."]],

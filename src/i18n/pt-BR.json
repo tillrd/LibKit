@@ -524,6 +524,10 @@
  "partIntro": "Para adicioná-las às suas, escolha um backup feito no JW Library no seu aparelho. Nada seu será apagado.",
  "partWarn": "Este arquivo só tem anotações compartilhadas. Se você o restaurar no JW Library, elas substituirão tudo o que há naquele aparelho.",
  "partOwn": "Escolher meu backup",
+ "oldTitle": "Este é um backup antigo",
+ "oldIntro": "Backups de versões antigas do JW Library são convertidos para um formato mais novo ao abrir. Seu arquivo não é alterado. Esses backups não dizem quando uma nota foi criada, por isso aparece a data da última alteração.",
+ "oldSkipped": "Itens que não puderam ser transferidos: {n}",
+ "oldFormat": "formato antigo",
  "partLook": "Só olhar",
  "books": [
   "Gênesis",

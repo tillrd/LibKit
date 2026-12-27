@@ -524,6 +524,10 @@
  "partIntro": "Untuk menambahkannya ke catatan Anda, pilih cadangan yang dibuat di JW Library di perangkat Anda. Tidak ada milik Anda yang dihapus.",
  "partWarn": "File ini hanya berisi catatan yang dibagikan. Jika dipulihkan di JW Library, semua isi di perangkat itu akan terganti.",
  "partOwn": "Pilih cadangan saya",
+ "oldTitle": "Ini cadangan lama",
+ "oldIntro": "Cadangan dari versi lama JW Library diubah ke format yang lebih baru saat dibuka. File Anda tidak berubah. Cadangan seperti itu tidak mencatat kapan catatan dibuat, jadi yang ditampilkan adalah tanggal perubahan terakhirnya.",
+ "oldSkipped": "Item yang tidak dapat dipindahkan: {n}",
+ "oldFormat": "format lama",
  "partLook": "Lihat saja",
  "books": [
   "Kejadian",

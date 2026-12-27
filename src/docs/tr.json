@@ -79,7 +79,8 @@
         ["Yedek dosyasını nerede bulurum?", ["JW Library’de Kişisel İnceleme’yi, sonra menüyü, sonra Yedekle ve Geri Yükle’yi açın ve yedek oluşturmayı seçin. Dosyayı kaydedin veya kendinize gönderin. Adı .jwlibrary ile biter."]],
         ["Yeni dosyayı JW Library’ye nasıl geri koyarım?", ["1. Her zaman geri dönebilmek için önce JW Library’de yeni bir yedek alın.", "2. Kişisel İnceleme’yi, sonra menüyü, sonra Yedekle ve Geri Yükle’yi açın.", "3. Geri Yükle’yi seçin ve yeni dosyayı işaretleyin.", "Geri yükleme, o cihazda JW Library’de bulunan her şeyin yerine geçer."]],
         ["JW Library yeni dosyayı kabul eder mi?", ["Dosya aynı biçimi ve sürümü korur ve kaydedilmeden önce denetlenir. Ancak JW Library her an değişebilir; bu yüzden her zaman JW Library’nin kendisiyle alınmış güncel bir yedek tutun."]],
-        ["Asıl dosyam değiştirilir mi?", ["Hayır. LibKit onu yalnızca okur. Dışa aktarma yeni bir dosya oluşturur."]]
+        ["Asıl dosyam değiştirilir mi?", ["Hayır. LibKit onu yalnızca okur. Dışa aktarma yeni bir dosya oluşturur."]],
+    ["JW Library’nin eski bir sürümünden alınan yedeği açabilir miyim?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Birden fazla cihaz", "c": [], "qa": [
         ["İki cihazdaki notları nasıl birleştiririm?", ["1. Her cihazda bir yedek alın.", "2. Birini burada açın.", "3. **{merge}** bölümüne gidin, **{addBackups}** düğmesine basın ve diğerini seçin.", "4. Neyin aktarılacağını kontrol edin ve birleştirin.", "5. Yeni dosyayı dışa aktarın ve iki cihaza da geri yükleyin."]],

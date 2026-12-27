@@ -78,6 +78,8 @@ export function ShareDialog({ sel, tag }: { sel: any; tag?: number }) {
 }
 
 /** Someone opened a file with shared notes first: it needs a backup of their own to go into. */
+/** The file came from an old version of the app and was brought to a newer format. */
+export const OldDialog = ({ skipped }: { skipped: number }) => <Dialog title={t('oldTitle')} actions={<Btn kind="main" data-focus onClick={close}>{t('close')}</Btn>}><p>{t('oldIntro')}</p>{skipped > 0 && <Warn>{t('oldSkipped', { n: skipped })}</Warn>}</Dialog>;
 export const PartDialog = () => <Dialog title={t('partTitle')} actions={<><Btn onClick={close}>{t('partLook')}</Btn><Pick kind="main" icon="open" label={t('partOwn')} onFiles={(f) => { close(); addOther(f); }} /></>}><p>{t('partIntro')}</p><Warn>{t('partWarn')}</Warn></Dialog>;
 
 // Overview
@@ -203,11 +205,12 @@ export async function addOther(files: File[], show = false) {
   }
   await ownMain(); go('merge');
 }
-/** A file with shared notes gives the first place to a whole backup, as long as nothing in it was edited. */
+/** A file with shared notes and an old backup give the first place to a better one, as long as nothing in them was edited. */
 async function ownMain() {
-  if (!S.info || !S.info.part || (S.step && S.step.steps)) return;
+  const now = S.info; if (!now || !(now.part || now.old) || (S.step && S.step.steps)) return;
+  const x = await call('others').catch(() => null); if (!x || !x.list.some((o: any) => !o.part && (now.part || !o.old))) return;
   const best = await call('main', {}).catch(() => null);
-  if (best && !best.part) { stopDraft(); begin(best, 'merge'); }
+  if (best) { stopDraft(); begin(best, 'merge'); }
 }
 /** Adds backups without leaving the screen. False when one of them needs a password or could not be opened: the merge screen tells more. */
 export async function addHere(files: File[]) {
@@ -230,7 +233,7 @@ export async function askSwitch(o: { id: number }) {
     <p>{x.drafts && !S.draftOff && local.get('draft', true) ? t('switchWarn', { n }) : t('changesCount', { n })}</p></Dialog>);
 }
 /** Name and facts of a backup. */
-export const CopyLine = ({ o, main }: { o: any; main?: boolean }) => <><span class="line1"><b dir="auto">{o.name}</b>{main && <span class="badge">{t('mainCopy')}</span>}</span><small dir="auto">{[date(o.date), o.device, `${t('notes')}: ${num(o.counts.notes)}`, `${t('marks')}: ${num(o.counts.marks)}`].filter(Boolean).join(' · ')}</small>{o.lost > 0 && <small>{t('changesCount', { n: o.lost })}</small>}</>;
+export const CopyLine = ({ o, main }: { o: any; main?: boolean }) => <><span class="line1"><b dir="auto">{o.name}</b>{main && <span class="badge">{t('mainCopy')}</span>}</span><small dir="auto">{[date(o.date), o.device, `${t('notes')}: ${num(o.counts.notes)}`, `${t('marks')}: ${num(o.counts.marks)}`].filter(Boolean).join(' · ')}</small>{o.old && <small>{t('oldFormat')}{o.old.skipped > 0 && ' · ' + t('oldSkipped', { n: o.old.skipped })}</small>}{o.lost > 0 && <small>{t('changesCount', { n: o.lost })}</small>}</>;
 
 export function Merge({ id }: { id?: number }) {
   const [x, again] = useCall<any>('others'), [rep] = useCall<any>(id ? null : 'mergeReport', { limit: 1 }), [policy, setPolicy] = useState(() => pref().policy), [old] = useState(() => pref().old), [list, setList] = useState(false), [busy, setBusy] = useState(false);

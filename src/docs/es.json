@@ -79,7 +79,8 @@
         ["¿Dónde encuentro el archivo de la copia de seguridad?", ["En JW Library, abra Estudio personal, luego el menú, luego Copia de seguridad y restauración, y elija Crear una copia de seguridad. Guarde el archivo o envíeselo. Su nombre termina en .jwlibrary."]],
         ["¿Cómo devuelvo el archivo nuevo a JW Library?", ["1. Primero haga una copia de seguridad reciente en JW Library, para poder volver atrás.", "2. Abra Estudio personal, luego el menú, luego Copia de seguridad y restauración.", "3. Elija Restaurar y seleccione el archivo nuevo.", "Al restaurar se reemplaza todo lo que tiene en JW Library en ese dispositivo."]],
         ["¿Aceptará JW Library el archivo nuevo?", ["El archivo mantiene el mismo formato y versión, y se comprueba antes de guardarlo. Pero JW Library puede cambiar en cualquier momento, así que tenga siempre una copia reciente hecha por la propia JW Library."]],
-        ["¿Se modifica mi archivo original?", ["No. LibKit solo lo lee. Al exportar se crea un archivo nuevo."]]
+        ["¿Se modifica mi archivo original?", ["No. LibKit solo lo lee. Al exportar se crea un archivo nuevo."]],
+    ["¿Puedo abrir una copia de una versión antigua de JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Varios dispositivos", "c": [], "qa": [
         ["¿Cómo junto las notas de dos dispositivos?", ["1. Haga una copia de seguridad en cada dispositivo.", "2. Abra una de ellas aquí.", "3. Vaya a **{merge}**, pulse **{addBackups}** y elija la otra.", "4. Revise lo que se va a incorporar y combine.", "5. Exporte el archivo nuevo y restáurelo en los dos dispositivos."]],

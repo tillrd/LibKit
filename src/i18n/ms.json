@@ -524,6 +524,10 @@
  "partIntro": "Untuk menambahnya pada nota anda, pilih sandaran yang dibuat dalam JW Library pada peranti anda. Tiada apa-apa milik anda dipadamkan.",
  "partWarn": "Fail ini hanya mengandungi nota yang dikongsi. Jika dipulihkan dalam JW Library, semua pada peranti itu akan digantikan.",
  "partOwn": "Pilih sandaran saya",
+ "oldTitle": "Ini sandaran lama",
+ "oldIntro": "Sandaran daripada versi lama JW Library ditukar kepada format yang lebih baharu apabila dibuka. Fail anda tidak berubah. Sandaran begini tidak menyatakan bila nota dibuat, jadi tarikh perubahan terakhirnya dipaparkan.",
+ "oldSkipped": "Item yang tidak dapat dipindahkan: {n}",
+ "oldFormat": "format lama",
  "partLook": "Lihat sahaja",
  "books": [
   "Kejadian",

@@ -472,6 +472,15 @@ const devices = async () => {
 };
 const broken = { name: 'broken.jwlibrary', mimeType: '', buffer: Buffer.from('not a backup') };
 
+step('an old backup: a hint at the opening, a new one becomes the main copy', async () => {
+  const { oldBackup, open: demoCopy } = await import('./helpers.mjs'), bytes = async (b) => Buffer.from(await b.arrayBuffer());
+  const old = await bytes(await oldBackup(8, { sql: "INSERT INTO PlaylistMedia VALUES(3,3,'Gone.jpg','gone.jpg',NULL); INSERT INTO PlaylistItem VALUES(3,'Gone',1,NULL,NULL,0,NULL,3)" })), fresh = await bytes((await (await demoCopy()).call('save')).blob);
+  const p = await page({ viewport: { width: 375, height: 700 } }); await p.locator('.drop input[type=file]').setInputFiles({ name: 'old.jwlibrary', mimeType: '', buffer: old });
+  await p.waitForSelector('.dialog .alert'); assert.match(await p.locator('.dialog').innerText(), /old backup[\s\S]*carried over: 1/); await settle(p); await audit(p, 'old backup'); await axe(p, 'old backup'); if (shots) await p.screenshot({ path: `${shots}/old-1.png` });
+  await p.locator('.dialog footer .btn').click(); await p.waitForSelector('.dialog', { state: 'detached' }); assert.equal(await p.locator('.item').count(), 2);
+  await goto(p, 'merge'); await p.locator('.pick input[type=file]').first().setInputFiles({ name: 'new.jwlibrary', mimeType: '', buffer: fresh });
+  await p.waitForFunction(() => document.querySelectorAll('.copy').length === 2); assert.match(await p.locator('.copy').first().innerText(), /new\.jwlibrary/); assert.match(await p.locator('.copy').nth(1).innerText(), /old format/); await settle(p); await audit(p, 'old backup, merge'); if (shots) await p.screenshot({ path: `${shots}/old-2.png` });
+});
 step('share notes: by tag and date, the other person adds them, nobody loses anything', async () => {
   const p = await page(); await demo(p); await p.locator('.bar .btn[aria-expanded]').click(); await p.locator('.filters select').first().selectOption({ label: 'Study (2)' }); await p.waitForFunction(() => document.querySelectorAll('.item').length === 2);
   const title = await p.locator('.item b').first().innerText(); await p.locator('.count input').check(); await p.locator('.bulk .btn', { hasText: 'More' }).click(); await p.locator('.dialog .hit', { hasText: 'Share notes' }).click();

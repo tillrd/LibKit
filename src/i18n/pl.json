@@ -524,6 +524,10 @@
  "partIntro": "Aby dodać je do swoich, wybierz kopię utworzoną w JW Library na Twoim urządzeniu. Nic Twojego nie zostanie usunięte.",
  "partWarn": "Ten plik zawiera tylko udostępnione notatki. Jeśli przywrócisz go w JW Library, zastąpią wszystko na tym urządzeniu.",
  "partOwn": "Wybierz moją kopię",
+ "oldTitle": "To jest stara kopia",
+ "oldIntro": "Kopie ze starych wersji JW Library są przy otwieraniu zamieniane na nowszy format. Twój plik się nie zmienia. W takich kopiach nie zapisano, kiedy powstała notatka, dlatego widać datę jej ostatniej zmiany.",
+ "oldSkipped": "Elementy, których nie udało się przenieść: {n}",
+ "oldFormat": "stary format",
  "partLook": "Tylko obejrzyj",
  "books": [
   "Rodzaju",

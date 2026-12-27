@@ -524,6 +524,10 @@
  "partIntro": "Ak ich chcete pridať k svojim, vyberte zálohu vytvorenú v JW Library vo vašom zariadení. Nič vaše sa nevymaže.",
  "partWarn": "Tento súbor obsahuje iba zdieľané poznámky. Ak ho obnovíte v JW Library, nahradia všetko v tom zariadení.",
  "partOwn": "Vybrať moju zálohu",
+ "oldTitle": "Toto je stará záloha",
+ "oldIntro": "Zálohy zo starých verzií JW Library sa pri otvorení prevedú do novšieho formátu. Váš súbor sa nezmení. V takých zálohách nie je uvedené, kedy poznámka vznikla, preto sa zobrazuje dátum jej poslednej zmeny.",
+ "oldSkipped": "Položky, ktoré sa nepodarilo previesť: {n}",
+ "oldFormat": "starý formát",
  "partLook": "Len si pozrieť",
  "books": [
   "Genezis",

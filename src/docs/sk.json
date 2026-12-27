@@ -79,7 +79,8 @@
         ["Kde nájdem súbor zálohy?", ["V JW Library otvorte Osobné štúdium, potom ponuku, potom Zálohovanie a obnovenie a zvoľte Vytvoriť zálohu. Súbor uložte alebo si ho pošlite. Jeho názov sa končí na .jwlibrary."]],
         ["Ako nový súbor vrátim do JW Library?", ["1. Najprv v JW Library vytvorte čerstvú zálohu, aby ste sa vždy mohli vrátiť.", "2. Otvorte Osobné štúdium, potom ponuku a Zálohovanie a obnovenie.", "3. Zvoľte Obnoviť a vyberte nový súbor.", "Obnovenie nahradí všetko, čo máte v JW Library v tom zariadení."]],
         ["Prijme JW Library nový súbor?", ["Súbor si zachová rovnaký formát aj verziu a pred uložením sa kontroluje. JW Library sa však môže kedykoľvek zmeniť, preto majte vždy čerstvú zálohu vytvorenú priamo v JW Library."]],
-        ["Mení sa môj pôvodný súbor?", ["Nie. LibKit ho len číta. Export vytvorí nový súbor."]]
+        ["Mení sa môj pôvodný súbor?", ["Nie. LibKit ho len číta. Export vytvorí nový súbor."]],
+    ["Môžem otvoriť zálohu zo starej verzie JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Viac zariadení", "c": [], "qa": [
         ["Ako spojím poznámky z dvoch zariadení?", ["1. Na každom zariadení vytvorte zálohu.", "2. Jednu z nich otvorte tu.", "3. Prejdite na **{merge}**, ťuknite na **{addBackups}** a vyberte druhú.", "4. Skontrolujte, čo sa pridá, a zlúčte.", "5. Exportujte nový súbor a obnovte ho v oboch zariadeniach."]],

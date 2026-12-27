@@ -524,6 +524,10 @@
  "partIntro": "Kies een back-up die je in JW Library op je apparaat hebt gemaakt om ze aan de jouwe toe te voegen. Er wordt niets van jou verwijderd.",
  "partWarn": "Dit bestand bevat alleen gedeelde notities. Als je het in JW Library herstelt, vervangen ze alles op dat apparaat.",
  "partOwn": "Mijn back-up kiezen",
+ "oldTitle": "Dit is een oude back-up",
+ "oldIntro": "Back-ups uit oude versies van JW Library worden bij het openen omgezet naar een nieuwer formaat. Je bestand verandert niet. In zulke back-ups staat niet wanneer een notitie is gemaakt, daarom zie je de datum van de laatste wijziging.",
+ "oldSkipped": "Items die niet konden worden overgezet: {n}",
+ "oldFormat": "oud formaat",
  "partLook": "Alleen bekijken",
  "books": [
   "Genesis",

@@ -79,7 +79,8 @@
         ["Waar vind ik het back-upbestand?", ["Open in JW Library Persoonlijke studie, dan het menu, dan Back-up en herstel, en kies Maak een back-up. Bewaar het bestand of stuur het naar jezelf. De naam eindigt op .jwlibrary."]],
         ["Hoe zet ik het nieuwe bestand terug in JW Library?", ["1. Maak eerst een nieuwe back-up in JW Library, zodat je altijd terug kunt.", "2. Open Persoonlijke studie, dan het menu, dan Back-up en herstel.", "3. Kies Herstel en selecteer het nieuwe bestand.", "Herstellen vervangt alles wat je op dat apparaat in JW Library hebt."]],
         ["Accepteert JW Library het nieuwe bestand?", ["Het bestand houdt dezelfde indeling en versie en wordt vóór het bewaren gecontroleerd. Maar JW Library kan altijd veranderen, dus bewaar altijd een recente back-up die JW Library zelf heeft gemaakt."]],
-        ["Wordt mijn originele bestand gewijzigd?", ["Nee. LibKit leest het alleen. Bij het exporteren ontstaat een nieuw bestand."]]
+        ["Wordt mijn originele bestand gewijzigd?", ["Nee. LibKit leest het alleen. Bij het exporteren ontstaat een nieuw bestand."]],
+    ["Kan ik een back-up uit een oude versie van JW Library openen?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Meerdere apparaten", "c": [], "qa": [
         ["Hoe voeg ik notities van twee apparaten samen?", ["1. Maak op elk apparaat een back-up.", "2. Open er één hier.", "3. Ga naar **{merge}**, tik op **{addBackups}** en kies de andere.", "4. Controleer wat wordt overgenomen en voeg samen.", "5. Exporteer het nieuwe bestand en herstel het op beide apparaten."]],

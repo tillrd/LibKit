@@ -79,7 +79,8 @@
         ["Tìm tệp sao lưu ở đâu?", ["Trong JW Library, vào Học hỏi cá nhân, mở trình đơn, chọn Sao lưu và khôi phục, rồi chọn Tạo bản sao lưu. Lưu tệp hoặc gửi cho chính bạn. Tên tệp kết thúc bằng .jwlibrary."]],
         ["Làm sao đưa tệp mới trở lại JW Library?", ["1. Trước hết hãy tạo một bản sao lưu mới trong JW Library để luôn có thể quay lại.", "2. Vào Học hỏi cá nhân, mở trình đơn, rồi chọn Sao lưu và khôi phục.", "3. Chọn Khôi phục và chọn tệp mới.", "Khôi phục sẽ thay thế mọi thứ bạn có trong JW Library trên thiết bị đó."]],
         ["JW Library có nhận tệp mới không?", ["Tệp giữ nguyên định dạng và phiên bản, và được kiểm tra trước khi lưu. Nhưng JW Library có thể thay đổi bất cứ lúc nào, nên luôn giữ một bản sao lưu mới do chính JW Library tạo."]],
-        ["Tệp gốc của tôi có bị thay đổi không?", ["Không. LibKit chỉ đọc tệp. Khi xuất sẽ tạo tệp mới."]]
+        ["Tệp gốc của tôi có bị thay đổi không?", ["Không. LibKit chỉ đọc tệp. Khi xuất sẽ tạo tệp mới."]],
+    ["Tôi có thể mở bản sao lưu từ phiên bản JW Library cũ không?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Nhiều thiết bị", "c": [], "qa": [
         ["Làm sao gộp ghi chú từ hai thiết bị?", ["1. Tạo bản sao lưu trên mỗi thiết bị.", "2. Mở một trong hai bản ở đây.", "3. Vào **{merge}**, bấm **{addBackups}** và chọn bản còn lại.", "4. Kiểm tra những gì sẽ được đưa vào rồi gộp.", "5. Xuất tệp mới và khôi phục trên cả hai thiết bị."]],

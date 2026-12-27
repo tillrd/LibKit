@@ -524,6 +524,10 @@
  "partIntro": "Pour les ajouter aux vôtres, choisissez une sauvegarde faite dans JW Library sur votre appareil. Rien de ce que vous avez ne sera supprimé.",
  "partWarn": "Ce fichier contient seulement des notes partagées. Si vous le restaurez dans JW Library, elles remplaceront tout sur cet appareil.",
  "partOwn": "Choisir ma sauvegarde",
+ "oldTitle": "C’est une ancienne sauvegarde",
+ "oldIntro": "Les sauvegardes des anciennes versions de JW Library sont converties dans un format plus récent à l’ouverture. Votre fichier n’est pas modifié. Ces sauvegardes n’indiquent pas quand une note a été créée : la date de sa dernière modification est affichée à la place.",
+ "oldSkipped": "Éléments qui n’ont pas pu être repris : {n}",
+ "oldFormat": "ancien format",
  "partLook": "Juste regarder",
  "books": [
   "Genèse",

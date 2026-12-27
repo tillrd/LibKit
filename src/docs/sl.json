@@ -79,7 +79,8 @@
         ["Kje najdem datoteko z varnostno kopijo?", ["V JW Library odprite Osebno preučevanje, nato meni, nato Varnostno kopiranje in obnovitev ter izberite Ustvari varnostno kopijo. Shranite datoteko ali si jo pošljite. Njeno ime se konča z .jwlibrary."]],
         ["Kako vrnem novo datoteko v JW Library?", ["1. Najprej v JW Library naredite svežo varnostno kopijo, da se lahko vedno vrnete.", "2. Odprite Osebno preučevanje, nato meni ter Varnostno kopiranje in obnovitev.", "3. Izberite Obnovi in nato novo datoteko.", "Obnovitev zamenja vse, kar imate v JW Library v tisti napravi."]],
         ["Ali bo JW Library sprejela novo datoteko?", ["Datoteka ohrani isto obliko in različico ter se pred shranjevanjem preveri. JW Library pa se lahko kadar koli spremeni, zato vedno imejte svežo kopijo, narejeno v JW Library."]],
-        ["Ali se moja izvirna datoteka spremeni?", ["Ne. LibKit jo samo prebere. Izvoz ustvari novo datoteko."]]
+        ["Ali se moja izvirna datoteka spremeni?", ["Ne. LibKit jo samo prebere. Izvoz ustvari novo datoteko."]],
+    ["Ali lahko odprem kopijo iz stare različice JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Več naprav", "c": [], "qa": [
         ["Kako združim zapiske iz dveh naprav?", ["1. Na vsaki napravi naredite varnostno kopijo.", "2. Eno od njih odprite tukaj.", "3. Pojdite na **{merge}**, pritisnite **{addBackups}** in izberite drugo.", "4. Preverite, kaj bo dodano, in združite.", "5. Izvozite novo datoteko in jo obnovite v obeh napravah."]],

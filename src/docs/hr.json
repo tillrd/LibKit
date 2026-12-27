@@ -79,7 +79,8 @@
         ["Gdje ću pronaći datoteku sigurnosne kopije?", ["U JW Library otvorite Osobno proučavanje, zatim izbornik, zatim Sigurnosna kopija i vraćanje pa odaberite Stvori sigurnosnu kopiju. Spremite datoteku ili je pošaljite sebi. Njezin naziv završava na .jwlibrary."]],
         ["Kako vratiti novu datoteku u JW Library?", ["1. Najprije u JW Library napravite svježu sigurnosnu kopiju kako biste se uvijek mogli vratiti.", "2. Otvorite Osobno proučavanje, zatim izbornik i Sigurnosna kopija i vraćanje.", "3. Odaberite Vrati pa odaberite novu datoteku.", "Vraćanje zamjenjuje sve što imate u JW Library na tom uređaju."]],
         ["Hoće li JW Library prihvatiti novu datoteku?", ["Datoteka zadržava isti format i verziju i provjerava se prije spremanja. No JW Library se može promijeniti u bilo kojem trenutku, stoga uvijek imajte svježu kopiju napravljenu u samom JW Library."]],
-        ["Mijenja li se moja izvorna datoteka?", ["Ne. LibKit je samo čita. Izvoz stvara novu datoteku."]]
+        ["Mijenja li se moja izvorna datoteka?", ["Ne. LibKit je samo čita. Izvoz stvara novu datoteku."]],
+    ["Mogu li otvoriti kopiju iz stare verzije JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Više uređaja", "c": [], "qa": [
         ["Kako spojiti bilješke s dva uređaja?", ["1. Napravite sigurnosnu kopiju na svakom uređaju.", "2. Jednu od njih otvorite ovdje.", "3. Idite na **{merge}**, pritisnite **{addBackups}** i odaberite drugu.", "4. Provjerite što će biti dodano i spojite.", "5. Izvezite novu datoteku i vratite je na oba uređaja."]],

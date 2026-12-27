@@ -79,7 +79,8 @@
         ["Où trouver le fichier de sauvegarde ?", ["Dans JW Library, ouvrez Étude individuelle, puis le menu, puis Sauvegarde et restauration, et choisissez Créer une sauvegarde. Enregistrez le fichier ou envoyez-le-vous. Son nom se termine par .jwlibrary."]],
         ["Comment remettre le nouveau fichier dans JW Library ?", ["1. Faites d’abord une sauvegarde récente dans JW Library, pour pouvoir toujours revenir en arrière.", "2. Ouvrez Étude individuelle, puis le menu, puis Sauvegarde et restauration.", "3. Choisissez Restaurer et sélectionnez le nouveau fichier.", "La restauration remplace tout ce que vous avez dans JW Library sur cet appareil."]],
         ["JW Library acceptera-t-il le nouveau fichier ?", ["Le fichier garde le même format et la même version, et il est vérifié avant l’enregistrement. Mais JW Library peut changer à tout moment : gardez toujours une sauvegarde récente faite par JW Library même."]],
-        ["Mon fichier d’origine est-il modifié ?", ["Non. LibKit se contente de le lire. L’export crée un nouveau fichier."]]
+        ["Mon fichier d’origine est-il modifié ?", ["Non. LibKit se contente de le lire. L’export crée un nouveau fichier."]],
+    ["Puis-je ouvrir une sauvegarde d’une ancienne version de JW Library ?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Plusieurs appareils", "c": [], "qa": [
         ["Comment réunir les notes de deux appareils ?", ["1. Faites une sauvegarde sur chaque appareil.", "2. Ouvrez l’une d’elles ici.", "3. Allez dans **{merge}**, touchez **{addBackups}** et choisissez l’autre.", "4. Vérifiez ce qui sera ajouté, puis fusionnez.", "5. Exportez le nouveau fichier et restaurez-le sur les deux appareils."]],

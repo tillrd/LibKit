@@ -524,6 +524,10 @@
  "partIntro": "Välj en säkerhetskopia som du har gjort i JW Library på din enhet för att lägga till dem bland dina egna. Inget av ditt tas bort.",
  "partWarn": "Filen innehåller bara delade anteckningar. Om du återställer den i JW Library ersätter de allt på den enheten.",
  "partOwn": "Välj min säkerhetskopia",
+ "oldTitle": "Det här är en gammal säkerhetskopia",
+ "oldIntro": "Säkerhetskopior från gamla versioner av JW Library görs om till ett nyare format när de öppnas. Din fil ändras inte. Sådana kopior anger inte när en anteckning skapades, så datumet för senaste ändringen visas i stället.",
+ "oldSkipped": "Objekt som inte kunde föras över: {n}",
+ "oldFormat": "gammalt format",
  "partLook": "Bara titta",
  "books": [
   "1 Moseboken",

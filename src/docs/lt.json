@@ -79,7 +79,8 @@
         ["Kur rasti atsarginės kopijos failą?", ["JW Library atverkite „Asmeninės studijos“, tada meniu, „Atsarginė kopija ir atkūrimas“ ir pasirinkite „Sukurti atsarginę kopiją“. Įrašykite failą arba nusiųskite jį sau. Jo pavadinimas baigiasi .jwlibrary."]],
         ["Kaip grąžinti naują failą į JW Library?", ["1. Pirmiausia JW Library sukurkite naują atsarginę kopiją, kad visada galėtumėte sugrįžti.", "2. Atverkite „Asmeninės studijos“, tada meniu ir „Atsarginė kopija ir atkūrimas“.", "3. Pasirinkite „Atkurti“ ir nurodykite naują failą.", "Atkūrimas pakeičia viską, ką turite JW Library tame įrenginyje."]],
         ["Ar JW Library priims naują failą?", ["Failo formatas ir versija išlieka, o prieš įrašant jis patikrinamas. Tačiau JW Library gali bet kada pasikeisti, todėl visada turėkite naują pačios JW Library sukurtą kopiją."]],
-        ["Ar pakeičiamas pradinis mano failas?", ["Ne. LibKit jį tik skaito. Eksportuojant sukuriamas naujas failas."]]
+        ["Ar pakeičiamas pradinis mano failas?", ["Ne. LibKit jį tik skaito. Eksportuojant sukuriamas naujas failas."]],
+    ["Ar galiu atverti senos JW Library versijos kopiją?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Keli įrenginiai", "c": [], "qa": [
         ["Kaip sujungti dviejų įrenginių užrašus?", ["1. Sukurkite atsarginę kopiją kiekviename įrenginyje.", "2. Vieną iš jų atverkite čia.", "3. Eikite į **{merge}**, paspauskite **{addBackups}** ir pasirinkite kitą.", "4. Patikrinkite, kas bus perkelta, ir sujunkite.", "5. Eksportuokite naują failą ir atkurkite jį abiejuose įrenginiuose."]],

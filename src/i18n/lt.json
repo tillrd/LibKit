@@ -524,6 +524,10 @@
  "partIntro": "Kad pridėtumėte juos prie savų, pasirinkite kopiją, padarytą JW Library savo įrenginyje. Niekas iš jūsų duomenų nebus ištrinta.",
  "partWarn": "Šiame faile yra tik svetimi užrašai. Jei atkursite jį JW Library, jie pakeis viską tame įrenginyje.",
  "partOwn": "Pasirinkti mano kopiją",
+ "oldTitle": "Tai sena kopija",
+ "oldIntro": "Senų JW Library versijų kopijos atveriant paverčiamos naujesniu formatu. Jūsų failas nekeičiamas. Tokiose kopijose nenurodyta, kada užrašas sukurtas, todėl rodoma paskutinio pakeitimo data.",
+ "oldSkipped": "Elementai, kurių nepavyko perkelti: {n}",
+ "oldFormat": "senas formatas",
  "partLook": "Tik peržiūrėti",
  "books": [
   "Pradžios",

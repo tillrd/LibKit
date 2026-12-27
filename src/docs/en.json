@@ -79,7 +79,8 @@
         ["Where do I find the backup file?", ["In JW Library, open Personal Study, then the menu, then Backup and Restore, and choose Create a backup. Save the file or send it to yourself. Its name ends in .jwlibrary."]],
         ["How do I put the new file back into JW Library?", ["1. First make a fresh backup in JW Library, so you can always go back.", "2. Open Personal Study, then the menu, then Backup and Restore.", "3. Choose Restore and select the new file.", "Restoring replaces everything you have in JW Library on that device."]],
         ["Will JW Library accept the new file?", ["The file keeps the same format and version and is checked before saving. But JW Library can change at any time, so always keep a fresh backup made by JW Library itself."]],
-        ["Is my original file changed?", ["No. LibKit only reads it. Export creates a new file."]]
+        ["Is my original file changed?", ["No. LibKit only reads it. Export creates a new file."]],
+    ["Can I open a backup from an old version of JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Several devices", "c": [], "qa": [
         ["How do I join notes from two devices?", ["1. Make a backup on each device.", "2. Open one of them here.", "3. Go to **{merge}**, press **{addBackups}** and choose the other.", "4. Check what will be brought in and merge.", "5. Export the new file and restore it on both devices."]],

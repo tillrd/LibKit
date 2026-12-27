@@ -79,7 +79,8 @@
         ["Di mana saya boleh cari fail sandaran?", ["Dalam JW Library, buka Pelajaran Peribadi, kemudian menu, kemudian Sandaran dan Pemulihan, dan pilih buat sandaran. Simpan fail itu atau hantar kepada diri sendiri. Namanya berakhir dengan .jwlibrary."]],
         ["Bagaimana masukkan semula fail baharu ke dalam JW Library?", ["1. Mula-mula buat sandaran baharu dalam JW Library, supaya anda sentiasa boleh kembali.", "2. Buka Pelajaran Peribadi, kemudian menu, kemudian Sandaran dan Pemulihan.", "3. Pilih Pulihkan dan pilih fail baharu.", "Pemulihan akan menggantikan semua yang anda ada dalam JW Library pada peranti itu."]],
         ["Adakah JW Library akan terima fail baharu?", ["Fail itu mengekalkan format dan versi yang sama serta diperiksa sebelum disimpan. Tetapi JW Library boleh berubah pada bila-bila masa, jadi sentiasa simpan sandaran terkini yang dibuat oleh JW Library sendiri."]],
-        ["Adakah fail asal saya diubah?", ["Tidak. LibKit hanya membacanya. Eksport mencipta fail baharu."]]
+        ["Adakah fail asal saya diubah?", ["Tidak. LibKit hanya membacanya. Eksport mencipta fail baharu."]],
+    ["Bolehkah saya membuka sandaran daripada versi lama JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Beberapa peranti", "c": [], "qa": [
         ["Bagaimana gabungkan nota daripada dua peranti?", ["1. Buat sandaran pada setiap peranti.", "2. Buka salah satu daripadanya di sini.", "3. Pergi ke **{merge}**, tekan **{addBackups}** dan pilih yang satu lagi.", "4. Semak apa yang akan dibawa masuk dan gabungkan.", "5. Eksport fail baharu dan pulihkannya pada kedua-dua peranti."]],

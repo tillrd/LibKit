@@ -79,7 +79,8 @@
         ["Onde encontro o arquivo de backup?", ["No JW Library, abra Estudo Pessoal, depois o menu, depois Backup e Restauração, e escolha criar um backup. Salve o arquivo ou envie para você mesmo. O nome termina em .jwlibrary."]],
         ["Como coloco o novo arquivo de volta no JW Library?", ["1. Primeiro faça um backup recente no JW Library, para sempre poder voltar atrás.", "2. Abra Estudo Pessoal, depois o menu, depois Backup e Restauração.", "3. Escolha Restaurar e selecione o novo arquivo.", "A restauração substitui tudo o que você tem no JW Library naquele aparelho."]],
         ["O JW Library vai aceitar o novo arquivo?", ["O arquivo mantém o mesmo formato e a mesma versão e é verificado antes de salvar. Mas o JW Library pode mudar a qualquer momento, por isso guarde sempre um backup recente feito pelo próprio JW Library."]],
-        ["Meu arquivo original é alterado?", ["Não. O LibKit apenas o lê. A exportação cria um novo arquivo."]]
+        ["Meu arquivo original é alterado?", ["Não. O LibKit apenas o lê. A exportação cria um novo arquivo."]],
+    ["Posso abrir um backup de uma versão antiga do JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Vários aparelhos", "c": [], "qa": [
         ["Como junto as anotações de dois aparelhos?", ["1. Faça um backup em cada aparelho.", "2. Abra um deles aqui.", "3. Vá em **{merge}**, toque em **{addBackups}** e escolha o outro.", "4. Confira o que será trazido e junte.", "5. Exporte o novo arquivo e restaure nos dois aparelhos."]],

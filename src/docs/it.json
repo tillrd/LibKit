@@ -79,7 +79,8 @@
         ["Dove trovo il file di backup?", ["In JW Library, apri Studio personale, poi il menu, poi Backup e ripristino, e scegli Crea un backup. Salva il file o invialo a te stesso. Il nome finisce con .jwlibrary."]],
         ["Come riporto il nuovo file in JW Library?", ["1. Per prima cosa fai un backup aggiornato in JW Library, così puoi sempre tornare indietro.", "2. Apri Studio personale, poi il menu, poi Backup e ripristino.", "3. Scegli Ripristina e seleziona il nuovo file.", "Il ripristino sostituisce tutto ciò che hai in JW Library su quel dispositivo."]],
         ["JW Library accetterà il nuovo file?", ["Il file mantiene lo stesso formato e la stessa versione ed è controllato prima del salvataggio. Ma JW Library può cambiare in qualsiasi momento, quindi tieni sempre un backup aggiornato fatto da JW Library stessa."]],
-        ["Il mio file originale viene modificato?", ["No. LibKit si limita a leggerlo. L’esportazione crea un nuovo file."]]
+        ["Il mio file originale viene modificato?", ["No. LibKit si limita a leggerlo. L’esportazione crea un nuovo file."]],
+    ["Posso aprire un backup di una vecchia versione di JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Più dispositivi", "c": [], "qa": [
         ["Come unisco le note di due dispositivi?", ["1. Fai un backup su ogni dispositivo.", "2. Aprine uno qui.", "3. Vai in **{merge}**, premi **{addBackups}** e scegli l’altro.", "4. Controlla cosa verrà aggiunto e unisci.", "5. Esporta il nuovo file e ripristinalo su entrambi i dispositivi."]],

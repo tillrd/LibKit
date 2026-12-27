@@ -524,6 +524,10 @@
  "partIntro": "Per afegir-les a les vostres, trieu una còpia feta a JW Library al vostre dispositiu. No s’esborrarà res vostre.",
  "partWarn": "Aquest fitxer només té notes compartides. Si el restaureu a JW Library, substituiran tot el que teniu en aquell dispositiu.",
  "partOwn": "Triar la meva còpia",
+ "oldTitle": "Aquesta còpia és antiga",
+ "oldIntro": "Les còpies de versions antigues de JW Library es converteixen a un format més nou en obrir-les. El vostre fitxer no canvia. Aquestes còpies no indiquen quan es va crear una nota, per això es mostra la data de l’últim canvi.",
+ "oldSkipped": "Elements que no s’han pogut passar: {n}",
+ "oldFormat": "format antic",
  "partLook": "Només mirar",
  "books": [
   "Gènesi",

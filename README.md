@@ -186,7 +186,7 @@ You can check this yourself: load the app, turn off the internet, and open, edit
 
 | | |
 | --- | --- |
-| **Backup versions** | Database schemas 13 to 16. Newer ones are refused instead of guessed |
+| **Backup versions** | Database schemas 13 to 16. Older ones from 5 on are brought to schema 14 when their structure is known. Newer and unknown ones are refused instead of guessed |
 | **Browsers** | Built for iOS 12, Chrome 64, Firefox 78, Edge 79 and newer. Falls back to plain JavaScript where WebAssembly is missing |
 | **Highlights** | A backup stores the place and color of a highlight, not its text |
 | **Large files** | Backups with many videos need a lot of memory. A computer works best |

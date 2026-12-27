@@ -524,6 +524,10 @@
  "partIntro": "Da biste ih dodali svojima, odaberite kopiju napravljenu u JW Library na svojem uređaju. Ništa vaše neće se izbrisati.",
  "partWarn": "Ova datoteka sadrži samo podijeljene bilješke. Ako je vratite u JW Library, zamijenit će sve na tom uređaju.",
  "partOwn": "Odaberi moju kopiju",
+ "oldTitle": "Ovo je stara kopija",
+ "oldIntro": "Kopije iz starih verzija JW Library pri otvaranju se pretvaraju u noviji format. Vaša se datoteka ne mijenja. U takvim kopijama nije zapisano kada je bilješka nastala, pa se prikazuje datum zadnje promjene.",
+ "oldSkipped": "Stavke koje nije bilo moguće prenijeti: {n}",
+ "oldFormat": "stari format",
  "partLook": "Samo pogledaj",
  "books": [
   "Postanak",

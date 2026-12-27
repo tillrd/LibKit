@@ -524,6 +524,10 @@
  "partIntro": "Để thêm vào ghi chú của bạn, hãy chọn bản sao lưu tạo trong JW Library trên thiết bị của bạn. Không có gì của bạn bị xóa.",
  "partWarn": "Tệp này chỉ có ghi chú được chia sẻ. Nếu khôi phục trong JW Library, chúng sẽ thay thế mọi thứ trên thiết bị đó.",
  "partOwn": "Chọn bản sao lưu của tôi",
+ "oldTitle": "Đây là bản sao lưu cũ",
+ "oldIntro": "Bản sao lưu từ các phiên bản JW Library cũ được chuyển sang định dạng mới hơn khi mở. Tệp của bạn không thay đổi. Những bản này không ghi thời điểm tạo ghi chú, nên ngày thay đổi gần nhất được hiển thị thay thế.",
+ "oldSkipped": "Số mục không chuyển được: {n}",
+ "oldFormat": "định dạng cũ",
  "partLook": "Chỉ xem",
  "books": [
   "Sáng thế",

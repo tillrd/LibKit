@@ -524,6 +524,10 @@
  "partIntro": "To add them to yours, choose a backup that you made in JW Library on your device. Nothing of yours is deleted.",
  "partWarn": "This file has only shared notes. If you restore it in JW Library, they replace everything you have on that device.",
  "partOwn": "Choose my backup",
+ "oldTitle": "This is an old backup",
+ "oldIntro": "Backups from old versions of JW Library are brought to a newer format when you open them. Your file is not changed. Such backups do not say when a note was created, so the date of its last change is shown instead.",
+ "oldSkipped": "Items that could not be carried over: {n}",
+ "oldFormat": "old format",
  "partLook": "Just look",
  "books": [
   "Genesis",

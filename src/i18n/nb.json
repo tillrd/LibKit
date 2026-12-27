@@ -524,6 +524,10 @@
  "partIntro": "Velg en sikkerhetskopi du har laget i JW Library på enheten din, for å legge dem til dine egne. Ingenting av ditt blir slettet.",
  "partWarn": "Filen inneholder bare delte notater. Hvis du gjenoppretter den i JW Library, erstatter de alt på den enheten.",
  "partOwn": "Velg min sikkerhetskopi",
+ "oldTitle": "Dette er en gammel sikkerhetskopi",
+ "oldIntro": "Sikkerhetskopier fra gamle versjoner av JW Library gjøres om til et nyere format når de åpnes. Filen din endres ikke. Slike kopier sier ikke når et notat ble opprettet, så datoen for siste endring vises i stedet.",
+ "oldSkipped": "Elementer som ikke kunne overføres: {n}",
+ "oldFormat": "gammelt format",
  "partLook": "Bare se",
  "books": [
   "1. Mosebok",

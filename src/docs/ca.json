@@ -79,7 +79,8 @@
         ["On trobo el fitxer de la còpia de seguretat?", ["A JW Library, obriu Estudi personal, després el menú, després Còpia de seguretat i restauració, i trieu Crear una còpia de seguretat. Deseu el fitxer o envieu-vos-el. El nom acaba en .jwlibrary."]],
         ["Com torno el fitxer nou a JW Library?", ["1. Primer feu una còpia de seguretat recent a JW Library, per poder tornar enrere sempre.", "2. Obriu Estudi personal, després el menú, després Còpia de seguretat i restauració.", "3. Trieu Restaurar i seleccioneu el fitxer nou.", "La restauració substitueix tot el que teniu a JW Library en aquell dispositiu."]],
         ["JW Library acceptarà el fitxer nou?", ["El fitxer manté el mateix format i versió, i es comprova abans de desar-lo. Però JW Library pot canviar en qualsevol moment, així que tingueu sempre una còpia recent feta pel mateix JW Library."]],
-        ["Es modifica el meu fitxer original?", ["No. LibKit només el llegeix. En exportar es crea un fitxer nou."]]
+        ["Es modifica el meu fitxer original?", ["No. LibKit només el llegeix. En exportar es crea un fitxer nou."]],
+    ["Puc obrir una còpia d’una versió antiga de JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Diversos dispositius", "c": [], "qa": [
         ["Com ajunto les notes de dos dispositius?", ["1. Feu una còpia de seguretat a cada dispositiu.", "2. Obriu-ne una aquí.", "3. Aneu a **{merge}**, premeu **{addBackups}** i trieu l’altra.", "4. Reviseu el que s’incorporarà i combineu.", "5. Exporteu el fitxer nou i restaureu-lo als dos dispositius."]],

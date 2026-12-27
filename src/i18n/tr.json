@@ -524,6 +524,10 @@
  "partIntro": "Kendi notlarınıza eklemek için cihazınızda JW Library’de yaptığınız bir yedeği seçin. Size ait hiçbir şey silinmez.",
  "partWarn": "Bu dosyada yalnızca paylaşılan notlar var. JW Library’de geri yüklerseniz o cihazdaki her şeyin yerine geçerler.",
  "partOwn": "Yedeğimi seç",
+ "oldTitle": "Bu eski bir yedek",
+ "oldIntro": "JW Library’nin eski sürümlerinden alınan yedekler açılırken daha yeni bir biçime dönüştürülür. Dosyanız değişmez. Böyle yedeklerde bir notun ne zaman oluşturulduğu yazmaz, bu yüzden son değişiklik tarihi gösterilir.",
+ "oldSkipped": "Aktarılamayan ögeler: {n}",
+ "oldFormat": "eski biçim",
  "partLook": "Yalnızca bak",
  "books": [
   "Başlangıç",

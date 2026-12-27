@@ -524,6 +524,10 @@
  "partIntro": "Če jih želite dodati svojim, izberite kopijo, narejeno v JW Library v svoji napravi. Nič vašega se ne izbriše.",
  "partWarn": "Ta datoteka vsebuje samo deljene zapiske. Če jo obnovite v JW Library, zamenjajo vse v tisti napravi.",
  "partOwn": "Izberi mojo kopijo",
+ "oldTitle": "To je stara kopija",
+ "oldIntro": "Kopije iz starih različic JW Library se ob odpiranju pretvorijo v novejšo obliko. Vaša datoteka se ne spremeni. V takih kopijah ni zapisano, kdaj je zapisek nastal, zato je prikazan datum zadnje spremembe.",
+ "oldSkipped": "Elementi, ki jih ni bilo mogoče prenesti: {n}",
+ "oldFormat": "stara oblika",
  "partLook": "Samo poglej",
  "books": [
   "1. Mojzesova",

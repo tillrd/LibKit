@@ -524,6 +524,10 @@
  "partIntro": "Kun haluat lisätä ne omiisi, valitse varmuuskopio, jonka teit JW Libraryssa omalla laitteellasi. Mitään omaasi ei poisteta.",
  "partWarn": "Tässä tiedostossa on vain jaettuja muistiinpanoja. Jos palautat sen JW Libraryssa, ne korvaavat kaiken sillä laitteella.",
  "partOwn": "Valitse oma kopioni",
+ "oldTitle": "Tämä on vanha varmuuskopio",
+ "oldIntro": "Vanhojen JW Library -versioiden varmuuskopiot muunnetaan avattaessa uudempaan muotoon. Tiedostosi ei muutu. Niissä ei kerrota, milloin muistiinpano on luotu, joten sen sijaan näytetään viimeisen muutoksen päivä.",
+ "oldSkipped": "Kohteita, joita ei voitu siirtää: {n}",
+ "oldFormat": "vanha muoto",
  "partLook": "Vain katselen",
  "books": [
   "1. Mooseksen",

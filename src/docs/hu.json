@@ -79,7 +79,8 @@
         ["Hol találom a biztonsági mentés fájlját?", ["A JW Libraryben nyisd meg a Személyes tanulmányozást, majd a menüt, a Biztonsági mentés és visszaállítás pontot, és válaszd a biztonsági mentés készítését. Mentsd el a fájlt, vagy küldd el magadnak. A neve .jwlibrary végződésű."]],
         ["Hogyan tölthetem vissza az új fájlt a JW Librarybe?", ["1. Először készíts friss biztonsági mentést a JW Libraryben, hogy mindig visszaléphess.", "2. Nyisd meg a Személyes tanulmányozást, majd a menüt, a Biztonsági mentés és visszaállítás pontot.", "3. Válaszd a Visszaállítást, majd az új fájlt.", "A visszaállítás mindent lecserél, ami a JW Libraryben van azon az eszközön."]],
         ["Elfogadja a JW Library az új fájlt?", ["A fájl formátuma és verziója ugyanaz marad, és mentés előtt ellenőrizzük. A JW Library azonban bármikor változhat, ezért mindig legyen egy friss, magával a JW Libraryvel készített mentésed."]],
-        ["Módosul az eredeti fájlom?", ["Nem. A LibKit csak olvassa. Exportáláskor új fájl készül."]]
+        ["Módosul az eredeti fájlom?", ["Nem. A LibKit csak olvassa. Exportáláskor új fájl készül."]],
+    ["Megnyithatok egy mentést a JW Library régi verziójából?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Több eszköz", "c": [], "qa": [
         ["Hogyan egyesíthetem két eszköz jegyzeteit?", ["1. Készíts biztonsági mentést mindkét eszközön.", "2. Nyisd meg az egyiket itt.", "3. Menj ide: **{merge}**, koppints erre: **{addBackups}**, és válaszd ki a másikat.", "4. Ellenőrizd, mi kerül át, és egyesítsd.", "5. Exportáld az új fájlt, és állítsd vissza mindkét eszközön."]],

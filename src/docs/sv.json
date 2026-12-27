@@ -79,7 +79,8 @@
         ["Var hittar jag säkerhetskopian?", ["Öppna Personligt studium i JW Library, sedan menyn och Säkerhetskopiera och återställ, och välj Skapa en säkerhetskopia. Spara filen eller skicka den till dig själv. Namnet slutar på .jwlibrary."]],
         ["Hur får jag tillbaka den nya filen till JW Library?", ["1. Gör först en ny säkerhetskopia i JW Library, så att du alltid kan gå tillbaka.", "2. Öppna Personligt studium, sedan menyn och Säkerhetskopiera och återställ.", "3. Välj Återställ och sedan den nya filen.", "Återställningen ersätter allt du har i JW Library på den enheten."]],
         ["Kommer JW Library att godta den nya filen?", ["Filen behåller samma format och version och kontrolleras innan den sparas. Men JW Library kan ändras när som helst, så ha alltid en ny säkerhetskopia gjord av JW Library självt."]],
-        ["Ändras min originalfil?", ["Nej. LibKit läser den bara. Export skapar en ny fil."]]
+        ["Ändras min originalfil?", ["Nej. LibKit läser den bara. Export skapar en ny fil."]],
+    ["Kan jag öppna en säkerhetskopia från en gammal version av JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Flera enheter", "c": [], "qa": [
         ["Hur sätter jag ihop anteckningar från två enheter?", ["1. Gör en säkerhetskopia på varje enhet.", "2. Öppna en av dem här.", "3. Gå till **{merge}**, tryck på **{addBackups}** och välj den andra.", "4. Kontrollera vad som tas in och slå ihop.", "5. Exportera den nya filen och återställ den på båda enheterna."]],

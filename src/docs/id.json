@@ -79,7 +79,8 @@
         ["Di mana saya menemukan file cadangan?", ["Di JW Library, buka Pelajaran Pribadi, lalu menu, lalu Cadangkan dan Pulihkan, dan pilih buat cadangan. Simpan filenya atau kirim ke diri sendiri. Namanya berakhiran .jwlibrary."]],
         ["Bagaimana memasukkan file baru kembali ke JW Library?", ["1. Pertama, buat cadangan baru di JW Library, supaya Anda selalu bisa kembali.", "2. Buka Pelajaran Pribadi, lalu menu, lalu Cadangkan dan Pulihkan.", "3. Pilih Pulihkan lalu pilih file baru.", "Pemulihan akan mengganti semua isi JW Library Anda di perangkat itu."]],
         ["Apakah JW Library akan menerima file baru?", ["File tetap memakai format dan versi yang sama dan diperiksa sebelum disimpan. Tetapi JW Library bisa berubah kapan saja, jadi selalu simpan cadangan baru yang dibuat oleh JW Library sendiri."]],
-        ["Apakah file asli saya diubah?", ["Tidak. LibKit hanya membacanya. Ekspor membuat file baru."]]
+        ["Apakah file asli saya diubah?", ["Tidak. LibKit hanya membacanya. Ekspor membuat file baru."]],
+    ["Bisakah saya membuka cadangan dari versi lama JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Beberapa perangkat", "c": [], "qa": [
         ["Bagaimana menggabungkan catatan dari dua perangkat?", ["1. Buat cadangan di masing-masing perangkat.", "2. Buka salah satunya di sini.", "3. Buka **{merge}**, tekan **{addBackups}**, dan pilih yang lain.", "4. Periksa apa yang akan dimasukkan lalu gabungkan.", "5. Ekspor file baru dan pulihkan di kedua perangkat."]],

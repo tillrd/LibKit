@@ -79,7 +79,8 @@
         ["Hvor finner jeg sikkerhetskopifilen?", ["Åpne Personlig studium i JW Library, deretter menyen og Sikkerhetskopier og gjenopprett, og velg Lag en sikkerhetskopi. Lagre filen eller send den til deg selv. Navnet slutter på .jwlibrary."]],
         ["Hvordan får jeg den nye filen tilbake i JW Library?", ["1. Lag først en ny sikkerhetskopi i JW Library, så du alltid kan gå tilbake.", "2. Åpne Personlig studium, deretter menyen og Sikkerhetskopier og gjenopprett.", "3. Velg Gjenopprett, og velg den nye filen.", "Gjenoppretting erstatter alt du har i JW Library på den enheten."]],
         ["Vil JW Library godta den nye filen?", ["Filen beholder samme format og versjon og sjekkes før den lagres. Men JW Library kan endre seg når som helst, så ta alltid vare på en fersk sikkerhetskopi laget av JW Library selv."]],
-        ["Blir originalfilen min endret?", ["Nei. LibKit leser den bare. Eksport lager en ny fil."]]
+        ["Blir originalfilen min endret?", ["Nei. LibKit leser den bare. Eksport lager en ny fil."]],
+    ["Kan jeg åpne en sikkerhetskopi fra en gammel versjon av JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Flere enheter", "c": [], "qa": [
         ["Hvordan slår jeg sammen notater fra to enheter?", ["1. Lag en sikkerhetskopi på hver enhet.", "2. Åpne den ene her.", "3. Gå til **{merge}**, trykk på **{addBackups}** og velg den andre.", "4. Kontroller hva som hentes inn, og slå sammen.", "5. Eksporter den nye filen og gjenopprett den på begge enhetene."]],

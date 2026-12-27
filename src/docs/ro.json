@@ -79,7 +79,8 @@
         ["Unde găsesc fișierul copiei de rezervă?", ["În JW Library deschideți Studiu personal, apoi meniul, apoi Copiere de rezervă și restaurare și alegeți crearea unei copii. Salvați fișierul sau trimiteți-vi-l. Numele lui se termină în .jwlibrary."]],
         ["Cum pun fișierul nou înapoi în JW Library?", ["1. Mai întâi faceți o copie de rezervă nouă în JW Library, ca să puteți reveni oricând.", "2. Deschideți Studiu personal, apoi meniul, apoi Copiere de rezervă și restaurare.", "3. Alegeți Restaurare și selectați fișierul nou.", "Restaurarea înlocuiește tot ce aveți în JW Library pe acel dispozitiv."]],
         ["Va accepta JW Library fișierul nou?", ["Fișierul păstrează același format și aceeași versiune și este verificat înainte de salvare. Dar JW Library se poate schimba oricând, așa că păstrați mereu o copie recentă făcută chiar de JW Library."]],
-        ["Este modificat fișierul meu original?", ["Nu. LibKit doar îl citește. Exportul creează un fișier nou."]]
+        ["Este modificat fișierul meu original?", ["Nu. LibKit doar îl citește. Exportul creează un fișier nou."]],
+    ["Pot deschide o copie dintr-o versiune veche de JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Mai multe dispozitive", "c": [], "qa": [
         ["Cum adun notițele de pe două dispozitive?", ["1. Faceți o copie de rezervă pe fiecare dispozitiv.", "2. Deschideți una dintre ele aici.", "3. Mergeți la **{merge}**, apăsați **{addBackups}** și alegeți-o pe cealaltă.", "4. Verificați ce va fi adus și uniți.", "5. Exportați fișierul nou și restaurați-l pe ambele dispozitive."]],

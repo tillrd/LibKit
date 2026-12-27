@@ -524,6 +524,10 @@
  "partIntro": "Ca să le adăugați la ale dumneavoastră, alegeți o copie făcută în JW Library pe dispozitivul dumneavoastră. Nu se șterge nimic din ce aveți.",
  "partWarn": "Acest fișier conține doar notițe primite de la altcineva. Dacă îl restaurați în JW Library, ele înlocuiesc tot ce aveți pe acel dispozitiv.",
  "partOwn": "Alege copia mea",
+ "oldTitle": "Aceasta este o copie veche",
+ "oldIntro": "Copiile din versiuni vechi de JW Library sunt trecute într-un format mai nou la deschidere. Fișierul dvs. nu se modifică. Astfel de copii nu arată când a fost creată o notă, de aceea se afișează data ultimei modificări.",
+ "oldSkipped": "Elemente care nu au putut fi preluate: {n}",
+ "oldFormat": "format vechi",
  "partLook": "Doar mă uit",
  "books": [
   "Geneza",

@@ -79,7 +79,8 @@
         ["Gdzie znajdę plik kopii zapasowej?", ["W JW Library otwórz Studium osobiste, potem menu, potem Kopia zapasowa i przywracanie i wybierz Utwórz kopię zapasową. Zapisz plik lub wyślij go do siebie. Jego nazwa kończy się na .jwlibrary."]],
         ["Jak wgrać nowy plik z powrotem do JW Library?", ["1. Najpierw zrób w JW Library świeżą kopię, aby zawsze można było wrócić.", "2. Otwórz Studium osobiste, potem menu i Kopia zapasowa i przywracanie.", "3. Wybierz Przywróć i wskaż nowy plik.", "Przywrócenie zastąpi wszystko, co masz w JW Library na tym urządzeniu."]],
         ["Czy JW Library przyjmie nowy plik?", ["Plik zachowuje ten sam format i wersję i jest sprawdzany przed zapisem. JW Library może się jednak w każdej chwili zmienić, więc zawsze miej świeżą kopię zrobioną przez samą aplikację JW Library."]],
-        ["Czy mój oryginalny plik zostaje zmieniony?", ["Nie. LibKit tylko go odczytuje. Eksport tworzy nowy plik."]]
+        ["Czy mój oryginalny plik zostaje zmieniony?", ["Nie. LibKit tylko go odczytuje. Eksport tworzy nowy plik."]],
+    ["Czy mogę otworzyć kopię ze starej wersji JW Library?", ["{oldIntro}"]]
       ] },
       { "id": "devices", "h": "Kilka urządzeń", "c": [], "qa": [
         ["Jak połączyć notatki z dwóch urządzeń?", ["1. Zrób kopię zapasową na każdym urządzeniu.", "2. Otwórz jedną z nich tutaj.", "3. Przejdź do **{merge}**, naciśnij **{addBackups}** i wybierz drugą.", "4. Sprawdź, co zostanie dodane, i połącz.", "5. Wyeksportuj nowy plik i przywróć go na obu urządzeniach."]],
