@@ -315,14 +315,6 @@ test('statistics add up', async () => {
   await s.call('notesDelete', { filter: {} }); const z = await s.call('stats'); assert.equal(z.busiest, null); assert.equal(z.longest, null); assert.equal(z.months.length, 0);
 });
 
-test('joint merge: an item that stands in a playlist twice comes over twice', async () => {
-  const d = await open(), db = d.b.db, q = "SELECT t.Name||'/'||p.Label FROM TagMap m JOIN Tag t USING(TagId) JOIN PlaylistItem p USING(PlaylistItemId) ORDER BY m.Position";
-  db.raw.exec("UPDATE Tag SET Name='A#B' WHERE Type=2"); const x = db.one('SELECT TagId t,PlaylistItemId p FROM TagMap WHERE PlaylistItemId IS NOT NULL'); db.run('INSERT INTO TagMap(PlaylistItemId,TagId,Position) VALUES(?,?,99)', [x.p, x.t]);
-  const file = await d.call('save'), s = await open(); await s.call('tagsDelete', { ids: s.b.db.col('SELECT TagId FROM Tag WHERE Type=2') });
-  await addAll(s, [file]); await s.call('mergeAll'); assert.deepEqual(s.b.db.col(q), db.col(q)); assert.equal(s.b.db.col(q).length, 3);
-  await s.call('mergeAll'); assert.equal(s.b.db.col(q).length, 3); await reopen(await s.call('save'));
-});
-
 test('joint merge: the same note made on each device is there once, with the tags of both', async () => {
   const saved = await (await open()).call('save'), d = await reopen(saved), s = await reopen(saved), n = s.q.counts().notes, start = dump(s);
   d.b.db.raw.exec("UPDATE Note SET Guid='X'||Guid"); const id = (await ids(d))[0]; await d.call('notesTag', { ids: [id], create: 'Only there' });
@@ -338,4 +330,43 @@ test('joint merge: a twin keeps its text when the other note gets a newer one', 
   const a = await reopen(saved); a.b.db.run("UPDATE Note SET Guid='TWIN' WHERE NoteId=?", [id]); const b = await reopen(saved); b.b.db.run("UPDATE Note SET Content='newer',LastModified='2050-01-01T00:00:00Z' WHERE NoteId=?", [id]);
   await addAll(s, [await a.call('save'), await b.call('save')]); await s.call('mergeAll');
   assert.equal(s.q.counts().notes, n + 1); assert.equal(s.b.db.val('SELECT Content FROM Note WHERE Guid=?', [g]), 'newer'); assert.notEqual(s.b.db.val("SELECT Content FROM Note WHERE Guid='TWIN'"), 'newer');
+});
+
+test('joint merge: an item that stands in a playlist twice comes over twice', async () => {
+  const d = await open(), db = d.b.db, q = "SELECT t.Name||'/'||p.Label FROM TagMap m JOIN Tag t USING(TagId) JOIN PlaylistItem p USING(PlaylistItemId) ORDER BY m.Position";
+  db.raw.exec("UPDATE Tag SET Name='A#B' WHERE Type=2"); const x = db.one('SELECT TagId t,PlaylistItemId p FROM TagMap WHERE PlaylistItemId IS NOT NULL'); db.run('INSERT INTO TagMap(PlaylistItemId,TagId,Position) VALUES(?,?,99)', [x.p, x.t]);
+  const file = await d.call('save'), s = await open(); await s.call('tagsDelete', { ids: s.b.db.col('SELECT TagId FROM Tag WHERE Type=2') });
+  await addAll(s, [file]); await s.call('mergeAll'); assert.deepEqual(s.b.db.col(q), db.col(q)); assert.equal(s.b.db.col(q).length, 3);
+  await s.call('mergeAll'); assert.equal(s.b.db.col(q).length, 3); await reopen(await s.call('save'));
+});
+
+test('joint merge: highlights on the same words are listed and can be chosen both ways', async () => {
+  const saved = await (await open()).call('save'), s = await reopen(saved), d = await reopen(saved), e = await reopen(saved);
+  const [m1, m2, m3] = s.b.db.col('SELECT UserMarkId FROM UserMark u WHERE (SELECT count(*) FROM BlockRange r WHERE r.UserMarkId=u.UserMarkId)=1 AND NOT EXISTS(SELECT 1 FROM Note n WHERE n.UserMarkId=u.UserMarkId) LIMIT 3');
+  const note = s.b.db.one('SELECT NoteId id,UserMarkId um FROM Note WHERE UserMarkId IS NOT NULL LIMIT 1');
+  d.b.db.raw.exec(`UPDATE UserMark SET UserMarkGuid='D1',ColorIndex=ColorIndex%6+1 WHERE UserMarkId=${m1}; UPDATE BlockRange SET EndToken=EndToken+30 WHERE UserMarkId=${m1}; UPDATE UserMark SET ColorIndex=ColorIndex%6+1 WHERE UserMarkId=${m2}; UPDATE UserMark SET UserMarkGuid='SAME' WHERE UserMarkId=${m3}; UPDATE UserMark SET UserMarkGuid='N1',ColorIndex=ColorIndex%6+1 WHERE UserMarkId=${note.um}`);
+  e.b.db.raw.exec(`UPDATE UserMark SET UserMarkGuid='E1',ColorIndex=(ColorIndex+1)%6+1 WHERE UserMarkId=${m1}`);
+  s.b.manifest.userDataBackup.deviceName = 'Main'; d.b.manifest.userDataBackup.deviceName = 'Phone'; e.b.manifest.userDataBackup.deviceName = 'Tablet';
+  const look = () => JSON.stringify(s.b.db.all('SELECT u.UserMarkGuid g,u.ColorIndex c,r.BlockType,r.Identifier,r.StartToken,r.EndToken FROM UserMark u JOIN BlockRange r USING(UserMarkId) ORDER BY 1,3,4,5')), links = () => JSON.stringify(s.b.db.all('SELECT n.Guid,u.UserMarkGuid FROM Note n LEFT JOIN UserMark u USING(UserMarkId) ORDER BY 1'));
+  const start = look(), linked = links(); await addAll(s, [await d.call('save'), await e.call('save')]);
+  const r = await s.call('mergeAll'); assert.equal(r.marks, 3); assert.equal(look(), start);
+  let rep = await s.call('mergeReport', {}); assert.deepEqual(rep.sources.map((x) => x.from).sort(), ['Main', 'Phone', 'Tablet']);
+  const three = rep.markRows.find((x) => x.versions.length === 3), on = (x) => x.versions.filter((v) => v.on).map((v) => v.from); assert.deepEqual(on(three), ['Main']); assert.ok(three.loc && three.versions.every((v) => v.marks[0].ranges.length === 1));
+  const src = (n) => rep.sources.find((x) => x.from === n).key;
+  assert.equal(await s.call('markPick', { i: three.i, source: src('Tablet') }), 1); rep = await s.call('mergeReport', {}); assert.deepEqual(on(rep.markRows[three.i]), ['Tablet']);
+  assert.equal(await s.call('markPick', { source: src('Phone') }), 3); rep = await s.call('mergeReport', {}); assert.ok(rep.markRows.every((x) => on(x).join() === 'Phone')); assert.equal(s.b.db.val('SELECT u.UserMarkGuid FROM Note n JOIN UserMark u USING(UserMarkId) WHERE NoteId=?', [note.id]), 'N1');
+  assert.equal((await s.call('check')).checks.filter((c) => c.level === 'error').length, 0); await reopen(await s.call('save'));
+  assert.equal(await s.call('markPick', { source: src('Main') }), 3); assert.equal(look(), start); assert.equal(links(), linked);
+  assert.equal(await s.call('markPick', { source: src('Main') }), 0); assert.equal((await s.call('undo')), 'pickMarks'); rep = await s.call('mergeReport', {}); assert.ok(rep.markRows.every((x) => on(x).join() === 'Phone'));
+  await s.call('mergeUndo'); assert.equal(look(), start);
+});
+
+test('joint merge: a choice keeps all highlights of a backup, also those that overlap', async () => {
+  const saved = await (await open()).call('save'), s = await reopen(saved), d = await reopen(saved), one = 'SELECT u.UserMarkId id,r.StartToken a,r.EndToken b FROM UserMark u JOIN BlockRange r USING(UserMarkId) WHERE r.EndToken-r.StartToken>4 AND NOT EXISTS(SELECT 1 FROM Note n WHERE n.UserMarkId=u.UserMarkId) LIMIT 1', m = s.b.db.one(one);
+  s.b.manifest.userDataBackup.deviceName = 'Main'; d.b.manifest.userDataBackup.deviceName = 'Phone';
+  const db = d.b.db; db.run("UPDATE UserMark SET UserMarkGuid='O1',ColorIndex=ColorIndex%6+1 WHERE UserMarkId=?", [m.id]);
+  db.run("INSERT INTO UserMark(ColorIndex,LocationId,StyleIndex,UserMarkGuid,Version) SELECT ColorIndex%6+1,LocationId,StyleIndex,'O2',Version FROM UserMark WHERE UserMarkId=?", [m.id]);
+  db.run("INSERT INTO BlockRange(BlockType,Identifier,StartToken,EndToken,UserMarkId) SELECT BlockType,Identifier,StartToken+2,EndToken,(SELECT UserMarkId FROM UserMark WHERE UserMarkGuid='O2') FROM BlockRange WHERE UserMarkId=?", [m.id]);
+  await addAll(s, [await d.call('save')]); assert.equal((await s.call('mergeAll')).marks, 1); const [src] = (await s.call('mergeReport', {})).sources.filter((x) => x.from === 'Phone');
+  assert.equal(await s.call('markPick', { source: src.key }), 2); assert.equal(s.b.db.val("SELECT count(*) FROM UserMark WHERE UserMarkGuid IN ('O1','O2')"), 2); assert.equal(await s.call('markPick', { source: src.key }), 0);
 });

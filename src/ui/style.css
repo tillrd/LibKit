@@ -317,6 +317,11 @@ audio.preview { width: 100%; }
 .version .pre { overflow-wrap: anywhere; margin: 6px 0 12px; }
 .clash h3 { margin-top: 0; }
 .version .muted, .who { overflow-wrap: anywhere; }
+.strip { margin: 10px 0; padding: 4px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; }
+.strip div { padding: 2px 0; }
+.strip i { display: block; height: 10px; min-width: 4px; border-radius: 3px; forced-color-adjust: none; }
+.tone { display: inline-block; margin-inline-end: 12px; }
+.of-marks .version .btn { margin-top: 10px; }
 .note { padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); font-size: .9375rem; }
 .steps { padding-inline-start: 22px; }
 .steps li { padding: 4px 0; }

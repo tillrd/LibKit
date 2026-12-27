@@ -265,9 +265,21 @@ export function Merge({ id }: { id?: number }) {
 /** What the joint merge did, the texts that differed and the way back. */
 /** Device, file and day of a backup: two phones can have the same name. */
 const who = (v: { from: string; file: string; date?: any }) => [v.from, v.file !== v.from && v.file, v.date && date(v.date)].filter(Boolean).join(' · ');
+/** Where highlights start and end, drawn to one scale for all versions of a place. */
+function Strip({ marks, all }: { marks: any[]; all: any[] }) {
+  let from = Infinity, to = 0;
+  for (const v of all) for (const m of v.marks) for (const r of m.ranges) { from = Math.min(from, r[1] || 0); to = Math.max(to, r[2] == null ? (r[1] || 0) + 1 : r[2] + 1); }
+  const size = Math.max(1, to - from), lines: [number, any[]][] = [];
+  for (const m of marks) for (const r of m.ranges) if (lines.length < 8) lines.push([m.color, r]);
+  return <div class="strip" aria-hidden="true">{lines.map(([c, r], i) => <div key={i}><i class={'c' + c} style={{ marginInlineStart: (((r[1] || 0) - from) / size) * 100 + '%', width: ((r[2] == null ? to : r[2] + 1) - (r[1] || 0)) / size * 100 + '%' }} /></div>)}</div>;
+}
+function MarkChoice({ sources }: { sources: any[] }) {
+  const [p, setP] = useState(sources[0].key);
+  return <Dialog title={t('pickAll')} actions={<><Btn onClick={close}>{t('cancel')}</Btn><Btn kind="main" onClick={() => { close(); act('markPick', { source: p }, t('changed')); }}>{t('useVersion')}</Btn></>}><Radio name="source" label={t('backups')} value={p} onChange={setP} options={sources.map((s) => [s.key, who(s)])} /></Dialog>;
+}
 
 function Merged({ more }: { more: () => void }) {
-  const [n, setN] = useState(30), [r] = useCall<any>('mergeReport', { limit: n }), top = useRef<HTMLParagraphElement>(null);
+  const [n, setN] = useState(30), [marks, setMarks] = useState(20), [r] = useCall<any>('mergeReport', { limit: n, marks }), top = useRef<HTMLParagraphElement>(null);
   useEffect(() => { if (r && top.current && document.activeElement === document.body) top.current.focus(); }, [!!r]);
   if (!r) return <Page title={t('mergeDone')}>{null}</Page>;
   const back = async () => { if ((await act('mergeUndo', {})) !== undefined) toast(t('undone', { what: t('do_merge') })); };
@@ -282,6 +294,10 @@ function Merged({ more }: { more: () => void }) {
       {r.rows.map((c: any) => <section class="panel clash" key={c.kind + c.id}><h3>{t(c.kind === 'notes' ? 'note' : 'field')}</h3><PlaceLine r={c} /><div class="cols sides">{c.versions.map((v: any, i: number) => <div key={i} class={'version' + (v.on ? ' on' : '')}>
         <p class="muted">{v.on && <span class="state">{t('kept')}</span>}<span dir="auto">{[who({ from: v.from, file: v.file }), date(v.date, true)].filter(Boolean).join(' · ')}</span></p>{v.title && <p dir="auto"><b>{v.title}</b></p>}<p dir="auto" class="pre">{text(c, v) || (v.title ? '' : t('emptyNote'))}</p>{!v.on && <Btn onClick={() => take(c, v)}>{t('useVersion')}</Btn>}</div>)}</div></section>)}
       {r.clashes > n && <Btn onClick={() => setN(n + 30)}>{t('showMore')}</Btn>}</>}
+    {r.marks > 0 && <><h2>{t('markClash', { n: r.marks })}</h2><p class="muted">{t('markClashHint')}</p>{r.marks > 1 && <p><Btn onClick={() => open(() => <MarkChoice sources={r.sources} />)}>{t('pickAll')}</Btn></p>}
+      {r.markRows.map((c: any) => <section class="panel clash of-marks" key={c.i}><h3>{t('mark')}</h3>{c.loc && <PlaceLine r={c.loc} />}<div class="cols sides">{c.versions.map((v: any) => <div key={v.key} class={'version' + (v.on ? ' on' : '')}>
+        <p class="muted">{v.on && <span class="state">{t('kept')}</span>}<span dir="auto">{who(v)}</span></p><Strip marks={v.marks} all={c.versions} /><p>{v.marks.slice(0, 8).map((m: any, i: number) => <span key={i} class="tone"><Dot c={m.color} />{colorName(m.color)}</span>)}</p>{!v.on && <Btn onClick={() => act('markPick', { i: c.i, source: v.key }, t('changed'))}>{t('useVersion')}</Btn>}</div>)}</div></section>)}
+      {r.marks > marks && <Btn onClick={() => setMarks(marks + 30)}>{t('showMore')}</Btn>}</>}
   </Page>;
 }
 function Policy({ n, start, run }: { n: number; start: string; run: (p: string) => void }) {

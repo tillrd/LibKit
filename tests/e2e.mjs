@@ -463,6 +463,8 @@ const devices = async () => {
   for (const i of [0, 1, 2]) {
     const d = await reopen(saved), [n] = await d.call('ids', { kind: 'notes', filter: { sort: 'created' } });
     d.b.db.run('UPDATE Note SET Title=?,Content=?,LastModified=? WHERE NoteId=?', ['Shared', 'Text from ' + i, `203${i}-01-01T00:00:00Z`, n]);
+    // The same two highlights got another length and colour on every device
+    const m = d.b.db.col('SELECT UserMarkId FROM UserMark u WHERE UserMarkId NOT IN (SELECT UserMarkId FROM Note WHERE UserMarkId IS NOT NULL) ORDER BY 1 LIMIT 2'); d.b.db.raw.exec(`UPDATE UserMark SET ColorIndex=${i + 1} WHERE UserMarkId IN (${m}); UPDATE BlockRange SET EndToken=EndToken+${i * 6} WHERE UserMarkId IN (${m})`);
     await d.call('noteCreate', { title: 'Only on ' + i }); d.b.manifest.userDataBackup.deviceName = 'Device ' + i;
     let blob = (await d.call('save')).blob;
     if (i === 0) { const z = await readZip(blob), mf = z.find((e) => e.name === 'manifest.json'), j = JSON.parse(new TextDecoder().decode(await entryBytes(mf))); j.creationDate = '2020-02-03T00:00:00Z'; blob = writeZip([...z.filter((e) => e !== mf), makeEntry('manifest.json', new TextEncoder().encode(JSON.stringify(j)))]); }
@@ -511,10 +513,15 @@ step('merge everything at once: warnings, choice, undo, export', async () => {
   // A file that did not open is never skipped silently
   await p.locator('.points ~ .btn').click(); await p.waitForSelector('[role=dialog]'); assert.match(await p.locator('[role=dialog]').innerText(), /broken\.jwlibrary/); await p.locator('[role=dialog] footer .btn').last().click();
   await p.waitForSelector('.clash'); const done = await p.locator('main').innerText(); assert.match(done, /Nothing has changed in JW Library yet/); assert.match(done, /Added: \d/);
-  assert.match(await p.locator('.version.on').innerText(), /Text from 2/);
-  await p.locator('.version', { hasText: 'Text from 0' }).locator('.btn').click(); await p.waitForFunction(() => /Text from 0/.test((document.querySelector('.version.on') || {}).textContent));
+  assert.match(await p.locator('.clash:not(.of-marks) .version.on').innerText(), /Text from 2/); assert.match(await p.locator('.clash:not(.of-marks) .version.on').innerText(), /Device 2 · device-2\.jwlibrary/);
+  // Highlights: one by one, then all at once
+  const hl = p.locator('.of-marks'), kept = (i) => hl.nth(i).locator('.version.on').innerText(); assert.equal(await hl.count(), 2); assert.equal(await hl.first().locator('.version').count(), 3); assert.equal(await hl.first().locator('.strip i').count(), 3);
+  await hl.first().locator('.version', { hasText: 'Device 0' }).locator('.btn').click(); await p.waitForFunction(() => /Device 0/.test((document.querySelector('.of-marks .version.on') || {}).textContent)); assert.doesNotMatch(await kept(1), /Device 0/);
+  await p.locator('.btn', { hasText: 'Choose for all places' }).click(); await p.locator('.dialog label', { hasText: 'Device 1' }).click(); await settle(p); await axe(p, 'highlight choice'); await p.locator('.dialog .btn.main').click(); await p.waitForFunction(() => [...document.querySelectorAll('.of-marks .version.on')].filter((e) => /Device 1/.test(e.textContent)).length === 2);
+  if (shots) await p.screenshot({ path: `${shots}/marks.png`, fullPage: true });
+  await p.locator('.version', { hasText: 'Text from 0' }).locator('.btn').click(); await p.waitForFunction(() => /Text from 0/.test((document.querySelector('.clash:not(.of-marks) .version.on') || {}).textContent));
   await p.locator('.top .btn.main').click(); await p.waitForSelector('[role=dialog] .ok'); assert.match(await p.locator('[role=dialog] .alert').innerText(), /replaces everything[\s\S]*will be lost/); await p.keyboard.press('Escape'); await settle(p);
-  await p.locator('.bar .btn', { hasText: 'Undo merge' }).click(); assert.match(await p.locator('[role=dialog]').innerText(), /too: 1/); await p.locator('[role=dialog] footer .btn').last().click(); await p.waitForSelector('.points');
+  await p.locator('.bar .btn', { hasText: 'Undo merge' }).click(); assert.match(await p.locator('[role=dialog]').innerText(), /too: 3/); await p.locator('[role=dialog] footer .btn').last().click(); await p.waitForSelector('.points');
   await p.locator('.panel[role=alert] .btn').click(); await p.waitForFunction(() => !document.querySelector('.panel[role=alert]')); await p.locator('.points ~ .btn').click(); await p.waitForSelector('.clash');
   const q = await page(); await q.locator('.drop input[type=file]').setInputFiles(await saveFile(p)); await q.waitForSelector('.item');
   for (const i of [0, 1, 2]) { await q.fill('#search', 'only on ' + i); await q.waitForFunction(() => document.querySelectorAll('.item').length === 1); }

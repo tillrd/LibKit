@@ -6,7 +6,7 @@ import type { Db, Row } from './db';
 import { Ops, type Replace } from './ops';
 import { Query, type Filter, type Kind, type Sel } from './query';
 import { Repair, similar } from './repair';
-import { compare, filterItems, joinTwins, take, type TakeLog, type Item, type ItemFilter, type Policy } from './sync';
+import { compare, filterItems, joinTwins, marksAt, putMarks, sign, take, type MarkSide, type TakeLog, type Item, type ItemFilter, type Policy } from './sync';
 import { exportData, importNotes, parseNotes, type ExportArgs, type NewNote } from './convert';
 import { anonymous, isLocked, lock, unlock } from './secret';
 import { share, sharedTags } from './share';
@@ -23,10 +23,14 @@ export type Step =
 /** A text that differed between backups. The first version is the one the merge kept. */
 interface Version { title: string; text: string; date: string; from: string; file: string }
 interface Clash { kind: 'notes' | 'fields'; id: number; versions: Version[]; won?: boolean }
-interface Report { id: number; added: number; updated: number; skipped: number; files: number; clashes: Clash[]; edits: boolean }
+/** Highlights that cover the same words in different backups, by backup. Which of them stands in the file is read from the file, so undo needs nothing special. */
+interface MarkVersion { from: string; file: string; date: number; marks: MarkSide[] }
+interface MarkClash { at: number; loc?: Row; versions: MarkVersion[]; guids: Set<string> }
+interface Report { marks: MarkClash[]; id: number; added: number; updated: number; skipped: number; files: number; clashes: Clash[]; edits: boolean; /** Undo steps there were before a merge that itself changed nothing. */ steps: number }
 interface Pick { filter?: ItemFilter; pick?: number[]; except?: number[] }
 
 interface Source { from: string; file: string; date: number }
+const sourceKey = (s: Source) => [s.from, s.file, s.date].join('|');
 
 const OPS = ['noteSave', 'noteCreate', 'notesDelete', 'notesTag', 'notesColor', 'notesMerge', 'replacePreview', 'replace', 'marksColor', 'marksDelete', 'bookmarkSave', 'bookmarksDelete', 'fieldSave', 'fieldsDelete',
   'tagCreate', 'tagRename', 'tagsMerge', 'tagsDelete', 'playlist', 'itemSave', 'itemMove', 'itemDelete', 'itemAdd', 'itemMedia', 'translate', 'sql'];
@@ -178,17 +182,18 @@ export class Studio {
   }
   /** Brings everything from all added backups into the main one as a single undo step. */
   do_mergeAll() {
-    const b = this.cur, db = b.db, r: Report = { id: this.nextId++, added: 0, updated: 0, skipped: 0, files: 0, clashes: [], edits: false };
+    const b = this.cur, db = b.db, r: Report = { id: this.nextId++, added: 0, updated: 0, skipped: 0, files: 0, clashes: [], marks: [], edits: false, steps: db.steps };
     const by: { [k: string]: Clash } = Object.create(null), from = (n: string, x: Backup) => ({ from: x.device || n, file: n, date: x.made });
     // Newest first: what has no date is taken from the most recent backup.
     const list = this.others.slice().sort((x, y) => y.b.date - x.b.date);
-    const fresh: number[] = [], main = from(b.fileName, b);
+    const fresh: number[] = [], origin: { [guid: string]: Source } = Object.create(null), main = from(b.fileName, b);
     db.group('merge', r.id, () => {
       for (const o of list) {
         const items = this.items(o).filter((x) => x.state !== 'here');
         let again = 0; // an item that two backups update is counted once
         for (const x of items) if (x.state === 'diff' && (x.kind === 'note' || x.kind === 'field') && this.clash(by, x, o.b.db, main, from(o.name, o.b))) again++;
-        const log: TakeLog = { notes: fresh }, t = take(b, this.ops, o.b, items, 'newest', {}, 'merge', log);
+        const log: TakeLog = { notes: fresh, hits: [], marks: [] }, t = take(b, this.ops, o.b, items, 'newest', {}, 'merge', log);
+        this.markClashes(r.marks, log, main, from(o.name, o.b), origin);
         r.added += t.added; r.updated += t.updated - again; r.skipped += t.skipped; r.files++;
       }
       // Only after the last file: a note may still get a newer text, and then it is no twin.
@@ -215,10 +220,46 @@ export class Studio {
     by[k] = { kind: note ? 'notes' : 'fields', id: x.a!, versions: all.filter((v, i) => !all.slice(0, i).some((w) => same(v, w))), won: wins || !!(old && old.won) };
     return wins && !!(old && old.won);
   }
+  /** Gathers highlights that touch each other into one question, with one answer for every backup. */
+  private markClashes(list: MarkClash[], log: TakeLog, main: Source, other: Source, origin: { [guid: string]: Source }) {
+    for (const h of log.hits) {
+      const of: MarkClash[] = list.filter((c) => c.at === h.at && h.mine.some((m) => c.guids.has(m.guid)));
+      const c: MarkClash = of[0] || { at: h.at, loc: h.loc, versions: [], guids: new Set() };
+      if (!of.length) list.push(c);
+      const put = (s: Source, m: MarkSide) => {
+        c.guids.add(m.guid);
+        let v = c.versions.filter((x) => x.file === s.file && x.from === s.from && x.date === s.date)[0];
+        if (!v) c.versions.push((v = { ...s, marks: [] }));
+        if (!v.marks.some((x) => x.guid === m.guid)) v.marks.push(m);
+      };
+      for (const x of of.slice(1)) { x.versions.forEach((v) => v.marks.forEach((m) => put(v, m))); list.splice(list.indexOf(x), 1); }
+      for (const m of h.mine) put(origin[m.guid] || main, m);
+      put(other, h.his);
+    }
+    for (const g of log.marks) origin[g] = other;
+  }
+  /** Takes highlights from one backup: for one place, or for all places where that backup differs. */
+  do_markPick(a: { i?: number; source: string }) {
+    const r = this.report, db = this.cur.db;
+    if (!r) return 0;
+    return db.tx('pickMarks', () => {
+      let n = 0;
+      for (const c of a.i == null ? r.marks : [r.marks[a.i]]) for (const v of c.versions) if (sourceKey(v) === a.source) n += putMarks(db, c.at, v.marks);
+      return n;
+    });
+  }
+  /** How many edits came after the merge, -1 when it has been undone. */
+  private afterMerge(r: Report): number { const db = this.cur.db; return r.edits ? db.after(r.id) : db.steps - r.steps; }
   /** Result of the last joint merge. Null when there was none or it has been undone. */
-  do_mergeReport(a: { limit?: number }) {
-    const r = this.report, after = r && this.b ? this.b.db.after(r.id) : -1;
+  do_mergeReport(a: { limit?: number; marks?: number }) {
+    const r = this.report, after = r && this.b ? this.afterMerge(r) : -1;
     if (!r || (after < 0 && r.edits)) return null;
+    const markRows = r.marks.slice(0, a.marks || a.limit || 50).map((c, i) => {
+      const now: { [s: string]: true } = Object.create(null); for (const m of marksAt(this.cur.db, c.at)) now[sign(m)] = true;
+      return { i, loc: c.loc, versions: c.versions.map((v) => ({ key: sourceKey(v), from: v.from, file: v.file, date: v.date, on: v.marks.every((m) => now[sign(m)]), marks: v.marks.map((m) => ({ color: m.color, ranges: m.ranges.map((x) => [x.Identifier, x.StartToken, x.EndToken]) })) })) };
+    });
+    const sources: { [k: string]: Source } = {};
+    for (const c of r.marks) for (const v of c.versions) sources[sourceKey(v)] = { from: v.from, file: v.file, date: v.date };
     const rows: Row[] = [];
     for (const c of r.clashes.slice(0, a.limit || 50)) {
       const n = this.q.rows(c.kind, [c.id], true)[0];
@@ -226,14 +267,14 @@ export class Studio {
       const title = c.kind === 'notes' ? n.title || '' : '', text = c.kind === 'notes' ? n.content || '' : n.value;
       rows.push({ ...n, kind: c.kind, versions: c.versions.map((v) => ({ ...v, on: v.title === title && v.text === text })) });
     }
-    return { added: r.added, updated: r.updated, skipped: r.skipped, files: r.files, clashes: r.clashes.length, after: Math.max(0, after), rows };
+    return { added: r.added, updated: r.updated, skipped: r.skipped, files: r.files, clashes: r.clashes.length, after: Math.max(0, after), rows, marks: r.marks.length, markRows, sources: Object.keys(sources).map((k) => ({ key: k, ...sources[k] })) };
   }
   /** Takes the joint merge back, together with everything done after it. */
   do_mergeUndo() {
     const db = this.cur.db, r = this.report;
     if (!r) return 0;
     let n = 0;
-    while (db.after(r.id) >= 0) { db.undo(); n++; }
+    while (this.afterMerge(r) >= (r.edits ? 0 : 1)) { db.undo(); n++; }
     this.report = null;
     return n;
   }

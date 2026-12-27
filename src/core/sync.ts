@@ -93,8 +93,48 @@ export function filterItems(items: Item[], f: ItemFilter): Item[] {
 
 export interface TakeResult { added: number; updated: number; removed: number; skipped: number }
 
+/** A highlight with all that is needed to put it back: its words and the notes that belong to it. */
+export interface MarkSide { guid: string; color: number; style: number; version: number; ranges: Row[]; notes: string[] }
+/** Highlights that cannot both stay: they cover the same words, or one was changed in two places. */
+export interface MarkHit { at: number; loc?: Row; mine: MarkSide[]; his: MarkSide }
 /** What a joint merge wants to know about each file. */
-export interface TakeLog { notes: number[] }
+export interface TakeLog { notes: number[]; hits: MarkHit[]; marks: string[] }
+
+const side = (db: Db, s: string, id: number): MarkSide => {
+  const u = db.one(`SELECT * FROM ${s}.UserMark WHERE UserMarkId=?`, [id])!;
+  return { guid: u.UserMarkGuid, color: u.ColorIndex, style: u.StyleIndex, version: u.Version, ranges: db.all(`SELECT BlockType,Identifier,StartToken,EndToken FROM ${s}.BlockRange WHERE UserMarkId=? ORDER BY 1,2,3,4`, [id]), notes: db.col(`SELECT Guid FROM ${s}.Note WHERE UserMarkId=?`, [id]) };
+};
+/** Two highlights with the same sign look the same to the reader. */
+export const sign = (m: MarkSide) => m.color + JSON.stringify(m.ranges);
+/** Highlights of the open backup that touch the same words. */
+function touching(db: Db, l: number, ranges: Row[], except = 0): number[] {
+  const o: number[] = [];
+  for (const r of ranges)
+    for (const u of db.col('SELECT r.UserMarkId FROM main.UserMark u JOIN main.BlockRange r ON r.UserMarkId=u.UserMarkId WHERE u.LocationId=? AND u.UserMarkId<>? AND r.BlockType=? AND r.Identifier=? AND ifnull(r.StartToken,0)<=ifnull(?,1e9) AND ifnull(r.EndToken,1e9)>=ifnull(?,0)', [l, except, r.BlockType, r.Identifier, r.EndToken, r.StartToken])) if (o.indexOf(u) < 0) o.push(u);
+  return o;
+}
+export function marksAt(db: Db, l: number): MarkSide[] { return db.col('SELECT UserMarkId FROM main.UserMark WHERE LocationId=?', [l]).map((id) => side(db, 'main', id)); }
+/** Puts highlights in the place of those that cover the same words. */
+export function putMarks(db: Db, l: number, marks: MarkSide[]): number {
+  if (!db.val('SELECT 1 FROM Location WHERE LocationId=?', [l])) return 0;
+  let n = 0;
+  const done: number[] = []; // highlights of one backup may overlap each other, and all of them stay
+  for (const m of marks) {
+    const old = touching(db, l, m.ranges).filter((id) => done.indexOf(id) < 0), same = db.val('SELECT UserMarkId FROM UserMark WHERE UserMarkGuid=?', [m.guid]);
+    const equal = old.filter((id) => sign(side(db, 'main', id)) === sign(m))[0];
+    if (equal) { done.push(equal); continue; }
+    if (same && old.indexOf(same) < 0) old.push(same);
+    const tmp = db.insert('INSERT INTO UserMark(ColorIndex,LocationId,StyleIndex,UserMarkGuid,Version) VALUES(?,?,?,?,?)', [m.color, l, m.style, uuid(), m.version]); done.push(tmp);
+    for (const r of m.ranges) db.run('INSERT INTO BlockRange(BlockType,Identifier,StartToken,EndToken,UserMarkId) VALUES(?,?,?,?,?)', [r.BlockType, r.Identifier, r.StartToken, r.EndToken, tmp]);
+    const ids = db.ids(old, '_hit');
+    db.run(`UPDATE Note SET UserMarkId=? WHERE UserMarkId IN ${ids}`, [tmp]);
+    db.run(`DELETE FROM BlockRange WHERE UserMarkId IN ${ids}`); db.run(`DELETE FROM UserMark WHERE UserMarkId IN ${ids}`);
+    db.run('UPDATE UserMark SET UserMarkGuid=? WHERE UserMarkId=?', [m.guid, tmp]);
+    for (const g of m.notes) db.run('UPDATE Note SET UserMarkId=? WHERE Guid=? AND LocationId=?', [tmp, g, l]);
+    n++;
+  }
+  return n;
+}
 
 /** Added notes that say the same at the same place as another note go into it, with their tags. Such twins come from notes that were made or imported on each device. */
 export function joinTwins(db: Db, ops: Ops, added: number[]): number {
@@ -138,15 +178,15 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
       byKey[r.k] = n; if (r.BookNumber && r.ChapterNumber) byBook[bk(r)] = n;
       return (locs[id] = n);
     };
-    const overlaps = (src: number, l: number, except: number): number[] => {
-      const o: number[] = [];
-      for (const r of db.all('SELECT * FROM src.BlockRange WHERE UserMarkId=?', [src]))
-        for (const u of db.col('SELECT r.UserMarkId FROM main.UserMark u JOIN main.BlockRange r ON r.UserMarkId=u.UserMarkId WHERE u.LocationId=? AND u.UserMarkId<>? AND r.BlockType=? AND r.Identifier=? AND ifnull(r.StartToken,0)<=ifnull(?,1e9) AND ifnull(r.EndToken,1e9)>=ifnull(?,0)', [l, except, r.BlockType, r.Identifier, r.EndToken, r.StartToken])) if (o.indexOf(u) < 0) o.push(u);
-      return o;
+    const overlaps = (src: number, l: number, except: number): number[] => touching(db, l, db.all('SELECT * FROM src.BlockRange WHERE UserMarkId=?', [src]), except);
+    const hits = (mine: number[], src: number, at: number, where?: Row) => {
+      if (!log) return;
+      const his = side(db, 'src', src), l = mine.map((id) => side(db, 'main', id));
+      if (l.length > 1 || sign(l[0]) !== sign(his)) log.hits.push({ at, loc: where, mine: l, his });
     };
     const ranges = (src: number, dst: number) => { for (const r of db.all('SELECT * FROM src.BlockRange WHERE UserMarkId=?', [src])) copy('BlockRange', r, { UserMarkId: dst }, 'BlockRangeId'); };
     const fresh: { [id: number]: boolean } = {};
-    const mark = (id: number, p: Policy, count = false): number | null => {
+    const mark = (id: number, p: Policy, count = false, where?: Row): number | null => {
       const r = db.one('SELECT * FROM src.UserMark WHERE UserMarkId=?', [id]);
       if (!r) return null;
       const have = db.one('SELECT UserMarkId id,ColorIndex c FROM main.UserMark WHERE UserMarkGuid=?', [r.UserMarkGuid]);
@@ -157,14 +197,14 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
           const sig = (s: string, i: number) => JSON.stringify(db.all(`SELECT BlockType,Identifier,StartToken,EndToken FROM ${s}.BlockRange WHERE UserMarkId=? ORDER BY 1,2,3`, [i]));
           if (sig('main', have.id) !== sig('src', id)) { db.run('DELETE FROM main.BlockRange WHERE UserMarkId=?', [have.id]); ranges(id, have.id); }
           if (count) res.updated++;
-        } else if (count) res.skipped++;
+        } else if (count) { res.skipped++; hits([have.id], id, db.val('SELECT LocationId FROM main.UserMark WHERE UserMarkId=?', [have.id]), where); }
         return have.id;
       }
       // Highlights may not cover the same words twice. Restoring puts back exactly what the file had.
       // Overlaps that already exist inside the other file are kept as they are.
       const hit = p === 'restore' ? [] : overlaps(id, l, 0).filter((u) => !fresh[u]);
       if (hit.length) {
-        if (p !== 'theirs') { if (count) res.skipped++; return hit[0]; }
+        if (p !== 'theirs') { if (count) { res.skipped++; hits(hit, id, l, where); } return hit[0]; }
         const n = copy('UserMark', r, { LocationId: l }, 'UserMarkId'); fresh[n] = true;
         const ids = db.ids(hit, '_hit');
         db.run(`UPDATE main.Note SET UserMarkId=? WHERE UserMarkId IN ${ids}`, [n]);
@@ -173,7 +213,7 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
         return n;
       }
       const n = copy('UserMark', r, { LocationId: l }, 'UserMarkId'); fresh[n] = true;
-      ranges(id, n); if (count) res.added++;
+      ranges(id, n); if (count) res.added++; if (log) log.marks.push(r.UserMarkGuid);
       return n;
     };
     const tags = (src: number, dst: number, exact: boolean) => {
@@ -208,7 +248,7 @@ export function take(here: Backup, ops: Ops, other: Backup, items: Item[], polic
     const rank: { [k in ItemKind]: number } = { tag: 0, mark: 1, note: 2, bookmark: 3, field: 4, playlist: 5 };
     for (const x of items.filter((y) => y.state !== 'here').sort((p, q) => rank[p.kind] - rank[q.kind] || p.i - q.i)) {
       const p = own[x.i] || policy;
-      if (x.kind === 'mark') { mark(x.b!, p, true); continue; }
+      if (x.kind === 'mark') { mark(x.b!, p, true, x.loc); continue; }
       if (x.kind === 'tag') { const [t, ...n] = x.key.split('#'); ops.tagId(+t, n.join('#')); res.added++; continue; }
       if (x.kind === 'note') {
         const r = db.one('SELECT * FROM src.Note WHERE NoteId=?', [x.b!])!;
