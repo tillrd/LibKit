@@ -96,7 +96,7 @@ function Welcome() {
 // pages/[[...path]].tsx holds the same footer as plain HTML.
 const Footer = () => <footer class="site"><div class="in">
   <div class="line"><b {...({ translate: 'no' } as any)}>{t('app')}</b><nav aria-label={t('app')}><ul>{DOCS.map((k) => <li key={k}><a {...to(k)}>{t(k)}</a></li>)}<li><a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer" {...({ translate: 'no' } as any)}>GitHub</a></li></ul></nav></div>
-  <div class="line end"><p>{t('unofficial')}</p><p class="by"><span dir="ltr" lang="en" {...({ translate: 'no' } as any)}><a href="https://github.com/tillrd/LibKit" target="_blank" rel="noopener noreferrer">LibKit</a>by<a href="https://github.com/tillrd" target="_blank" rel="noopener noreferrer">@tillrd</a></span></p></div></div></footer>;
+  <div class="line end"><p>{t('unofficial')}</p></div></div></footer>;
 
 const NavLink = ({ k, icon, n }: { k: string; icon: string; n?: number }) => { const s = useStore(), on = (s.route[0] || 'notes') === k; return <a {...to(k)} aria-current={on ? 'page' : undefined} class={on ? 'on' : ''}><Icon n={icon} /><span>{t(k)}</span>{n !== undefined && <small>{num(n)}</small>}</a>; };
 

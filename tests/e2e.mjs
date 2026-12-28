@@ -100,8 +100,8 @@ for (let part = 0; part < 4; part++) step('screens, part ' + (part + 1), async (
 });
 
 step('footer and about', async () => {
-  const p = await page({ viewport: { width: 375, height: 700 } }), by = p.locator('.site .by a');
-  assert.deepEqual(await by.evaluateAll((l) => l.map((a) => [a.textContent, a.getAttribute('href')])), [['LibKit', 'https://github.com/tillrd/LibKit'], ['@tillrd', 'https://github.com/tillrd']]); assert.equal((await p.locator('.site .by').innerText()).replace(/\s+/g, ' ').trim(), 'LibKit by @tillrd'); assert.equal(await p.locator('.site nav a[href="https://github.com/tillrd/LibKit"]').innerText(), 'GitHub'); assert.match(await p.locator('.site').innerText(), /open-source tool[^]*not affiliated/);
+  const p = await page({ viewport: { width: 375, height: 700 } });
+  assert.equal(await p.locator('.site a[href^="https://github.com/"]').count(), 1); assert.equal(await p.locator('.site nav a[href="https://github.com/tillrd/LibKit"]').innerText(), 'GitHub'); assert.match(await p.locator('.site').innerText(), /open-source tool[^]*not affiliated/);
 await p.locator('.site a[href="/terms"]').click(); await p.waitForURL('**/terms'); await settle(p); assert.equal(await p.locator('h1').innerText(), 'Terms');
   await axe(p, 'terms'); await p.locator('.backto').click(); await p.waitForSelector('.site'); await settle(p); await axe(p, 'footer'); await p.context().close();
   for (const [w, h] of [[320, 700], [375, 700], [1280, 1400]]) {
@@ -183,7 +183,7 @@ step('e-mail address: only after a real click', async () => {
   await demo(u); await u.locator('.item .tick input').first().check(); await u.locator('.bulk .btn').first().click(); await u.fill('.dialog input[name=tag]', 'Mail'); await u.locator('.dialog .btn.main').click(); await u.waitForSelector('.top .btn.main .badge');
   await goto(u, 'help'); await u.locator('.doc [data-mail]').click(); await u.waitForSelector('.address'); assert.deepEqual(await u.evaluate(() => window.mails.map((x) => x.warns)), [false]); await u.waitForTimeout(1200); assert.deepEqual(warned, []); await u.reload(); assert.deepEqual(warned, ['beforeunload']); await u.context().close();
   // Without JavaScript there is no dead button, the profile link stays
-  const c = await browser.newContext({ javaScriptEnabled: false }), n = await c.newPage(); await n.goto(URL0 + '/help'); assert.equal(await n.locator('[data-mail]').isVisible(), false); assert.ok(await n.locator('.doc a[href="https://github.com/tillrd"]').isVisible()); await c.close();
+  const c = await browser.newContext({ javaScriptEnabled: false }), n = await c.newPage(); await n.goto(URL0 + '/help'); assert.equal(await n.locator('[data-mail]').isVisible(), false); assert.ok(await n.locator('.doc a[href="https://github.com/tillrd/LibKit"]').isVisible()); await c.close();
 });
 
 step('pages about the app: own addresses, soft movement, the file stays open', async () => {

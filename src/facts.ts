@@ -5,7 +5,7 @@ interface Page { site: string; address: string; home: string; lang: string; code
 
 export function facts({ site, address, home, lang, codes, name, heading, about, app, guide, doc, say }: Page) {
   const plain = (s: string) => s.replace(/\{(\w+)\}/g, (_, k) => say(k)).replace(/\[(.+?)\]\(\w+\)/g, '$1').replace(/\*\*/g, '');
-  const author = { '@type': 'Person', '@id': site + '/#author', name: 'tillrd', url: 'https://github.com/tillrd' }, web = { '@type': 'WebSite', '@id': site + '/#site', name: app, url: site + '/' };
+  const author = { '@type': 'Organization', '@id': site + '/#author', name: app, url: site + '/' }, web = { '@type': 'WebSite', '@id': site + '/#site', name: app, url: site + '/' };
   const graph: object[] = [web, author];
   if (!name) graph.push({
     '@type': 'WebApplication', '@id': site + '/#app', name: app, url: address, description: about, image: site + '/icon-512.png', inLanguage: codes, author: { '@id': author['@id'] },

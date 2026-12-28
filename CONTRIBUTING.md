@@ -34,6 +34,6 @@ By sending a contribution, you confirm that:
 
 - you made it yourself or have the right to send it
 - you keep the copyright to it
-- you give [@tillrd](https://github.com/tillrd) a permanent, worldwide, free and irrevocable license to use, change, distribute and sublicense it as part of LibKit, under the current license or any other
+- you give the maintainer of LibKit a permanent, worldwide, free and irrevocable license to use, change, distribute and sublicense it as part of LibKit, under the current license or any other
 
 The last point lets the project change its license later without asking every contributor again.

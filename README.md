@@ -265,7 +265,7 @@ Fork the repository, make your change and open a pull request. [CONTRIBUTING.md]
 
 ## License
 
-Copyright © 2026 [@tillrd](https://github.com/tillrd).
+Copyright © 2026 LibKit.
 
 LibKit is open source. You can redistribute it and/or modify it under the terms of the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes without any warranty.
 

@@ -16,7 +16,7 @@
     "parts": [
       { "id": "principles", "h": "Na čem tu záleží", "c": ["- **Váš soubor zůstává u vás.** Otevírá se a upravuje ve vašem zařízení a nikdy se nikam nenahrává.", "- **Originál je v bezpečí.** LibKit nikdy nezapisuje do souboru, který jste otevřeli. Export vytvoří nový soubor a nejdřív ho zkontroluje.", "- **Zdarma pro každého.** Bez účtu, bez plateb a bez reklam."] },
       { "id": "independent", "h": "Nezávislý projekt", "c": ["LibKit není spojen se svědky Jehovovými ani s JW.ORG a není jimi schválen. Neobsahuje žádné publikace a z tohoto webu nic nestahuje.", "JW Library a JW.ORG jsou názvy, které patří svému vlastníkovi. Zde slouží jen k označení souborů, se kterými aplikace pracuje."] },
-      { "id": "author", "h": "Autor", "c": ["LibKit vytváří [@tillrd](github). Otázky, hlášení chyb i nápady jsou vítány e-mailem.", "[{help}](help)"] },
+      { "id": "author", "h": "Autor", "c": ["LibKit je nezávislý projekt s otevřeným zdrojovým kódem na [GitHubu](github). Otázky, hlášení chyb i nápady jsou vítány e-mailem.", "[{help}](help)"] },
       { "id": "licences", "h": "Licence", "c": ["LibKit je dostupný pod [licencí GNU GPL v3](license).", "Je vytvořen pomocí SQLite, sql.js, fflate, Preact a Next.js. Seznam jazyků publikací pochází z JWLManager (MIT)."] }
     ]
   },
@@ -24,7 +24,7 @@
     "lead": "Tato stránka vysvětluje, co se děje s vašimi údaji, když používáte LibKit: co zůstává ve vašem zařízení, co dostává náš poskytovatel hostingu a co s tím můžete dělat.",
     "brief": ["Vaše záloha se otevírá a upravuje jen ve vašem zařízení. Nikdy se neposílá nám ani nikomu jinému.", "Žádný účet, žádná reklama a žádný prodej údajů.", "Návštěvy se počítají jen s vaším svolením a bez cookies. Rozhodnutí můžete kdykoli změnit."],
     "parts": [
-      { "id": "who", "h": "Kdo je odpovědný", "c": ["LibKit vytváří a provozuje [@tillrd](github), na této stránce označovaný jako „my“. Ohledně soukromí nás můžete kontaktovat e-mailem.", "Správcem, tedy osobou odpovědnou za vaše údaje, je Richard Tillard, Itálie.", "[{help}](help)"] },
+      { "id": "who", "h": "Kdo je odpovědný", "c": ["Slovem „my“ se na této stránce rozumí vývojář LibKitu. Ohledně soukromí nás můžete kontaktovat e-mailem.", "Správcem, tedy osobou odpovědnou za vaše údaje, je vývojář LibKitu, Itálie.", "[{help}](help)"] },
       { "id": "file", "h": "Vaše záloha", "c": ["Záloha může obsahovat osobní poznámky a může prozrazovat vaše přesvědčení. Proto LibKit funguje bez serveru, který by přijímal soubory.", "- Soubor čte, upravuje a ukládá váš prohlížeč, ve vašem zařízení.", "- Nevidíme jeho obsah, název ani velikost.", "- Původní soubor se nikdy nemění. Export vytvoří nový soubor.", "Pokud nový soubor sdílíte nebo ho máte v cloudu, platí pravidla dané služby."] },
       { "id": "device", "h": "Co se ukládá ve vašem zařízení", "c": ["Aby LibKit dobře fungoval, ukládá si ve vašem prohlížeči několik věcí: nastavení, uložené filtry a akce, koncept otevřené zálohy a soubory samotné aplikace. Nemáme k nim přístup.", "Koncept obsahuje kopii zálohy a není šifrovaný. Smaže se, když zálohu zavřete. Na sdíleném počítači vypněte v nastavení volbu **{keepDraft}**.", "Úplný seznam je na stránce [„{cookies}“](cookies)."] },
       { "id": "visits", "h": "Počítání návštěv", "c": ["Začne to až poté, co to povolíte. Do té doby se žádné statistiky nenačítají ani neodesílají. Pokud váš prohlížeč posílá signál Global Privacy Control nebo Do Not Track, bereme to jako ne a neptáme se.", "Používáme Vercel Web Analytics, abychom věděli, kolik lidí web navštěvuje a které stránky otevírají. Tato služba nepoužívá soubory cookie. Při každém zobrazení stránky může Vercel obdržet:", "- čas a adresu stránky, bez čehokoli za „?“ nebo „#“", "- web, ze kterého přicházíte, pokud ho váš prohlížeč předá", "- vaši přibližnou polohu: zemi, region a město", "- typ zařízení, operační systém a prohlížeč", "Aby Vercel rozlišil návštěvníky, vytvoří z požadavku kód a po 24 hodinách ho zahodí. Podle Vercel nejsou záznamy spojeny s konkrétní osobou ani IP adresou.", "Používáme také Vercel Speed Insights, bez cookies, abychom viděli, jak rychle se stránky načítají a reagují. Služba dostává adresu stránky ve stejné krátké podobě, naměřené časy, třídu rychlosti připojení, typ akce (například kliknutí) a technický název dotčené části stránky. Přepínač **{noCount}** vypne i toto.", "Aby Speed Insights rozlišil zařízení, vytvoří z požadavku kód. Kód se každý den mění a pro každý web je jiný.", "Nezahrnuje se nic z vaší zálohy, ani její název."] },
@@ -110,7 +110,7 @@
         ["Jak z tohoto zařízení vymažu vše?", ["Otevřete **{settings}** a zvolte **{eraseTitle}**. Vašich záložních souborů se to nedotkne."]]
       ] },
       { "id": "keys", "h": "Klávesnice", "c": [], "add": "keys" },
-      { "id": "contact", "h": "Stále potřebujete pomoc?", "c": ["Napište nám e-mail. Uveďte, jaké zařízení a prohlížeč používáte a jakou zprávu vidíte. Neposílejte prosím svou zálohu: obsahuje osobní poznámky.", "[{writeMail}](mail) [@tillrd](github)"] }
+      { "id": "contact", "h": "Stále potřebujete pomoc?", "c": ["Napište nám e-mail. Uveďte, jaké zařízení a prohlížeč používáte a jakou zprávu vidíte. Neposílejte prosím svou zálohu: obsahuje osobní poznámky.", "[{writeMail}](mail) [GitHub](github)"] }
     ]
   }
 }
